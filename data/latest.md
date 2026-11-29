@@ -1,12 +1,12 @@
-# Coleta squadra-clima — 2026-11-28
-Gerado em 2026-11-28T17:46 UTC
+# Coleta squadra-clima — 2026-11-29
+Gerado em 2026-11-29T18:14 UTC
 
 ## Status das fontes
-- **gfs**: ok (rodada 2026112800)
-- **gefs**: ok (rodada 2026112800)
-- **ecmwf**: ok (rodada 2026112800)
-- **ecmwf_ens**: ok (rodada 2026112800)
-- **aifs**: ok (rodada 2026112800)
+- **gfs**: ok (rodada 2026112900)
+- **gefs**: ok (rodada 2026112900)
+- **ecmwf**: ok (rodada 2026112900)
+- **ecmwf_ens**: ok (rodada 2026112900)
+- **aifs**: ok (rodada 2026112900)
 - **observado**: ok (1 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
@@ -23,54 +23,54 @@ Gerado em 2026-11-28T17:46 UTC
 ## ENOS (CPC, semana 18NOV2026)
 Niño 1+2 +5.7 · Niño 3 +4.7 · Niño 3.4 +3.3 (+0.1 na semana) · Niño 4 +1.4 °C
 
-## Chuva observada 2026-11-28 x prevista (rodada 2026112700) — mm
+## Chuva observada 2026-11-29 x prevista (rodada 2026112800) — mm
 | Bacia | Obs | GFS | GEFS | ECMWF | AIFS | Desvio |
 |---|---|---|---|---|---|---|
-| Jacuí | 4.8 | 15.7 | 14.1 | 7.6 | 9.8 | -7 |
-| Uruguai | 16.8 | 30.3 | 25.4 | 35.7 | 21.9 | -11.5 |
-| Iguaçu | 15.5 | 38.6 | 18.6 | 14.2 | 14.7 | -6 |
-| Baixo Paraná | 12.9 | 21.8 | 20.3 | 21.7 | 19.1 | -7.8 |
-| Alto Paraná | 3.7 | 5.9 | 12.6 | 6.5 | 8.3 | -4.6 |
-| Paranapanema | 3.3 | 2.3 | 3.7 | 4.9 | 5.4 | -0.8 |
-| Tietê | 0.6 | 1 | 3.5 | 2.9 | 7.1 | -3 |
-| Baixo Grande | 16.7 | 4.6 | 10.2 | 25.7 | 18.9 | 1.9 |
-| Alto Grande | 7 | 3.3 | 3.5 | 9.5 | 8.5 | 0.8 |
-| Baixo Paranaíba | 20.6 | 33.9 | 27.4 | 19.3 | 19.6 | -4.4 |
-| Alto Paranaíba | 26.5 | 24.7 | 17.9 | 19.2 | 16.4 | 7 |
-| Alto São Francisco | 12.2 | 5.8 | 9.3 | 8.1 | 6.3 | 4.8 |
-| Alto Tocantins | 2.3 | 1.7 | 2.5 | 0.9 | 1 | 0.8 |
-| Madeira | 0.8 | 2.2 | 2.6 | 3 | 3 | -1.9 |
-| Médio São Francisco | 0 | 0.6 | 0.6 | 0.1 | 0 | -0.3 |
+| Jacuí | 0 | 0.7 | 1 | 0.9 | 0.4 | -0.8 |
+| Uruguai | 0.2 | 1.1 | 2.3 | 1.2 | 1 | -1.2 |
+| Iguaçu | 1.6 | 4.6 | 3.9 | 3.9 | 3.3 | -2.3 |
+| Baixo Paraná | 0.2 | 1.1 | 1 | 2.1 | 1.5 | -1.2 |
+| Alto Paraná | 6.7 | 4.6 | 5.6 | 8.9 | 6.2 | 0.4 |
+| Paranapanema | 1.6 | 2.2 | 4.2 | 3.8 | 3.6 | -1.8 |
+| Tietê | 5.3 | 10.4 | 10.3 | 14.1 | 9.1 | -5.7 |
+| Baixo Grande | 1.8 | 9.4 | 11.7 | 10.9 | 14 | -9.7 |
+| Alto Grande | 14.6 | 13 | 20.3 | 20.6 | 18.1 | -3.4 |
+| Baixo Paranaíba | 1.6 | 6 | 7.2 | 7.8 | 10.5 | -6.3 |
+| Alto Paranaíba | 0.6 | 0.7 | 3.1 | 1.6 | 2.9 | -1.5 |
+| Alto São Francisco | 0.3 | 0.6 | 2.8 | 0.8 | 2.1 | -1.3 |
+| Alto Tocantins | 2.4 | 1.7 | 1.7 | 0.6 | 0.8 | 1.2 |
+| Madeira | 5.2 | 3.5 | 3.9 | 6.5 | 6.8 | 0 |
+| Médio São Francisco | 0 | 0 | 0.1 | 0 | 0 | 0 |
 | Baixo São Francisco | 0 | 0 | 0 | 0 | 0 | 0 |
-| Baixo Tocantins | 0.4 | 0.1 | 0.1 | 1.9 | 1.2 | -0.4 |
-| Araguaia | 2.5 | 2 | 3.3 | 2.3 | 3.8 | -0.3 |
-| Xingu | 1.4 | 1.1 | 2.2 | 2.6 | 3.2 | -0.9 |
+| Baixo Tocantins | 4.4 | 0 | 0.2 | 4.2 | 2.4 | 2.7 |
+| Araguaia | 2 | 5.4 | 5.5 | 2.2 | 5.4 | -2.6 |
+| Xingu | 3.4 | 5.3 | 5.1 | 4.9 | 4.9 | -1.6 |
 
 ## Previsão por região — semana 1 (dias 1–7) / semana 2 (dias 8–14), mm
 | Região | GFS | GEFS (média) | ECMWF IFS | ECMWF ENS | ECMWF AIFS |
 |---|---|---|---|---|---|
-| Sul (Iguaçu/Uruguai/Jacuí) | 63.5 / 22 | 56.4 / 57.5 | 34.2 / n/d | 41.5 / 39.2 | 27.6 / 50.7 |
-| SE fio d'água (Paraná/Paranapanema/Tietê) | 90.8 / 48 | 80 / 66.9 | 64.2 / n/d | 64.5 / 65.7 | 53.9 / 80.4 |
-| SE cabeceiras (Grande/Paranaíba/Alto SF) | 64.2 / 80.5 | 71.9 / 87.8 | 60.5 / n/d | 53.7 / 95.4 | 57.4 / 76.1 |
-| Alto Tocantins | 7.7 / 50.2 | 11.7 / 39.6 | 19.2 / n/d | 17.4 / 62.8 | 19.4 / 30.3 |
-| Madeira | 80.5 / 67.8 | 65.6 / 47.5 | 105.1 / n/d | 95 / 64.1 | 105.2 / 69.7 |
-| Norte (Tocantins/Xingu) | 13.9 / 39.9 | 17.8 / 32.7 | 29.2 / n/d | 27.6 / 57.3 | 27.7 / 42.4 |
-| Nordeste (São Francisco) | 2.9 / 17.8 | 3.3 / 17.1 | 3.7 / n/d | 5 / 23.2 | 1.1 / 4.8 |
+| Sul (Iguaçu/Uruguai/Jacuí) | 41.9 / 84.8 | 52.1 / 73.4 | 46.1 / n/d | 51.4 / 46.5 | 42 / 56.9 |
+| SE fio d'água (Paraná/Paranapanema/Tietê) | 69.9 / 117.8 | 71.7 / 84.3 | 94 / n/d | 89.9 / 66.3 | 80.1 / 100.7 |
+| SE cabeceiras (Grande/Paranaíba/Alto SF) | 65.7 / 78 | 68 / 86.4 | 62.8 / n/d | 55.6 / 82.4 | 57 / 62.8 |
+| Alto Tocantins | 17.2 / 35.8 | 12.9 / 38.1 | 21.8 / n/d | 20.4 / 45.6 | 21.4 / 27.7 |
+| Madeira | 71.7 / 43.6 | 78.4 / 44.6 | 96.5 / n/d | 90.3 / 59.4 | 97 / 45.2 |
+| Norte (Tocantins/Xingu) | 20 / 33.3 | 19.4 / 38.7 | 31.7 / n/d | 31.2 / 46.2 | 29.1 / 30.3 |
+| Nordeste (São Francisco) | 2.7 / 7.2 | 5.8 / 14.1 | 4.5 / n/d | 5.5 / 14.8 | 0.9 / 4.2 |
 
 ## EAR (%)
-- Nordeste: {"data": "2026-11-27", "pct": 58.6, "var_7d": -0.2}
-- Norte: {"data": "2026-11-27", "pct": 49.2, "var_7d": -3.2}
-- SE/CO: {"data": "2026-11-27", "pct": 56.7, "var_7d": 1.5}
-- Sul: {"data": "2026-11-27", "pct": 81.9, "var_7d": 0.4}
+- Nordeste: {"data": "2026-11-28", "pct": 58.6, "var_7d": -0.1}
+- Norte: {"data": "2026-11-28", "pct": 49.2, "var_7d": -3.0}
+- SE/CO: {"data": "2026-11-28", "pct": 56.9, "var_7d": 1.5}
+- Sul: {"data": "2026-11-28", "pct": 81.8, "var_7d": 0.0}
 
 ## ENA (% MLT)
-- Norte: {"data": "2026-11-27", "mwmed": 3164.0, "pct_mlt": 77.6, "pct_mlt_mes": 53.9}
-- Nordeste: {"data": "2026-11-27", "mwmed": 4608.0, "pct_mlt": 92.7, "pct_mlt_mes": 66.0}
-- Sul: {"data": "2026-11-27", "mwmed": 31532.0, "pct_mlt": 321.5, "pct_mlt_mes": 327.0}
-- SE/CO: {"data": "2026-11-27", "mwmed": 50689.0, "pct_mlt": 159.4, "pct_mlt_mes": 146.4}
+- Norte: {"data": "2026-11-28", "mwmed": 3653.0, "pct_mlt": 89.6, "pct_mlt_mes": 56.3}
+- Nordeste: {"data": "2026-11-28", "mwmed": 4462.0, "pct_mlt": 89.7, "pct_mlt_mes": 66.5}
+- Sul: {"data": "2026-11-28", "mwmed": 26146.0, "pct_mlt": 266.6, "pct_mlt_mes": 323.3}
+- SE/CO: {"data": "2026-11-28", "mwmed": 51413.0, "pct_mlt": 161.7, "pct_mlt_mes": 146.7}
 
-## CMO ONS (2026-11-28)
-- Norte: média 48.49 R$/MWh
-- Nordeste: média 2.32 R$/MWh
-- Sul: média 2.05 R$/MWh
-- SE/CO: média 2.37 R$/MWh
+## CMO ONS (2026-11-29)
+- Norte: média 31.46 R$/MWh
+- Nordeste: média 2.04 R$/MWh
+- Sul: média 1.6 R$/MWh
+- SE/CO: média 2.09 R$/MWh
