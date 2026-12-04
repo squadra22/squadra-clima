@@ -63,7 +63,7 @@ def sec_verificacao(L):
             r = v["bacias"].get(b, {})
             a = acum.get(b, {})
             pct = a.get("pct_clima")
-            linhas.append([b, n(r.get("obs"), 1)] + [n(r.get(k), 1) for k, _ in MODS] +
+            linhas.append([b, n(r.get("obs"), 1), n(r.get("obs_imerg"), 1)] + [n(r.get(k), 1) for k, _ in MODS] +
                           [n(r.get("desvio"), 1, True) if r.get("desvio") is not None else "n/d",
                            f"{n(pct)}%" if pct is not None else "n/d"])
     erro = v.get("erro_por_modelo", {})
@@ -71,14 +71,21 @@ def sec_verificacao(L):
     nota_erro = "; ".join(f"{dict(MODS).get(k, k)} {n(x['erro_abs_medio'], 1)} mm (viés {n(x['vies_medio'], 1, True)})"
                           for k, x in ranking)
     acum_ate = (L.get("acumulado_mes") or {}).get("ate")
+    cx = v.get("imerg_x_merge")
+    if v.get("fonte_obs2") and cx:
+        nota_imerg = (f" IMERG: {v['fonte_obs2']}, mesma janela, só para comparação (o desvio e o erro dos modelos usam o "
+                      f"{v['fonte_obs']}); IMERG − MERGE: diferença média de {n(cx['dif_abs_media'], 1)} mm por bacia "
+                      f"(viés {n(cx['vies_medio'], 1, True)}).")
+    else:
+        nota_imerg = " IMERG: indisponível nesta coleta."
     return {"titulo": "Chuva realizada D-1 x prevista", "tabela": {
-        "colunas": ["Bacia", "Realizado", "GFS", "GEFS", "ECMWF", "AIFS", "Desvio", "Mês % clima"],
-        "larguras": [2.3, 1, 0.9, 0.9, 0.9, 0.9, 0.9, 1.1],
+        "colunas": ["Bacia", "Realizado", "IMERG", "GFS", "GEFS", "ECMWF", "AIFS", "Desvio", "Mês % clima"],
+        "larguras": [2.1, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 1.05],
         "linhas": linhas,
         "nota": (f"Chuva em mm, média na bacia, janela 12Z de {br((dt.date.fromisoformat(v['dia']) - dt.timedelta(days=1)).isoformat())} "
                  f"a 12Z de {br(v['dia'])}. Realizado: {v['fonte_obs']}. Previsto: rodada {rodada_txt(v['rodada_prevista'])} "
                  f"(antecedência de 12 a 36h). Desvio = realizado − média dos modelos. Mês % clima: acumulado até "
-                 f"{br(acum_ate)} sobre a climatologia mensal. Erro absoluto médio por bacia: {nota_erro or 'n/d'}.")},
+                 f"{br(acum_ate)} sobre a climatologia mensal. Erro absoluto médio por bacia: {nota_erro or 'n/d'}." + nota_imerg)},
         "bullets": ["[PREENCHER: 1–2 bullets — qual modelo errou mais, onde e para que lado; o que isso sugere para a leitura dos modelos hoje]"]}
 
 
@@ -219,7 +226,7 @@ def montar(L, pasta="."):
         "leitura_trading": ["[PREENCHER: 3–5 itens por submercado; diferenciar fato de interpretação]"],
         "fontes": [
             {"titulo": "Coleta squadra-clima: GFS/GEFS (NOAA), ECMWF IFS/ENS/AIFS (ECMWF Open Data, CC BY 4.0), "
-                       "MERGE/CPTEC, ONS Dados Abertos, NOAA CPC", "url": ""},
+                       "MERGE/CPTEC, NASA GPM IMERG, ONS Dados Abertos, NOAA CPC", "url": ""},
         ],
     }
 

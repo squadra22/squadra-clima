@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 60
     env:
       TQDM_DISABLE: "1"
+      IMERG_EMAIL: ${{ secrets.IMERG_EMAIL }}   # e-mail cadastrado na PPS/NASA (vazio = etapa IMERG pulada)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

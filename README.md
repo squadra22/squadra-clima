@@ -8,6 +8,7 @@ Coleta diária automática (GitHub Actions) que alimenta o **Relatório Diário 
 |---|---|---|
 | Previsão de chuva por bacia (rodada 00z) | GFS 0,25° e GEFS média (NOAA/NOMADS), ECMWF IFS, ECMWF ENS (51 membros) e ECMWF AIFS (ECMWF Open Data) | `data/previsoes/<rodada>_<modelo>.json` |
 | Chuva observada por bacia | MERGE/CPTEC (reserva: CPC Unified Gauge/NOAA) | `data/observado/<dia>.json` |
+| Chuva observada por bacia, 2ª fonte | NASA GPM IMERG Late (reserva: Early), GeoTIFF "1day" 0,1° da PPS, mesma janela 12Z→12Z; precisa do secret `IMERG_EMAIL` | `data/observado_imerg/<dia>.json` |
 | Realizado D-1 x previsto | observado do último dia x rodada 00z do dia anterior (lead 12–36h) | `latest.json → verificacao_d1` |
 | Acumulado do mês e % da climatologia | soma do observado + `data/climatologia_bacias.csv` | `latest.json → acumulado_mes` |
 | EAR, ENA e carga | ONS – Dados Abertos | `latest.json → ear / ena / carga` |
@@ -21,6 +22,12 @@ Consolidado: `data/latest.json` (máquina) e `data/latest.md` (leitura rápida).
 - Semana 1 = dias 1–7; semana 2 = dias 8–14 a partir da rodada 00z.
 - Bacias: contornos **aproximados** (`clima/bacias.py`). Para usar contornos oficiais, grave `data/bacias.geojson` (properties.nome igual aos nomes das bacias).
 - Climatologia mensal: preencher `data/climatologia_bacias.csv` (out e nov já preenchidos).
+
+## IMERG (segunda fonte de realizado)
+1. Cadastre um e-mail na PPS/NASA: https://registration.pps.eosdis.nasa.gov (gratuito; o e-mail é usuário e senha).
+2. No GitHub: Settings → Secrets and variables → Actions → **New repository secret** `IMERG_EMAIL` com esse e-mail.
+3. A coleta grava `data/observado_imerg/<dia>.json`, prefere o Late (~14h de latência) e troca o Early pelo Late quando ele sair.
+O desvio e o erro dos modelos continuam calculados contra o MERGE; o IMERG entra como coluna de comparação na tabela D-1.
 
 ## Rodar manualmente
 GitHub → **Actions** → *Coleta diária de clima* → **Run workflow** (opcionalmente com uma data).

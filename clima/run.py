@@ -3,7 +3,8 @@
 Uso: python -m clima.run [--data AAAA-MM-DD] [--so modelos,observado,setor]
 Saídas:
   data/previsoes/<rodada>_<modelo>.json   arquivo de cada rodada (para verificação futura)
-  data/observado/<dia>.json               chuva observada por bacia (janela 12Z→12Z)
+  data/observado/<dia>.json               chuva observada por bacia (janela 12Z→12Z), MERGE/CPTEC
+  data/observado_imerg/<dia>.json         idem, NASA GPM IMERG Late/Early (precisa do secret IMERG_EMAIL)
   data/latest.json                        consolidado consumido pelo relatório diário
   data/latest.md                          resumo legível
 """
@@ -18,6 +19,7 @@ import traceback
 from . import bacias as B
 from .modelos import MODELOS
 from .observado import observado, dias_para_coletar
+from . import imerg as IM
 from . import setor
 from .vento import VENTO
 
@@ -25,6 +27,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(RAIZ, "data")
 P_PREV = os.path.join(DATA, "previsoes")
 P_OBS = os.path.join(DATA, "observado")
+P_IMERG = os.path.join(DATA, "observado_imerg")
 
 
 def _w(path, obj):
@@ -99,7 +102,20 @@ def verificacao(dia_obs):
         if pares:
             erro[k] = {"vies_medio": round(sum(p - o for o, p in pares) / len(pares), 1),
                        "erro_abs_medio": round(sum(abs(p - o) for o, p in pares) / len(pares), 1)}
+    # segunda fonte de realizado: IMERG (mesma janela), só para comparação
+    im_f = os.path.join(P_IMERG, f"{dia_obs.isoformat()}.json")
+    im = _r(im_f) if os.path.exists(im_f) else None
+    comp_imerg = None
+    if im:
+        for b in linhas:
+            linhas[b]["obs_imerg"] = im["bacias"].get(b)
+        pares = [(r["obs"], r["obs_imerg"]) for r in linhas.values()
+                 if r["obs"] is not None and r.get("obs_imerg") is not None]
+        if pares:
+            comp_imerg = {"vies_medio": round(sum(i - o for o, i in pares) / len(pares), 1),
+                          "dif_abs_media": round(sum(abs(i - o) for o, i in pares) / len(pares), 1)}
     return {"dia": dia_obs.isoformat(), "fonte_obs": obs["fonte"], "rodada_prevista": rodada,
+            "fonte_obs2": im["fonte"] if im else None, "imerg_x_merge": comp_imerg,
             "bacias": linhas, "erro_por_modelo": erro}
 
 
@@ -174,6 +190,20 @@ def main():
                 except Exception:  # noqa
                     traceback.print_exc()
             status["observado"] = f"ok ({novos} dia(s) novo(s))"
+            if IM.credencial():
+                novos_im, falhas_im = 0, 0
+                for d in IM.dias_para_coletar(hoje, P_IMERG):
+                    try:
+                        o = IM.imerg(d, masc)
+                        if o:
+                            _w(os.path.join(P_IMERG, f"{d.isoformat()}.json"), o)
+                            novos_im += 1
+                    except Exception:  # noqa
+                        falhas_im += 1
+                        traceback.print_exc()
+                status["imerg"] = f"ok ({novos_im} dia(s) novo(s))" + (f", {falhas_im} falha(s)" if falhas_im else "")
+            else:
+                status["imerg"] = "pulado: sem credencial (secret IMERG_EMAIL)"
             disp = sorted(f[:10] for f in os.listdir(P_OBS)) if os.path.isdir(P_OBS) else []
             if disp:
                 ult = dt.date.fromisoformat(disp[-1])
@@ -222,9 +252,9 @@ def resumo_md(L):
     v = L.get("verificacao_d1")
     if v:
         out += ["", f"## Chuva observada {v['dia']} x prevista (rodada {v['rodada_prevista']}) — mm",
-                "| Bacia | Obs | GFS | GEFS | ECMWF | AIFS | Desvio |", "|---|---|---|---|---|---|---|"]
+                "| Bacia | MERGE | IMERG | GFS | GEFS | ECMWF | AIFS | Desvio |", "|---|---|---|---|---|---|---|---|"]
         for b, r in v["bacias"].items():
-            out.append(f"| {b} | {_f(r['obs'])} | {_f(r.get('gfs'))} | {_f(r.get('gefs'))} | "
+            out.append(f"| {b} | {_f(r['obs'])} | {_f(r.get('obs_imerg'))} | {_f(r.get('gfs'))} | {_f(r.get('gefs'))} | "
                        f"{_f(r.get('ecmwf'))} | {_f(r.get('aifs'))} | {_f(r.get('desvio'))} |")
     p = L.get("previsoes")
     if p:
