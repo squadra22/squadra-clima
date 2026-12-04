@@ -1,5 +1,5 @@
 # Coleta squadra-clima — 2026-12-04
-Gerado em 2026-12-04T13:17 UTC
+Gerado em 2026-12-04T14:49 UTC
 
 ## Status das fontes
 - **gfs**: ok (rodada 2026120400)
@@ -7,7 +7,7 @@ Gerado em 2026-12-04T13:17 UTC
 - **ecmwf**: ok (rodada 2026120400)
 - **ecmwf_ens**: ok (rodada 2026120400)
 - **aifs**: ok (rodada 2026120400)
-- **observado**: ok (1 dia(s) novo(s))
+- **observado**: ok (0 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
 - **carga**: ok
@@ -19,7 +19,7 @@ Gerado em 2026-12-04T13:17 UTC
 - **vento_aifs**: ok (rodada 2026101400)
 - **eolica**: ok
 - **eolica_prev_ons**: ok
-- **imerg**: ok (0 dia(s) novo(s))
+- **imerg**: erro; 4 dia(s) sem IMERG — 03/12: late: HTTP 401 ao listar https://jsimpsonhttps.pps.eosdis.nasa.gov/imerg/gis/2026/12/ | early: HTTP 401 ao listar https://jsimpsonhttps.pps.eosdis.nasa.gov/imerg/gis/early/2026/12/
 
 ## ENOS (CPC, semana 25NOV2026)
 Niño 1+2 +5.9 · Niño 3 +4.7 · Niño 3.4 +3.4 (+0.1 na semana) · Niño 4 +1.6 °C
