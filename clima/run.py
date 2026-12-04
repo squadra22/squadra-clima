@@ -191,17 +191,19 @@ def main():
                     traceback.print_exc()
             status["observado"] = f"ok ({novos} dia(s) novo(s))"
             if IM.credencial():
-                novos_im, falhas_im = 0, 0
+                novos_im, erros_im = 0, []
                 for d in IM.dias_para_coletar(hoje, P_IMERG):
                     try:
                         o = IM.imerg(d, masc)
-                        if o:
-                            _w(os.path.join(P_IMERG, f"{d.isoformat()}.json"), o)
-                            novos_im += 1
-                    except Exception:  # noqa
-                        falhas_im += 1
-                        traceback.print_exc()
-                status["imerg"] = f"ok ({novos_im} dia(s) novo(s))" + (f", {falhas_im} falha(s)" if falhas_im else "")
+                        _w(os.path.join(P_IMERG, f"{d.isoformat()}.json"), o)
+                        novos_im += 1
+                    except Exception as e:  # noqa
+                        erros_im.append(str(e)[:400])
+                        print(f"IMERG {d}: {e}")
+                st = f"ok ({novos_im} dia(s) novo(s))" if novos_im else "erro"
+                if erros_im:  # mostra o motivo do dia mais recente que falhou
+                    st += f"; {len(erros_im)} dia(s) sem IMERG — {erros_im[0]}"
+                status["imerg"] = st
             else:
                 status["imerg"] = "pulado: sem credencial (secret IMERG_EMAIL)"
             disp = sorted(f[:10] for f in os.listdir(P_OBS)) if os.path.isdir(P_OBS) else []
