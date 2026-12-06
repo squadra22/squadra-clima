@@ -1,5 +1,5 @@
 # Coleta squadra-clima — 2026-12-06
-Gerado em 2026-12-06T15:42 UTC
+Gerado em 2026-12-06T18:11 UTC
 
 ## Status das fontes
 - **gfs**: ok (rodada 2026120600)
@@ -7,7 +7,7 @@ Gerado em 2026-12-06T15:42 UTC
 - **ecmwf**: ok (rodada 2026120600)
 - **ecmwf_ens**: ok (rodada 2026120600)
 - **aifs**: ok (rodada 2026120600)
-- **observado**: ok (0 dia(s) novo(s))
+- **observado**: ok (1 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
 - **carga**: ok
@@ -19,34 +19,34 @@ Gerado em 2026-12-06T15:42 UTC
 - **vento_aifs**: ok (rodada 2026101400)
 - **eolica**: ok
 - **eolica_prev_ons**: ok
-- **imerg**: ok (1 dia(s) novo(s))
+- **imerg**: erro
 - **series**: ok
 
 ## ENOS (CPC, semana 25NOV2026)
 Niño 1+2 +5.9 · Niño 3 +4.7 · Niño 3.4 +3.4 (+0.1 na semana) · Niño 4 +1.6 °C
 
-## Chuva observada 2026-12-05 x prevista (rodada 2026120400) — mm
+## Chuva observada 2026-12-06 x prevista (rodada 2026120500) — mm
 | Bacia | MERGE | IMERG | GFS | GEFS | ECMWF | AIFS | Desvio |
 |---|---|---|---|---|---|---|---|
-| Jacuí | 0 | 1.1 | 0 | 0 | 0 | 0 | 0 |
-| Uruguai | 0.1 | 3.3 | 0.2 | 0.4 | 0.1 | 0.1 | -0.1 |
-| Iguaçu | 0.1 | 1.9 | 0.9 | 1.6 | 0.4 | 1.5 | -1 |
-| Baixo Paraná | 1.8 | 4.3 | 1.8 | 2.6 | 1.8 | 4.5 | -0.9 |
-| Alto Paraná | 5.6 | 12.6 | 11.2 | 11.9 | 7.7 | 12 | -5.1 |
-| Paranapanema | 1.1 | 6.3 | 3.2 | 4.6 | 5 | 5.6 | -3.5 |
-| Tietê | 2.7 | 7.4 | 6.3 | 5.9 | 7.6 | 5.8 | -3.7 |
-| Baixo Grande | 7.1 | 9.3 | 14.5 | 12.9 | 9.2 | 11.9 | -5 |
-| Alto Grande | 1.1 | 3.7 | 8.2 | 7.9 | 3.4 | 4.2 | -4.8 |
-| Baixo Paranaíba | 8.8 | 11.8 | 9 | 14 | 3.4 | 7.6 | 0.3 |
-| Alto Paranaíba | 10.1 | 15.1 | 9.1 | 10.6 | 8.3 | 12.9 | -0.1 |
-| Alto São Francisco | 7.4 | 13.3 | 10.8 | 16.9 | 9.2 | 9 | -4.1 |
-| Alto Tocantins | 5.1 | 7.9 | 1.4 | 1.7 | 4.5 | 4.4 | 2.1 |
-| Madeira | 3.5 | 2.1 | 7.4 | 6.4 | 8.3 | 8.9 | -4.3 |
-| Médio São Francisco | 1 | 1.8 | 0.1 | 0.2 | 1 | 0.8 | 0.5 |
-| Baixo São Francisco | 0 | 0 | 0.3 | 0.1 | 1 | 0.3 | -0.4 |
-| Baixo Tocantins | 2.7 | 3.4 | 2.6 | 3.7 | 5.4 | 5.6 | -1.6 |
-| Araguaia | 2.1 | 1.7 | 2.5 | 2.8 | 4.9 | 3.9 | -1.4 |
-| Xingu | 2.9 | 3.9 | 2.3 | 3.4 | 4.1 | 4.7 | -0.7 |
+| Jacuí | 0.1 | n/d | 1.8 | 1.4 | 1.9 | 1.7 | -1.6 |
+| Uruguai | 0.1 | n/d | 4.6 | 4.9 | 3 | 2.9 | -3.8 |
+| Iguaçu | 0.1 | n/d | 4.2 | 5.2 | 1.7 | 2.1 | -3.2 |
+| Baixo Paraná | 10 | n/d | 24.6 | 19.2 | 8.2 | 13 | -6.2 |
+| Alto Paraná | 19 | n/d | 8.6 | 11.7 | 10.6 | 14.2 | 7.7 |
+| Paranapanema | 6.4 | n/d | 13.8 | 11.1 | 14.8 | 13.6 | -6.9 |
+| Tietê | 14.3 | n/d | 15.1 | 12.3 | 28.4 | 25.6 | -6.1 |
+| Baixo Grande | 31 | n/d | 22.4 | 25.8 | 30.8 | 24.5 | 5.1 |
+| Alto Grande | 22.2 | n/d | 27.2 | 28.5 | 26 | 21 | -3.5 |
+| Baixo Paranaíba | 15.3 | n/d | 19.4 | 16.2 | 11.9 | 11.3 | 0.6 |
+| Alto Paranaíba | 1.3 | n/d | 23.1 | 18.6 | 9.2 | 8.5 | -13.6 |
+| Alto São Francisco | 4.9 | n/d | 14.2 | 17.2 | 5.8 | 6 | -5.9 |
+| Alto Tocantins | 3.1 | n/d | 0.9 | 1 | 2.4 | 2.6 | 1.4 |
+| Madeira | 1.1 | n/d | 3 | 3.4 | 2.9 | 3.6 | -2.1 |
+| Médio São Francisco | 0.1 | n/d | 0 | 0 | 0.5 | 0.1 | 0 |
+| Baixo São Francisco | 0 | n/d | 0 | 0 | 0.3 | 0 | -0.1 |
+| Baixo Tocantins | 4.3 | n/d | 1.2 | 2.8 | 7 | 6.8 | -0.2 |
+| Araguaia | 8.3 | n/d | 2.7 | 2.8 | 5.6 | 7.1 | 3.8 |
+| Xingu | 5.1 | n/d | 2.7 | 3.2 | 5.2 | 7.5 | 0.4 |
 
 ## Previsão por região — semana 1 (dias 1–7) / semana 2 (dias 8–14), mm
 | Região | GFS | GEFS (média) | ECMWF IFS | ECMWF ENS | ECMWF AIFS |

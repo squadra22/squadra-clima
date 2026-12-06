@@ -1,5 +1,5 @@
 {
- "gerado_em_utc": "2026-12-06T15:42",
+ "gerado_em_utc": "2026-12-06T18:11",
  "data_ref": "2026-12-06",
  "previsoes": {
   "gfs": {
@@ -342,95 +342,95 @@
  },
  "observado_ultimo_dia": {
   "fonte": "MERGE/CPTEC",
-  "dia": "2026-12-05",
+  "dia": "2026-12-06",
   "bacias": {
-   "Jacuí": 0.0,
+   "Jacuí": 0.1,
    "Uruguai": 0.1,
    "Iguaçu": 0.1,
-   "Baixo Paraná": 1.8,
-   "Alto Paraná": 5.6,
-   "Paranapanema": 1.1,
-   "Tietê": 2.7,
-   "Alto Grande": 1.1,
-   "Baixo Grande": 7.1,
-   "Alto Paranaíba": 10.1,
-   "Baixo Paranaíba": 8.8,
-   "Alto São Francisco": 7.4,
-   "Médio São Francisco": 1.0,
+   "Baixo Paraná": 10.0,
+   "Alto Paraná": 19.0,
+   "Paranapanema": 6.4,
+   "Tietê": 14.3,
+   "Alto Grande": 22.2,
+   "Baixo Grande": 31.0,
+   "Alto Paranaíba": 1.3,
+   "Baixo Paranaíba": 15.3,
+   "Alto São Francisco": 4.9,
+   "Médio São Francisco": 0.1,
    "Baixo São Francisco": 0.0,
-   "Alto Tocantins": 5.1,
-   "Araguaia": 2.1,
-   "Baixo Tocantins": 2.7,
-   "Xingu": 2.9,
-   "Madeira": 3.5
+   "Alto Tocantins": 3.1,
+   "Araguaia": 8.3,
+   "Baixo Tocantins": 4.3,
+   "Xingu": 5.1,
+   "Madeira": 1.1
   }
  },
  "acumulado_mes": {
-  "dias": 5,
-  "ate": "2026-12-05",
+  "dias": 6,
+  "ate": "2026-12-06",
   "bacias": {
    "Jacuí": {
-    "mm": 14.1,
+    "mm": 14.2,
     "clima_mes": null,
     "pct_clima": null
    },
    "Uruguai": {
-    "mm": 25.7,
+    "mm": 25.8,
     "clima_mes": null,
     "pct_clima": null
    },
    "Iguaçu": {
-    "mm": 23.8,
+    "mm": 23.9,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Paraná": {
-    "mm": 43.9,
+    "mm": 53.9,
     "clima_mes": null,
     "pct_clima": null
    },
    "Alto Paraná": {
-    "mm": 39.5,
+    "mm": 58.5,
     "clima_mes": null,
     "pct_clima": null
    },
    "Paranapanema": {
-    "mm": 31.0,
+    "mm": 37.4,
     "clima_mes": null,
     "pct_clima": null
    },
    "Tietê": {
-    "mm": 43.1,
+    "mm": 57.4,
     "clima_mes": null,
     "pct_clima": null
    },
    "Alto Grande": {
-    "mm": 33.7,
+    "mm": 55.9,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Grande": {
-    "mm": 30.4,
+    "mm": 61.4,
     "clima_mes": null,
     "pct_clima": null
    },
    "Alto Paranaíba": {
-    "mm": 20.2,
+    "mm": 21.5,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Paranaíba": {
-    "mm": 27.3,
+    "mm": 42.6,
     "clima_mes": null,
     "pct_clima": null
    },
    "Alto São Francisco": {
-    "mm": 19.2,
+    "mm": 24.1,
     "clima_mes": null,
     "pct_clima": null
    },
    "Médio São Francisco": {
-    "mm": 2.4,
+    "mm": 2.5,
     "clima_mes": null,
     "pct_clima": null
    },
@@ -440,249 +440,227 @@
     "pct_clima": null
    },
    "Alto Tocantins": {
-    "mm": 17.2,
+    "mm": 20.3,
     "clima_mes": null,
     "pct_clima": null
    },
    "Araguaia": {
-    "mm": 19.2,
+    "mm": 27.5,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Tocantins": {
-    "mm": 17.1,
+    "mm": 21.4,
     "clima_mes": null,
     "pct_clima": null
    },
    "Xingu": {
-    "mm": 23.5,
+    "mm": 28.6,
     "clima_mes": null,
     "pct_clima": null
    },
    "Madeira": {
-    "mm": 52.3,
+    "mm": 53.4,
     "clima_mes": null,
     "pct_clima": null
    }
   }
  },
  "verificacao_d1": {
-  "dia": "2026-12-05",
+  "dia": "2026-12-06",
   "fonte_obs": "MERGE/CPTEC",
-  "rodada_prevista": "2026120400",
-  "fonte_obs2": "IMERG Late (NASA GPM)",
-  "imerg_x_merge": {
-   "vies_medio": 2.5,
-   "dif_abs_media": 2.7
-  },
+  "rodada_prevista": "2026120500",
+  "fonte_obs2": null,
+  "imerg_x_merge": null,
   "bacias": {
    "Jacuí": {
-    "obs": 0.0,
-    "gfs": 0.0,
-    "gefs": 0.0,
-    "ecmwf": 0.0,
-    "aifs": 0.0,
-    "media_modelos": 0.0,
-    "desvio": 0.0,
-    "obs_imerg": 1.1
+    "obs": 0.1,
+    "gfs": 1.8,
+    "gefs": 1.4,
+    "ecmwf": 1.9,
+    "aifs": 1.7,
+    "media_modelos": 1.7,
+    "desvio": -1.6
    },
    "Uruguai": {
     "obs": 0.1,
-    "gfs": 0.2,
-    "gefs": 0.4,
-    "ecmwf": 0.1,
-    "aifs": 0.1,
-    "media_modelos": 0.2,
-    "desvio": -0.1,
-    "obs_imerg": 3.3
+    "gfs": 4.6,
+    "gefs": 4.9,
+    "ecmwf": 3.0,
+    "aifs": 2.9,
+    "media_modelos": 3.9,
+    "desvio": -3.8
    },
    "Iguaçu": {
     "obs": 0.1,
-    "gfs": 0.9,
-    "gefs": 1.6,
-    "ecmwf": 0.4,
-    "aifs": 1.5,
-    "media_modelos": 1.1,
-    "desvio": -1.0,
-    "obs_imerg": 1.9
+    "gfs": 4.2,
+    "gefs": 5.2,
+    "ecmwf": 1.7,
+    "aifs": 2.1,
+    "media_modelos": 3.3,
+    "desvio": -3.2
    },
    "Baixo Paraná": {
-    "obs": 1.8,
-    "gfs": 1.8,
-    "gefs": 2.6,
-    "ecmwf": 1.8,
-    "aifs": 4.5,
-    "media_modelos": 2.7,
-    "desvio": -0.9,
-    "obs_imerg": 4.3
+    "obs": 10.0,
+    "gfs": 24.6,
+    "gefs": 19.2,
+    "ecmwf": 8.2,
+    "aifs": 13.0,
+    "media_modelos": 16.2,
+    "desvio": -6.2
    },
    "Alto Paraná": {
-    "obs": 5.6,
-    "gfs": 11.2,
-    "gefs": 11.9,
-    "ecmwf": 7.7,
-    "aifs": 12.0,
-    "media_modelos": 10.7,
-    "desvio": -5.1,
-    "obs_imerg": 12.6
+    "obs": 19.0,
+    "gfs": 8.6,
+    "gefs": 11.7,
+    "ecmwf": 10.6,
+    "aifs": 14.2,
+    "media_modelos": 11.3,
+    "desvio": 7.7
    },
    "Paranapanema": {
-    "obs": 1.1,
-    "gfs": 3.2,
-    "gefs": 4.6,
-    "ecmwf": 5.0,
-    "aifs": 5.6,
-    "media_modelos": 4.6,
-    "desvio": -3.5,
-    "obs_imerg": 6.3
+    "obs": 6.4,
+    "gfs": 13.8,
+    "gefs": 11.1,
+    "ecmwf": 14.8,
+    "aifs": 13.6,
+    "media_modelos": 13.3,
+    "desvio": -6.9
    },
    "Tietê": {
-    "obs": 2.7,
-    "gfs": 6.3,
-    "gefs": 5.9,
-    "ecmwf": 7.6,
-    "aifs": 5.8,
-    "media_modelos": 6.4,
-    "desvio": -3.7,
-    "obs_imerg": 7.4
+    "obs": 14.3,
+    "gfs": 15.1,
+    "gefs": 12.3,
+    "ecmwf": 28.4,
+    "aifs": 25.6,
+    "media_modelos": 20.4,
+    "desvio": -6.1
    },
    "Baixo Grande": {
-    "obs": 7.1,
-    "gfs": 14.5,
-    "gefs": 12.9,
-    "ecmwf": 9.2,
-    "aifs": 11.9,
-    "media_modelos": 12.1,
-    "desvio": -5.0,
-    "obs_imerg": 9.3
+    "obs": 31.0,
+    "gfs": 22.4,
+    "gefs": 25.8,
+    "ecmwf": 30.8,
+    "aifs": 24.5,
+    "media_modelos": 25.9,
+    "desvio": 5.1
    },
    "Alto Grande": {
-    "obs": 1.1,
-    "gfs": 8.2,
-    "gefs": 7.9,
-    "ecmwf": 3.4,
-    "aifs": 4.2,
-    "media_modelos": 5.9,
-    "desvio": -4.8,
-    "obs_imerg": 3.7
+    "obs": 22.2,
+    "gfs": 27.2,
+    "gefs": 28.5,
+    "ecmwf": 26.0,
+    "aifs": 21.0,
+    "media_modelos": 25.7,
+    "desvio": -3.5
    },
    "Baixo Paranaíba": {
-    "obs": 8.8,
-    "gfs": 9.0,
-    "gefs": 14.0,
-    "ecmwf": 3.4,
-    "aifs": 7.6,
-    "media_modelos": 8.5,
-    "desvio": 0.3,
-    "obs_imerg": 11.8
+    "obs": 15.3,
+    "gfs": 19.4,
+    "gefs": 16.2,
+    "ecmwf": 11.9,
+    "aifs": 11.3,
+    "media_modelos": 14.7,
+    "desvio": 0.6
    },
    "Alto Paranaíba": {
-    "obs": 10.1,
-    "gfs": 9.1,
-    "gefs": 10.6,
-    "ecmwf": 8.3,
-    "aifs": 12.9,
-    "media_modelos": 10.2,
-    "desvio": -0.1,
-    "obs_imerg": 15.1
+    "obs": 1.3,
+    "gfs": 23.1,
+    "gefs": 18.6,
+    "ecmwf": 9.2,
+    "aifs": 8.5,
+    "media_modelos": 14.9,
+    "desvio": -13.6
    },
    "Alto São Francisco": {
-    "obs": 7.4,
-    "gfs": 10.8,
-    "gefs": 16.9,
-    "ecmwf": 9.2,
-    "aifs": 9.0,
-    "media_modelos": 11.5,
-    "desvio": -4.1,
-    "obs_imerg": 13.3
+    "obs": 4.9,
+    "gfs": 14.2,
+    "gefs": 17.2,
+    "ecmwf": 5.8,
+    "aifs": 6.0,
+    "media_modelos": 10.8,
+    "desvio": -5.9
    },
    "Alto Tocantins": {
-    "obs": 5.1,
-    "gfs": 1.4,
-    "gefs": 1.7,
-    "ecmwf": 4.5,
-    "aifs": 4.4,
-    "media_modelos": 3.0,
-    "desvio": 2.1,
-    "obs_imerg": 7.9
+    "obs": 3.1,
+    "gfs": 0.9,
+    "gefs": 1.0,
+    "ecmwf": 2.4,
+    "aifs": 2.6,
+    "media_modelos": 1.7,
+    "desvio": 1.4
    },
    "Madeira": {
-    "obs": 3.5,
-    "gfs": 7.4,
-    "gefs": 6.4,
-    "ecmwf": 8.3,
-    "aifs": 8.9,
-    "media_modelos": 7.8,
-    "desvio": -4.3,
-    "obs_imerg": 2.1
+    "obs": 1.1,
+    "gfs": 3.0,
+    "gefs": 3.4,
+    "ecmwf": 2.9,
+    "aifs": 3.6,
+    "media_modelos": 3.2,
+    "desvio": -2.1
    },
    "Médio São Francisco": {
-    "obs": 1.0,
-    "gfs": 0.1,
-    "gefs": 0.2,
-    "ecmwf": 1.0,
-    "aifs": 0.8,
-    "media_modelos": 0.5,
-    "desvio": 0.5,
-    "obs_imerg": 1.8
+    "obs": 0.1,
+    "gfs": 0.0,
+    "gefs": 0.0,
+    "ecmwf": 0.5,
+    "aifs": 0.1,
+    "media_modelos": 0.1,
+    "desvio": 0.0
    },
    "Baixo São Francisco": {
     "obs": 0.0,
-    "gfs": 0.3,
-    "gefs": 0.1,
-    "ecmwf": 1.0,
-    "aifs": 0.3,
-    "media_modelos": 0.4,
-    "desvio": -0.4,
-    "obs_imerg": 0.0
+    "gfs": 0.0,
+    "gefs": 0.0,
+    "ecmwf": 0.3,
+    "aifs": 0.0,
+    "media_modelos": 0.1,
+    "desvio": -0.1
    },
    "Baixo Tocantins": {
-    "obs": 2.7,
-    "gfs": 2.6,
-    "gefs": 3.7,
-    "ecmwf": 5.4,
-    "aifs": 5.6,
-    "media_modelos": 4.3,
-    "desvio": -1.6,
-    "obs_imerg": 3.4
+    "obs": 4.3,
+    "gfs": 1.2,
+    "gefs": 2.8,
+    "ecmwf": 7.0,
+    "aifs": 6.8,
+    "media_modelos": 4.5,
+    "desvio": -0.2
    },
    "Araguaia": {
-    "obs": 2.1,
-    "gfs": 2.5,
+    "obs": 8.3,
+    "gfs": 2.7,
     "gefs": 2.8,
-    "ecmwf": 4.9,
-    "aifs": 3.9,
-    "media_modelos": 3.5,
-    "desvio": -1.4,
-    "obs_imerg": 1.7
+    "ecmwf": 5.6,
+    "aifs": 7.1,
+    "media_modelos": 4.5,
+    "desvio": 3.8
    },
    "Xingu": {
-    "obs": 2.9,
-    "gfs": 2.3,
-    "gefs": 3.4,
-    "ecmwf": 4.1,
-    "aifs": 4.7,
-    "media_modelos": 3.6,
-    "desvio": -0.7,
-    "obs_imerg": 3.9
+    "obs": 5.1,
+    "gfs": 2.7,
+    "gefs": 3.2,
+    "ecmwf": 5.2,
+    "aifs": 7.5,
+    "media_modelos": 4.7,
+    "desvio": 0.4
    }
   },
   "erro_por_modelo": {
    "gfs": {
-    "vies_medio": 1.5,
-    "erro_abs_medio": 2.2
+    "vies_medio": 2.3,
+    "erro_abs_medio": 5.7
    },
    "gefs": {
-    "vies_medio": 2.3,
-    "erro_abs_medio": 2.8
+    "vies_medio": 2.0,
+    "erro_abs_medio": 4.7
    },
    "ecmwf": {
-    "vies_medio": 1.2,
-    "erro_abs_medio": 2.0
+    "vies_medio": 1.6,
+    "erro_abs_medio": 3.4
    },
    "aifs": {
-    "vies_medio": 2.1,
-    "erro_abs_medio": 2.4
+    "vies_medio": 1.3,
+    "erro_abs_medio": 3.3
    }
   }
  },
@@ -766,7 +744,7 @@
   "ecmwf": "ok (rodada 2026120600)",
   "ecmwf_ens": "ok (rodada 2026120600)",
   "aifs": "ok (rodada 2026120600)",
-  "observado": "ok (0 dia(s) novo(s))",
+  "observado": "ok (1 dia(s) novo(s))",
   "ear": "ok",
   "ena": "ok",
   "carga": "ok",
@@ -778,7 +756,7 @@
   "vento_aifs": "ok (rodada 2026101400)",
   "eolica": "ok",
   "eolica_prev_ons": "ok",
-  "imerg": "ok (1 dia(s) novo(s))",
+  "imerg": "erro",
   "series": "ok"
  },
  "cmo": {

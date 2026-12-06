@@ -1,0 +1,25 @@
+{
+ "fonte": "MERGE/CPTEC",
+ "dia": "2026-12-06",
+ "bacias": {
+  "Jacuí": 0.1,
+  "Uruguai": 0.1,
+  "Iguaçu": 0.1,
+  "Baixo Paraná": 10.0,
+  "Alto Paraná": 19.0,
+  "Paranapanema": 6.4,
+  "Tietê": 14.3,
+  "Alto Grande": 22.2,
+  "Baixo Grande": 31.0,
+  "Alto Paranaíba": 1.3,
+  "Baixo Paranaíba": 15.3,
+  "Alto São Francisco": 4.9,
+  "Médio São Francisco": 0.1,
+  "Baixo São Francisco": 0.0,
+  "Alto Tocantins": 3.1,
+  "Araguaia": 8.3,
+  "Baixo Tocantins": 4.3,
+  "Xingu": 5.1,
+  "Madeira": 1.1
+ }
+}
