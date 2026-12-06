@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """Gerador do Relatório Diário de Clima & Hidrologia — Squadra Energia.
 
-Uso:  python3 gerar_relatorio.py conteudo.json saida.pdf
+Uso:  python3 gerar_relatorio.py conteudo.json saida.pdf [--cliente]
+
+Também gera os relatórios semanal e mensal (relatorio/periodico.py): chaves opcionais
+"titulo_capa" (título da capa), "resumo_cliente" (bullets do resumo executivo, primeira
+seção) e "interno": true em seções que não vão para clientes. Com --cliente, sai a
+versão para clientes: sem as seções internas, sem a leitura para o trading e com rodapé
+de material informativo.
 
 O JSON segue o esquema abaixo (todas as chaves de seção são opcionais; seções
 vazias aparecem com o aviso "Sem atualização disponível nesta edição"):
@@ -96,12 +102,13 @@ def md(t):
 
 # ---------- página ----------
 class Doc(BaseDocTemplate):
-    def __init__(self, path, meta):
+    def __init__(self, path, meta, cliente=False):
         super().__init__(path, pagesize=A4, leftMargin=16*mm, rightMargin=16*mm,
                          topMargin=36*mm, bottomMargin=16*mm,
-                         title=f"Squadra Energia — Clima & Hidrologia {meta.get('data','')}",
+                         title=f"Squadra Energia — {meta.get('titulo_capa', 'Clima & Hidrologia')} {meta.get('data','')}",
                          author="Squadra Energia")
         self.meta = meta
+        self.cliente = cliente
         w, h = A4
         first = Frame(16*mm, 16*mm, w-32*mm, h-16*mm-44*mm, id="f1")
         later = Frame(16*mm, 16*mm, w-32*mm, h-16*mm-24*mm, id="f2")
@@ -113,7 +120,8 @@ class Doc(BaseDocTemplate):
         c.setStrokeColor(RULE); c.setLineWidth(0.6)
         c.line(16*mm, 11.5*mm, w-16*mm, 11.5*mm)
         c.setFont(F, 7.5); c.setFillColor(MUTED)
-        c.drawString(16*mm, 7.5*mm, "Squadra Energia · Mesa de Trading · Uso interno")
+        c.drawString(16*mm, 7.5*mm, "Squadra Energia · Material informativo" if self.cliente
+                     else "Squadra Energia · Mesa de Trading · Uso interno")
         c.drawRightString(w-16*mm, 7.5*mm, f"Página {c.getPageNumber()}")
         c.drawCentredString(w/2, 7.5*mm, "Não constitui recomendação de compra ou venda")
 
@@ -127,12 +135,13 @@ class Doc(BaseDocTemplate):
         c.setFont(F, 11); c.setFillColor(colors.HexColor("#9FD8DF"))
         c.drawString(16*mm + pdfmetrics.stringWidth("SQUADRA ", FB, 11), h-13*mm, "ENERGIA")
         c.setFillColor(colors.white); c.setFont(FB, 20)
-        c.drawString(16*mm, h-25*mm, "Relatório Diário · Clima & Hidrologia")
+        c.drawString(16*mm, h-25*mm, self.meta.get("titulo_capa") or "Relatório Diário · Clima & Hidrologia")
         c.setFont(F, 10); c.setFillColor(colors.HexColor("#C9D6E3"))
         sub = " · ".join(x for x in [self.meta.get("dia_semana"), self.meta.get("data"),
                                      ("Edição " + self.meta["edicao"]) if self.meta.get("edicao") else None] if x)
         c.drawString(16*mm, h-32.5*mm, sub)
-        c.setFont(F, 8); c.drawRightString(w-16*mm, h-13*mm, "Mesa de Trading de Energia")
+        c.setFont(F, 8); c.drawRightString(w-16*mm, h-13*mm, "Inteligência de Mercado" if self.cliente
+                                           else "Mesa de Trading de Energia")
         c.restoreState(); self._rodape(c)
 
     def _interna(self, c, d):
@@ -237,14 +246,15 @@ def titulo_secao(num, txt):
                            ("LEFTPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
     return t
 
-def montar(conteudo, saida):
-    doc = Doc(saida, conteudo)
+def montar(conteudo, saida, cliente=False):
+    doc = Doc(saida, conteudo, cliente)
     larg = doc.width
     story = []
     from reportlab.platypus import NextPageTemplate
     story.append(NextPageTemplate("int"))
-    if conteudo.get("manchete"):
-        box = Table([[Paragraph(md(conteudo["manchete"]), S["manchete"])]], colWidths=[larg])
+    manchete = (conteudo.get("manchete_cliente") if cliente else None) or conteudo.get("manchete")
+    if manchete:
+        box = Table([[Paragraph(md(manchete), S["manchete"])]], colWidths=[larg])
         box.setStyle(TableStyle([("LINEBEFORE", (0, 0), (0, 0), 3, ACCENT),
                                  ("LEFTPADDING", (0, 0), (-1, -1), 10),
                                  ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 4)]))
@@ -253,7 +263,12 @@ def montar(conteudo, saida):
     story.append(Spacer(1, 6))
 
     num = 0
-    for sec in conteudo.get("secoes", []):
+    secoes = list(conteudo.get("secoes", []))
+    if conteudo.get("resumo_cliente"):
+        secoes.insert(0, {"titulo": "Resumo executivo", "bullets": conteudo["resumo_cliente"]})
+    if cliente:
+        secoes = [s for s in secoes if not s.get("interno")]
+    for sec in secoes:
         num += 1
         bloco = [Spacer(1, 8), titulo_secao(num, sec.get("titulo", "")), Spacer(1, 5)]
         vazio = True
@@ -265,6 +280,8 @@ def montar(conteudo, saida):
                 bloco += [Spacer(1, 3), Paragraph(f"<b>{esc(tb['titulo'])}</b>", S["p"])]
             bloco += [Spacer(1, 3)] + tabela(tb, larg) + [Spacer(1, 4)]; vazio = False
         for im in sec.get("imagens", []):
+            if cliente and im.get("cliente") is False:
+                continue
             if os.path.exists(im.get("caminho", "")):
                 from reportlab.platypus import Image as RLImage
                 from reportlab.lib.utils import ImageReader
@@ -273,14 +290,17 @@ def montar(conteudo, saida):
                 if im.get("legenda"):
                     bloco += [Spacer(1, 2), Paragraph(md(im["legenda"]), S["nota"])]
                 bloco.append(Spacer(1, 4)); vazio = False
-        for b in sec.get("bullets", []):
+        bullets = sec.get("bullets", [])
+        if cliente and sec.get("titulo") != "Resumo executivo":
+            bullets = sec.get("bullets_cliente", [])
+        for b in bullets:
             bloco += [Paragraph(md(b), S["bul"], bulletText="•"), Spacer(1, 2)]; vazio = False
         if vazio:
             bloco.append(Paragraph("Sem atualização disponível nesta edição.", S["nota"]))
         story.append(KeepTogether(bloco[:5]))
         story += bloco[5:]
 
-    if conteudo.get("leitura_trading"):
+    if conteudo.get("leitura_trading") and not cliente:
         num += 1
         bloco = [Spacer(1, 8), titulo_secao(num, "Leitura para o trading"), Spacer(1, 5)]
         itens = [[Paragraph(md(x), S["bul"], bulletText="•")] for x in conteudo["leitura_trading"]]
@@ -293,7 +313,7 @@ def montar(conteudo, saida):
                   Paragraph("Interpretação da mesa a partir das fontes citadas; não constitui recomendação de compra ou venda.", S["nota"])]
         story.append(KeepTogether(bloco))
 
-    if conteudo.get("fontes"):
+    if conteudo.get("fontes") and not cliente:
         num += 1
         bloco = [Spacer(1, 8), titulo_secao(num, "Fontes"), Spacer(1, 4)]
         for f in conteudo["fontes"]:
@@ -304,8 +324,9 @@ def montar(conteudo, saida):
     doc.build(story)
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
-        sys.exit("uso: gerar_relatorio.py conteudo.json saida.pdf")
-    with open(sys.argv[1], encoding="utf-8") as fh:
-        montar(json.load(fh), sys.argv[2])
-    print("ok:", sys.argv[2])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 2:
+        sys.exit("uso: gerar_relatorio.py conteudo.json saida.pdf [--cliente]")
+    with open(args[0], encoding="utf-8") as fh:
+        montar(json.load(fh), args[1], cliente="--cliente" in sys.argv)
+    print("ok:", args[1])

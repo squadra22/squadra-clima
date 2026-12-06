@@ -21,6 +21,7 @@ from .modelos import MODELOS
 from .observado import observado, dias_para_coletar
 from . import imerg as IM
 from . import setor
+from . import series
 from .vento import VENTO
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -230,6 +231,12 @@ def main():
             status["enso"] = "ok"
         except Exception as e:  # noqa
             status["enso"] = f"erro: {e}"
+        # séries diárias (ENA, EAR, carga programada x verificada, CMO, eólica) para os relatórios semanal e mensal
+        try:
+            status["series"] = series.atualizar(RAIZ, hoje)
+        except Exception as e:  # noqa
+            status["series"] = f"erro: {e}"
+            traceback.print_exc()
 
     latest["status"] = {**latest.get("status", {}), **status}
     _w(latest_p, latest)

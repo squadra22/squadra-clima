@@ -14,6 +14,7 @@ Coleta diária automática (GitHub Actions) que alimenta o **Relatório Diário 
 | EAR, ENA e carga | ONS – Dados Abertos | `latest.json → ear / ena / carga` |
 | PLD horário (média diária) | CCEE – Dados Abertos | `latest.json → pld` |
 | ENOS (Niño 1+2, 3, 3.4, 4) | NOAA CPC (semanal, base 1991-2020) | `latest.json → enso` |
+| Séries diárias para o semanal e o mensal: ENA, EAR, carga verificada, **carga programada** (API de Carga do ONS), CMO, eólica verificada e programada | ONS – Dados Abertos e API de Carga | `data/series/ons_diario.json` |
 
 Consolidado: `data/latest.json` (máquina) e `data/latest.md` (leitura rápida). Log da última execução: `data/ultimo_log.txt`.
 
@@ -38,3 +39,19 @@ python -m relatorio.base data/latest.json base.json        # tabelas e números 
 # (completar os campos [PREENCHER] com a pesquisa do dia)
 python -m relatorio.gerar_relatorio base.json Squadra_Clima_Hidrologia_AAAA-MM-DD.pdf
 ```
+
+## Relatórios semanal e mensal
+Saem do mesmo gerador de PDF, com dados do repositório: chuva observada (MERGE e IMERG),
+previsões arquivadas (acerto dos modelos por antecedência e por região), séries do ONS
+(`data/series/ons_diario.json`, complementadas pelo histórico do git de `data/latest.json`)
+e a última coleta para a perspectiva. Precisa de clone **com histórico** (sem `--depth 1`).
+
+```
+python -m relatorio.periodico semanal base_semanal.json   # semana anterior (seg–dom)
+python -m relatorio.periodico mensal  base_mensal.json    # mês anterior
+#   opções: --ref AAAA-MM-DD (data de emissão) ou --ini/--fim para um período qualquer
+# (completar os campos [PREENCHER], inclusive "resumo_cliente")
+python -m relatorio.gerar_relatorio base_semanal.json Squadra_Clima_Semanal_AAAA-MM-DD.pdf
+python -m relatorio.gerar_relatorio base_semanal.json Squadra_Clima_Semanal_AAAA-MM-DD_cliente.pdf --cliente
+```
+A versão `--cliente` tira as seções marcadas como internas (acerto dos modelos) e a leitura para o trading.
