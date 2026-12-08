@@ -1,12 +1,12 @@
-# Coleta squadra-clima — 2026-12-07
-Gerado em 2026-12-07T23:13 UTC
+# Coleta squadra-clima — 2026-12-08
+Gerado em 2026-12-08T21:32 UTC
 
 ## Status das fontes
-- **gfs**: ok (rodada 2026120700)
-- **gefs**: ok (rodada 2026120700)
-- **ecmwf**: ok (rodada 2026120700)
-- **ecmwf_ens**: ok (rodada 2026120700)
-- **aifs**: ok (rodada 2026120700)
+- **gfs**: ok (rodada 2026120800)
+- **gefs**: ok (rodada 2026120800)
+- **ecmwf**: ok (rodada 2026120800)
+- **ecmwf_ens**: ok (rodada 2026120800)
+- **aifs**: ok (rodada 2026120800)
 - **observado**: ok (1 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
@@ -25,39 +25,39 @@ Gerado em 2026-12-07T23:13 UTC
 ## ENOS (CPC, semana 02DEC2026)
 Niño 1+2 +6.4 · Niño 3 +4.9 · Niño 3.4 +3.5 (+0.1 na semana) · Niño 4 +1.4 °C
 
-## Chuva observada 2026-12-07 x prevista (rodada 2026120600) — mm
+## Chuva observada 2026-12-08 x prevista (rodada 2026120700) — mm
 | Bacia | MERGE | IMERG | GFS | GEFS | ECMWF | AIFS | Desvio |
 |---|---|---|---|---|---|---|---|
-| Jacuí | 20.7 | n/d | 12.7 | 13 | 13 | 12.9 | 7.8 |
-| Uruguai | 3.5 | n/d | 2.9 | 6.5 | 9.5 | 8 | -3.2 |
-| Iguaçu | 6.4 | n/d | 8.4 | 6.5 | 11.2 | 10.7 | -2.8 |
-| Baixo Paraná | 26.6 | n/d | 18.4 | 12.9 | 6.2 | 15.6 | 13.3 |
-| Alto Paraná | 45.8 | n/d | 24.3 | 20.9 | 23.1 | 29.1 | 21.4 |
-| Paranapanema | 43.3 | n/d | 38.3 | 17.8 | 33.7 | 27.3 | 14 |
-| Tietê | 57.6 | n/d | 38.9 | 20.6 | 41.5 | 35.9 | 23.4 |
-| Baixo Grande | 27.1 | n/d | 19.3 | 18.2 | 22.1 | 25.4 | 5.9 |
-| Alto Grande | 13.3 | n/d | 15 | 17.5 | 18.4 | 16.1 | -3.5 |
-| Baixo Paranaíba | 11.8 | n/d | 20 | 19.1 | 18.6 | 19 | -7.4 |
-| Alto Paranaíba | 2 | n/d | 5.6 | 9.9 | 4.6 | 7.8 | -5 |
-| Alto São Francisco | 1.9 | n/d | 6.2 | 10.3 | 3.3 | 3 | -3.8 |
-| Alto Tocantins | 0.9 | n/d | 0 | 0.1 | 0.9 | 2.1 | 0.1 |
-| Madeira | 3 | n/d | 5.2 | 6.8 | 4.3 | 4.4 | -2.2 |
-| Médio São Francisco | 0 | n/d | 0 | 0 | 0.2 | 0 | -0.1 |
-| Baixo São Francisco | 0 | n/d | 0 | 0.1 | 0 | 0 | 0 |
-| Baixo Tocantins | 0.3 | n/d | 1.1 | 1.7 | 3 | 2.3 | -1.7 |
-| Araguaia | 6.7 | n/d | 2.6 | 3.7 | 9.1 | 8.8 | 0.6 |
-| Xingu | 11.1 | n/d | 2.4 | 3.4 | 10.5 | 12.2 | 4 |
+| Jacuí | 1.3 | n/d | 0 | 0.2 | 0.4 | 0.4 | 1.1 |
+| Uruguai | 0 | n/d | 1.1 | 1.4 | 0.8 | 0.6 | -1 |
+| Iguaçu | 0.1 | n/d | 0.9 | 1.1 | 0.7 | 0.6 | -0.7 |
+| Baixo Paraná | 0 | n/d | 1.3 | 1.4 | 0.5 | 0.4 | -0.9 |
+| Alto Paraná | 3.2 | n/d | 14.9 | 13.7 | 8.8 | 6.4 | -7.8 |
+| Paranapanema | 1.7 | n/d | 3.9 | 6.5 | 7.5 | 3.4 | -3.6 |
+| Tietê | 0.5 | n/d | 5.3 | 9.6 | 10.7 | 3.2 | -6.7 |
+| Baixo Grande | 10.7 | n/d | 4.3 | 7.2 | 10.8 | 11.9 | 2.1 |
+| Alto Grande | 9.7 | n/d | 10.6 | 9.6 | 8.1 | 11.8 | -0.3 |
+| Baixo Paranaíba | 9.9 | n/d | 16.5 | 13 | 8 | 9.5 | -1.9 |
+| Alto Paranaíba | 11.6 | n/d | 5.3 | 7.8 | 10.6 | 12.4 | 2.6 |
+| Alto São Francisco | 10.3 | n/d | 4 | 4.3 | 4.7 | 9.1 | 4.8 |
+| Alto Tocantins | 2.8 | n/d | 2.7 | 1.9 | 2.4 | 4 | 0 |
+| Madeira | 1.9 | n/d | 6.4 | 9.3 | 6.8 | 6.3 | -5.3 |
+| Médio São Francisco | 0.1 | n/d | 0 | 0 | 0.1 | 0.2 | 0 |
+| Baixo São Francisco | 0 | n/d | 0 | 0.1 | 1.6 | 0.3 | -0.5 |
+| Baixo Tocantins | 3.5 | n/d | 0.3 | 0.5 | 3.6 | 2 | 1.9 |
+| Araguaia | 12.7 | n/d | 5.7 | 5.5 | 9.1 | 12.8 | 4.4 |
+| Xingu | 13.2 | n/d | 6.7 | 7.2 | 9.6 | 12.2 | 4.3 |
 
 ## Previsão por região — semana 1 (dias 1–7) / semana 2 (dias 8–14), mm
 | Região | GFS | GEFS (média) | ECMWF IFS | ECMWF ENS | ECMWF AIFS |
 |---|---|---|---|---|---|
-| Sul (Iguaçu/Uruguai/Jacuí) | 143.5 / 139.3 | 135.1 / 79.1 | 128.2 / n/d | 118.9 / 61.1 | 70.3 / 39.8 |
-| SE fio d'água (Paraná/Paranapanema/Tietê) | 91.2 / 113.2 | 79.1 / 79.6 | 86.7 / n/d | 85.8 / 67.5 | 82 / 54 |
-| SE cabeceiras (Grande/Paranaíba/Alto SF) | 47.8 / 62 | 51.6 / 71.9 | 65.5 / n/d | 54.9 / 67.6 | 56.3 / 60.8 |
-| Alto Tocantins | 14.9 / 38.7 | 9.5 / 39.2 | 22 / n/d | 19.1 / 46.1 | 24.7 / 62 |
-| Madeira | 33.4 / 36.3 | 44.4 / 42 | 43.7 / n/d | 41.9 / 61.1 | 44.8 / 65.5 |
-| Norte (Tocantins/Xingu) | 17.3 / 22.3 | 20 / 28.9 | 36.2 / n/d | 32.8 / 45.2 | 32.1 / 58.7 |
-| Nordeste (São Francisco) | 1.9 / 11.7 | 1.6 / 14.2 | 3.7 / n/d | 4.4 / 15 | 2.1 / 9.8 |
+| Sul (Iguaçu/Uruguai/Jacuí) | 165.5 / 31.7 | 179.7 / 45.5 | 160.3 / n/d | 147.4 / 35.5 | 84.9 / 77.6 |
+| SE fio d'água (Paraná/Paranapanema/Tietê) | 133.5 / 51 | 108.9 / 63.9 | 97.9 / n/d | 100 / 49.1 | 95.9 / 74.5 |
+| SE cabeceiras (Grande/Paranaíba/Alto SF) | 56.4 / 62.7 | 75 / 92.6 | 52 / n/d | 43.5 / 68.2 | 52.5 / 55.7 |
+| Alto Tocantins | 15.3 / 38.9 | 18 / 55 | 25.8 / n/d | 23.7 / 46.9 | 25.4 / 31.3 |
+| Madeira | 28.6 / 48 | 33.6 / 28.8 | 43.7 / n/d | 42.4 / 60.6 | 46.5 / 83.4 |
+| Norte (Tocantins/Xingu) | 12.7 / 27.6 | 19 / 41 | 33.9 / n/d | 31.6 / 48.8 | 27.9 / 37.6 |
+| Nordeste (São Francisco) | 1.4 / 14.3 | 4.4 / 26.2 | 3.2 / n/d | 4.7 / 18.3 | 2.8 / 4.8 |
 
 ## EAR (%)
 - Nordeste: {"data": "2026-12-06", "pct": 59.1, "var_7d": 0.6}
