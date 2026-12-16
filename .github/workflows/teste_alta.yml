@@ -32,3 +32,4 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           tr '\r' '\n' < teste_alta.log | grep -v "%|" | tail -c 20000 > t && mv t teste_alta.log
           git add -A data teste_alta.log && git commit -m "Teste alta pressão (dados)" && git push
+# v3
