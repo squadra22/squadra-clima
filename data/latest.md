@@ -1,5 +1,5 @@
 # Coleta squadra-clima — 2026-12-16
-Gerado em 2026-12-16T16:49 UTC
+Gerado em 2026-12-16T17:04 UTC
 
 ## Status das fontes
 - **gfs**: ok (rodada 2026121600)
@@ -64,8 +64,8 @@ Niño 1+2 +6.4 · Niño 3 +4.8 · Niño 3.4 +3.6 (+0.1 na semana) · Niño 4 +1.
 | Nordeste (São Francisco) | 3.4 / 13.2 | 3.2 / 6.9 | 4.7 / n/d | 4.7 / 8.7 | 3.2 / 0.7 |
 
 ## Alta pressão no SE/CO (ECMWF ENS, rodada 2026121600)
-Probabilidade de 5+ dias seguidos em 14 dias: 24% (3+ dias: 58%)
-Por dia: 17/12 0% · 18/12 0% · 19/12 2% · 20/12 8% · 21/12 14% · 22/12 48% · 23/12 78% · 24/12 58% · 25/12 30% · 26/12 30% · 27/12 32% · 28/12 46% · 29/12 58% · 30/12 72%
+Probabilidade de 5+ dias seguidos em 14 dias: 0% (3+ dias: 0%)
+Por dia: 17/12 0% · 18/12 0% · 19/12 0% · 20/12 0% · 21/12 0% · 22/12 0% · 23/12 0% · 24/12 0% · 25/12 0% · 26/12 0% · 27/12 0% · 28/12 0% · 29/12 0% · 30/12 0%
 
 ## EAR (%)
 - Nordeste: {"data": "2026-12-14", "pct": 59.6, "var_7d": 0.4}
