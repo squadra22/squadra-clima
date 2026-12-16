@@ -1,50 +1,103 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 275, in <module>
-    climatologia()
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 258, in climatologia
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 404 Client Error:  for url: https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/Dailies/pressure/hgt.1991.nc.ascii?hgt%5B0:1:364%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
-Wed Dec 16 16:19:30 UTC 2026
-To ensure the stability of our systems and to preserve resources for our operational activities (network, compute, etc.), access to the open-data portal is limited to 500 simultaneous connections. This limit helps us guarantee reliable service for our operational users, especially during periods of high demand. For added reliability, the open-data is replicated across AWS, Azure, and Google Cloud. If you experience difficulties accessing the portal directly, you can also retrieve the data from these cloud platforms.
-
-                                                                
-By downloading data from the ECMWF open data dataset, you agree to the terms: Attribution 4.0 International (CC BY 4.0). Please attribute ECMWF when downloading this data.
-
-                                                                
-
-                                                                
-Traceback (most recent call last):
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/run.py", line 247, in main
-    latest["alta_pressao"], st = AP.coletar(tmp, masc, hoje)
-                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 216, in coletar
-    with open(CLIM, encoding="utf-8") as fh:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/squadra-clima/squadra-clima/data/climatologia_z500.json'
-{
- "gfs": "ok (rodada 2026121600)",
- "gefs": "ok (rodada 2026121600)",
- "ecmwf": "ok (rodada 2026121600)",
- "ecmwf_ens": "ok (rodada 2026121600)",
- "aifs": "ok (rodada 2026121600)",
- "observado": "ok (1 dia(s) novo(s))",
- "ear": "ok",
- "ena": "ok",
- "carga": "ok",
- "pld": "erro: HTTP 403 sem JSON em https://dadosabertos.ccee.org.br/api/3/action/package_show?id=pld_horario: '<meta charset=\"UTF-8\"><title>Acesso bloqueado</title><link rel=icon href=data:,>\\n<style>body{font:13px Arial;color:#555;max-width:580px;margin:12px auto;padding:10px}b{color:#0d0a6e}i{color:#888;font-'",
- "enso": "ok",
- "cmo": "ok",
- "vento_gfs": "ok (rodada 2026101400)",
- "vento_ecmwf": "ok (rodada 2026101400)",
- "vento_aifs": "ok (rodada 2026101400)",
- "eolica": "ok",
- "eolica_prev_ons": "ok",
- "imerg": "ok (1 dia(s) novo(s))",
- "series": "ok",
- "alta_ens": "erro: [Errno 2] No such file or directory: '/home/runner/work/squadra-clima/squadra-clima/data/climatologia_z500.json'"
-}
-Wed Dec 16 16:21:47 UTC 2026
+== 404 https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/Dailies/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Error {
+    code = 404;
+    message = "FileNotFound: No such file or directory";
+};
+== 200 https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis.dailyavgs/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Dataset {
+    Grid {
+     ARRAY:
+        Float32 hgt[time = 3][level = 1][lat = 5][lon = 7];
+     MAPS:
+        Float64 time[time = 3];
+        Float32 level[level = 1];
+        Float32 lat[lat = 5];
+        Float32 lon[lon = 7];
+    } hgt;
+} Datasets/ncep.reanalysis.dailyavgs/pressure/hgt.1991.nc;
+---------------------------------------------
+hgt.hgt[3][1][5][7]
+[0][0][0], 5840.5, 5840.0, 5837.25, 5834.0, 5831.5, 5830.75, 5830.5
+[0][0][1], 5839.5, 5839.0, 5836.25, 5833.0, 5830.5, 5829.0, 5828.7== 404 https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis2/Dailies/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Error {
+    code = 404;
+    message = "FileNotFound: No such file or directory";
+};
+== 200 https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis2.dailyavgs/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Dataset {
+    Grid {
+     ARRAY:
+        Float32 hgt[time = 3][level = 1][lat = 5][lon = 7];
+     MAPS:
+        Float64 time[time = 3];
+        Float32 level[level = 1];
+        Float32 lat[lat = 5];
+        Float32 lon[lon = 7];
+    } hgt;
+} Datasets/ncep.reanalysis2.dailyavgs/pressure/hgt.1991.nc;
+---------------------------------------------
+hgt.hgt[3][1][5][7]
+[0][0][0], 5853.0, 5852.0, 5850.0, 5847.0, 5844.0, 5841.0, 5841.0
+[0][0][1], 5851.0, 5849.0, 5847.0, 5844.0, 5840.0, 5836.0, 5834.0
+[== 404 https://psl.noaa.gov/psd/thredds/dodsC/Datasets/ncep.reanalysis/Dailies/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Error {
+    code = 404;
+    message = "FileNotFound: No such file or directory";
+};
+== 200 https://psl.noaa.gov/psd/thredds/dodsC/Datasets/ncep.reanalysis.dailyavgs/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Dataset {
+    Grid {
+     ARRAY:
+        Float32 hgt[time = 3][level = 1][lat = 5][lon = 7];
+     MAPS:
+        Float64 time[time = 3];
+        Float32 level[level = 1];
+        Float32 lat[lat = 5];
+        Float32 lon[lon = 7];
+    } hgt;
+} Datasets/ncep.reanalysis.dailyavgs/pressure/hgt.1991.nc;
+---------------------------------------------
+hgt.hgt[3][1][5][7]
+[0][0][0], 5840.5, 5840.0, 5837.25, 5834.0, 5831.5, 5830.75, 5830.5
+[0][0][1], 5839.5, 5839.0, 5836.25, 5833.0, 5830.5, 5829.0, 5828.7== 404 https://psl.noaa.gov/psd/thredds/dodsC/Datasets/ncep.reanalysis2/Dailies/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Error {
+    code = 404;
+    message = "FileNotFound: No such file or directory";
+};
+== 200 https://psl.noaa.gov/psd/thredds/dodsC/Datasets/ncep.reanalysis2.dailyavgs/pressure/hgt.1991.nc.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D
+Dataset {
+    Grid {
+     ARRAY:
+        Float32 hgt[time = 3][level = 1][lat = 5][lon = 7];
+     MAPS:
+        Float64 time[time = 3];
+        Float32 level[level = 1];
+        Float32 lat[lat = 5];
+        Float32 lon[lon = 7];
+    } hgt;
+} Datasets/ncep.reanalysis2.dailyavgs/pressure/hgt.1991.nc;
+---------------------------------------------
+hgt.hgt[3][1][5][7]
+[0][0][0], 5853.0, 5852.0, 5850.0, 5847.0, 5844.0, 5841.0, 5841.0
+[0][0][1], 5851.0, 5849.0, 5847.0, 5844.0, 5840.0, 5836.0, 5834.0
+[== 200 https://psl.noaa.gov/thredds/catalog/Datasets/catalog.html
+href="ncep.reanalysis/catalog.html"
+href="ncep.reanalysis.dailyavgs/catalog.html"
+href="ncep.reanalysis.derived/catalog.html"
+href="ncep.reanalysis2/catalog.html"
+href="ncep.reanalysis2.dailyavgs/catalog.html"
+href="ncep.reanalysis2.derived/catalog.html"
+== 200 https://psl.noaa.gov/thredds/catalog/Datasets/ncep.reanalysis/catalog.html
+== 403 https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis/Dailies/pressure/
+== 200 https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.dailyavgs/pressure/
+href="/Datasets/ncep.reanalysis.dailyavgs/"
+href="hgt.1990.nc"
+href="hgt.1991.nc"
+href="hgt.1992.nc"
+href="hgt.1993.nc"
+href="hgt.1994.nc"
+href="hgt.1995.nc"
+href="hgt.1996.nc"
+href="hgt.1997.nc"
+href="hgt.1998.nc"
+href="hgt.1999.nc"
