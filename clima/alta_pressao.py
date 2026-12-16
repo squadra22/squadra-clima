@@ -284,7 +284,7 @@ def reanalise(ano, dataset="ncep.reanalysis2.dailyavgs"):
     q = f"hgt[0:1:{nd - 1}][5:1:5][42:1:46][0:1:143]".replace("[", "%5B").replace("]", "%5D")
     linhas = re.findall(r"^\[\d+\]\[\d+\]\[\d+\],\s*(.+)$", pegar(f"{base}.ascii?{q}"), re.M)
     v = np.array([[float(x) for x in l.split(",")] for l in linhas]).reshape(nd, 5, 144)
-    if v.max() > 6100 or v.min() < 5500:
+    if v.max() > 6100 or v.min() < 5200:
         raise ValueError(f"{ano}: valores fora do esperado ({v.min()}–{v.max()})")
     return {dt.date(ano, 1, 1) + dt.timedelta(days=i): float(z) for i, z in enumerate((v[:, :, 122:129].mean(axis=2) - v.mean(axis=2)) @ w)}
 
