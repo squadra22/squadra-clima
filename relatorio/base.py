@@ -126,6 +126,43 @@ def sec_modelos(L):
             "bullets": ["[PREENCHER: onde os modelos convergem e divergem; dispersão do ENS; vieses conhecidos (marcar como interpretação)]"]}
 
 
+def sec_alta(L):
+    A = L.get("alta_pressao") or {}
+    tit = "Alta pressão no SE/CO: sinal e probabilidade"
+    ens, dets = A.get("ens"), [A[k] for k in ("ecmwf", "aifs", "gfs") if k in A]
+    if not ens and not dets:
+        return {"titulo": tit, "paragrafos": ["Diagnóstico de alta pressão indisponível nesta coleta."]}
+    tabs = []
+    if ens:
+        d = list(ens["prob_dia"])
+        tabs.append({"titulo": f"Probabilidade de dia de alta no SE/CO (% dos {ens['membros']} membros do ECMWF ENS)",
+                     "colunas": [br(x) for x in d], "larguras": [1] * len(d),
+                     "linhas": [[f"{ens['prob_dia'][x]}%" for x in d]]})
+    if dets:
+        linhas = []
+        for m in dets:
+            q = m["seq"]
+            pico = max(m["dias"], key=lambda x: x["desvio"])
+            linhas.append([m["modelo"], rodada_txt(m["rodada"]), f"{m['n_dias']} de {len(m['dias'])}",
+                           f"{q['n']} ({br(q['ini'])} a {br(q['fim'])})" if q["n"] else "nenhum",
+                           f"{n(pico['desvio'], 0, True)} gpm em {br(pico['data'])}"])
+        tabs.append({"titulo": "Modelos determinísticos", "colunas": ["Modelo", "Rodada", "Dias de alta", "Maior sequência (dias)",
+                     "Pico da crista (desvio)"], "larguras": [1, 1, 1, 1.6, 1.5], "linhas": linhas})
+    tabs[-1]["nota"] = ("Dia de alta: crista em 500 hPa (25S–15S, 55W–40W, descontada a média do cinturão tropical) acima do percentil 80 do mês "
+                        "(NCEP/DOE R2, 1991–2020) e chuva abaixo de 2 mm/dia nas cabeceiras do SE. Evento: 5 dias seguidos ou mais."
+                        + (f" Referência: só pela crista, sem exigir tempo seco, ocorre em {fq}% das janelas de 14 dias iniciadas neste mês."
+                           if (fq := (A.get("criterio") or {}).get("freq_clim_crista")) is not None else ""))
+    b = []
+    if ens:
+        ant = A.get("ens_anterior")
+        b.append(f"**Evento de 5 dias ou mais nos próximos 14 dias: {ens['prob_evento']}%** dos membros do ENS (rodada "
+                 f"{rodada_txt(ens['rodada'])})" + (f"; era {ant['prob_evento']}% na rodada {rodada_txt(ant['rodada'])}" if ant else "")
+                 + f". Sequência de 3 dias ou mais: {ens['prob_3dias']}%.")
+    b.append("[PREENCHER: alta pressão — o que mudou desde a rodada anterior, concordância entre modelos e boletins, efeito em "
+             "chuva, carga e ponta (interpretação)]")
+    return {"titulo": tit, "tabelas": tabs, "bullets": b}
+
+
 def sec_curto_prazo():
     return {"titulo": "Previsão consolidada: curto prazo",
             "bullets": ["[PREENCHER: 3–5 bullets por janela — frentes, ZCAS, calor/frio, eólica NE e Sul — a partir dos boletins do dia]"]}
@@ -222,7 +259,7 @@ def montar(L, pasta="."):
         "data": hoje.strftime("%d/%m/%Y"), "dia_semana": DIAS[hoje.weekday()], "edicao": "",
         "manchete": "[PREENCHER: 1–3 frases — o que mudou desde ontem e por que importa]",
         "kpis": kpis(L),
-        "secoes": [sec_enos(L), sec_verificacao(L), sec_modelos(L), sec_curto_prazo(), sec_eolica(L, pasta), sec_hidro(L), sec_preco(L)],
+        "secoes": [sec_enos(L), sec_verificacao(L), sec_modelos(L), sec_alta(L), sec_curto_prazo(), sec_eolica(L, pasta), sec_hidro(L), sec_preco(L)],
         "leitura_trading": ["[PREENCHER: 3–5 itens por submercado; diferenciar fato de interpretação]"],
         "fontes": [
             {"titulo": "Coleta squadra-clima: GFS/GEFS (NOAA), ECMWF IFS/ENS/AIFS (ECMWF Open Data, CC BY 4.0), "

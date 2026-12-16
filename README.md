@@ -7,6 +7,7 @@ Coleta diária automática (GitHub Actions) que alimenta o **Relatório Diário 
 | Bloco | Fonte | Saída |
 |---|---|---|
 | Previsão de chuva por bacia (rodada 00z) | GFS 0,25° e GEFS média (NOAA/NOMADS), ECMWF IFS, ECMWF ENS (51 membros) e ECMWF AIFS (ECMWF Open Data) | `data/previsoes/<rodada>_<modelo>.json` |
+| Alta pressão no SE/CO (crista em 500 hPa + tempo seco nas cabeceiras): dias por modelo e probabilidade de 5+ dias seguidos | ECMWF ENS (50 membros), IFS, AIFS e GFS; referência NCEP/DOE R2 1991–2020 | `latest.json → alta_pressao`, `data/alta_pressao/<rodada>.json` |
 | Chuva observada por bacia | MERGE/CPTEC (reserva: CPC Unified Gauge/NOAA) | `data/observado/<dia>.json` |
 | Chuva observada por bacia, 2ª fonte | NASA GPM IMERG Late (reserva: Early), GeoTIFF "1day" 0,1° da PPS, mesma janela 12Z→12Z; precisa do secret `IMERG_EMAIL` | `data/observado_imerg/<dia>.json` |
 | Realizado D-1 x previsto | observado do último dia x rodada 00z do dia anterior (lead 12–36h) | `latest.json → verificacao_d1` |
