@@ -1,12 +1,12 @@
 # Coleta squadra-clima — 2026-12-16
-Gerado em 2026-12-16T04:31 UTC
+Gerado em 2026-12-16T16:19 UTC
 
 ## Status das fontes
 - **gfs**: ok (rodada 2026121600)
 - **gefs**: ok (rodada 2026121600)
-- **ecmwf**: ok (rodada 2026121500)
-- **ecmwf_ens**: ok (rodada 2026121500)
-- **aifs**: ok (rodada 2026121500)
+- **ecmwf**: ok (rodada 2026121600)
+- **ecmwf_ens**: ok (rodada 2026121600)
+- **aifs**: ok (rodada 2026121600)
 - **observado**: ok (1 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
@@ -21,6 +21,7 @@ Gerado em 2026-12-16T04:31 UTC
 - **eolica_prev_ons**: ok
 - **imerg**: ok (1 dia(s) novo(s))
 - **series**: ok
+- **alta_ens**: erro: [Errno 2] No such file or directory: '/home/runner/work/squadra-clima/squadra-clima/data/climatologia_z500.json'
 
 ## ENOS (CPC, semana 09DEC2026)
 Niño 1+2 +6.4 · Niño 3 +4.8 · Niño 3.4 +3.6 (+0.1 na semana) · Niño 4 +1.4 °C
@@ -51,13 +52,13 @@ Niño 1+2 +6.4 · Niño 3 +4.8 · Niño 3.4 +3.6 (+0.1 na semana) · Niño 4 +1.
 ## Previsão por região — semana 1 (dias 1–7) / semana 2 (dias 8–14), mm
 | Região | GFS | GEFS (média) | ECMWF IFS | ECMWF ENS | ECMWF AIFS |
 |---|---|---|---|---|---|
-| Sul (Iguaçu/Uruguai/Jacuí) | 60.3 / n/d | n/d / n/d | 45.3 / n/d | 54.1 / 99.2 | 29.3 / 97.2 |
-| SE fio d'água (Paraná/Paranapanema/Tietê) | 45.5 / n/d | n/d / n/d | 83.1 / n/d | 77.1 / 51.2 | 71.4 / 15.8 |
-| SE cabeceiras (Grande/Paranaíba/Alto SF) | 39 / n/d | n/d / n/d | 58.6 / n/d | 57.8 / 27.3 | 47.5 / 2.5 |
-| Alto Tocantins | 25.2 / n/d | n/d / n/d | 21.2 / n/d | 23.5 / 25.1 | 25.7 / 3.4 |
-| Madeira | 28.4 / n/d | n/d / n/d | 62 / n/d | 54.6 / 48.4 | 54.7 / 43.6 |
-| Norte (Tocantins/Xingu) | 17.3 / n/d | n/d / n/d | 30.6 / n/d | 30 / 29 | 32.5 / 11.1 |
-| Nordeste (São Francisco) | 3.4 / n/d | n/d / n/d | 4.2 / n/d | 5 / 5.9 | 3.8 / 0.2 |
+| Sul (Iguaçu/Uruguai/Jacuí) | 60.3 / 53.1 | 69.7 / 75.2 | 55.5 / n/d | 54.2 / 71.1 | 34.2 / 36.3 |
+| SE fio d'água (Paraná/Paranapanema/Tietê) | 45.5 / 39.2 | 55.1 / 31.5 | 47.9 / n/d | 43 / 37.5 | 44.7 / 7.1 |
+| SE cabeceiras (Grande/Paranaíba/Alto SF) | 39 / 58.7 | 46.5 / 35.1 | 36.9 / n/d | 37.7 / 24.9 | 33 / 1.3 |
+| Alto Tocantins | 25.2 / 41.5 | 17.6 / 19 | 18.4 / n/d | 19 / 27.3 | 22.6 / 4.8 |
+| Madeira | 28.4 / 37.6 | 25.7 / 22.3 | 41.7 / n/d | 44.7 / 48.8 | 47.6 / 52.4 |
+| Norte (Tocantins/Xingu) | 17.3 / 19.7 | 18.8 / 18.9 | 27.1 / n/d | 27.5 / 28.9 | 34.2 / 21.4 |
+| Nordeste (São Francisco) | 3.4 / 13.2 | 3.2 / 6.9 | 4.7 / n/d | 4.7 / 8.7 | 3.2 / 0.7 |
 
 ## EAR (%)
 - Nordeste: {"data": "2026-12-14", "pct": 59.6, "var_7d": 0.4}
