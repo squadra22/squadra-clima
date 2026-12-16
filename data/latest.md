@@ -1,5 +1,5 @@
 # Coleta squadra-clima — 2026-12-16
-Gerado em 2026-12-16T17:30 UTC
+Gerado em 2026-12-16T19:37 UTC
 
 ## Status das fontes
 - **gfs**: ok (rodada 2026121600)
@@ -7,7 +7,7 @@ Gerado em 2026-12-16T17:30 UTC
 - **ecmwf**: ok (rodada 2026121600)
 - **ecmwf_ens**: ok (rodada 2026121600)
 - **aifs**: ok (rodada 2026121600)
-- **observado**: ok (1 dia(s) novo(s))
+- **observado**: ok (0 dia(s) novo(s))
 - **ear**: ok
 - **ena**: ok
 - **carga**: ok
@@ -21,7 +21,7 @@ Gerado em 2026-12-16T17:30 UTC
 - **eolica_prev_ons**: ok
 - **imerg**: erro
 - **series**: ok
-- **alta_ens**: ok (rodada 2026121600)
+- **alta_ens**: erro: tempo esgotado (20 min)
 - **alta_ecmwf**: ok (rodada 2026121600)
 - **alta_aifs**: ok (rodada 2026121600)
 - **alta_gfs**: ok (rodada 2026121600)
@@ -62,10 +62,6 @@ Niño 1+2 +6.4 · Niño 3 +4.8 · Niño 3.4 +3.6 (+0.1 na semana) · Niño 4 +1.
 | Madeira | 28.4 / 37.6 | 25.7 / 22.3 | 41.7 / n/d | 44.7 / 48.8 | 47.6 / 52.4 |
 | Norte (Tocantins/Xingu) | 17.3 / 19.7 | 18.8 / 18.9 | 27.1 / n/d | 27.5 / 28.9 | 34.2 / 21.4 |
 | Nordeste (São Francisco) | 3.4 / 13.2 | 3.2 / 6.9 | 4.7 / n/d | 4.7 / 8.7 | 3.2 / 0.7 |
-
-## Alta pressão no SE/CO (ECMWF ENS, rodada 2026121600)
-Probabilidade de 5+ dias seguidos em 14 dias: 12% (3+ dias: 42%)
-Por dia: 17/12 0% · 18/12 0% · 19/12 0% · 20/12 0% · 21/12 14% · 22/12 48% · 23/12 74% · 24/12 48% · 25/12 30% · 26/12 26% · 27/12 16% · 28/12 18% · 29/12 40% · 30/12 52%
 
 ## EAR (%)
 - Nordeste: {"data": "2026-12-15", "pct": 59.5, "var_7d": 0.3}
