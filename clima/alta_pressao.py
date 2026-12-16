@@ -1,8 +1,10 @@
 """Sinal e probabilidade de alta pressão (crista/bloqueio) sobre o SE/CO.
 
 Um "dia de alta" atende a dois critérios no mesmo dia:
-  1. geopotencial de 500 hPa médio na caixa 25S–15S, 55W–40W acima do percentil 80 do mês
-     (reanálise NCEP/DOE R2 1991–2020, data/climatologia_z500.json);
+  1. crista em 500 hPa: geopotencial médio na caixa 25S–15S, 55W–40W MENOS a média do cinturão
+     25S–15S (todas as longitudes, mesmo instante), acima do percentil 80 do mês (reanálise
+     NCEP/DOE R2 1991–2020, data/climatologia_z500.json). Descontar o cinturão evita contar como
+     "alta" o aquecimento geral dos trópicos (El Niño, tendência);
   2. chuva média nas cabeceiras do SE (Grande, Paranaíba, Alto SF) abaixo de SECO_MM em 24h.
 "Evento" = 5 ou mais dias de alta seguidos. A probabilidade é a fração dos membros do
 ECMWF ENS em que isso ocorre nos próximos 14 dias.
@@ -16,6 +18,7 @@ import datetime as dt
 import json
 import os
 import re
+import signal
 import sys
 import time
 
@@ -24,7 +27,7 @@ import numpy as np
 import requests
 
 from . import bacias as B
-from .modelos import _baixar, _datas_tentativa, NOMADS, SUB, UA
+from .modelos import _baixar, _datas_tentativa, NOMADS, UA
 
 CAIXA = {"norte": -15.0, "sul": -25.0, "oeste": -55.0, "leste": -40.0}
 SECO_MM = 2.0
@@ -39,7 +42,7 @@ PASTA = os.path.join(RAIZ, "data", "alta_pressao")
 
 
 def _ler(caminho, masc):
-    """Lê o GRIB em fluxo e guarda só as médias: {membro: {"z": {passo: gpm}, "tp": {(a, b): mm}}}."""
+    """Lê o GRIB em fluxo e guarda só as médias: {membro: {"z": {passo: crista em gpm}, "tp": {passo: mm acumulado}}}."""
     out, grade, pesos = {}, None, None
     with open(caminho, "rb") as fh:
         while True:
@@ -62,9 +65,12 @@ def _ler(caminho, masc):
                                      (l180 >= CAIXA["oeste"]) & (l180 <= CAIXA["leste"]))[0]
                     if not idx.size:
                         raise ValueError("grade não cobre a caixa do SE/CO")
-                    w = np.cos(np.deg2rad(lats[idx]))
-                    grade, pesos = g, (lats, lons, idx, w / w.sum())
-                lats, lons, idx, w = pesos
+                    faixa = np.nonzero((lats <= CAIXA["norte"]) & (lats >= CAIXA["sul"]))[0]
+                    if sn != "tp" and np.ptp(lons[faixa]) < 350:
+                        raise ValueError("o geopotencial precisa vir em grade global")
+                    w, wf = np.cos(np.deg2rad(lats[idx])), np.cos(np.deg2rad(lats[faixa]))
+                    grade, pesos = g, (lats, lons, idx, w / w.sum(), faixa, wf / wf.sum())
+                lats, lons, idx, w, faixa, wf = pesos
                 num = eccodes.codes_get(gid, "number") if eccodes.codes_is_defined(gid, "number") else 0
                 m = out.setdefault(num or 0, {"z": {}, "tp": {}})
                 rng = str(eccodes.codes_get(gid, "stepRange")).split("-")
@@ -74,7 +80,7 @@ def _ler(caminho, masc):
                     a, b = (int(rng[0]), int(rng[1])) if len(rng) == 2 else (0, int(rng[0]))
                     m["tp"][b] = B.agregar_regioes(masc.medias(v, lats, lons))[REG]
                 else:
-                    z = float(np.sum(v[idx] * w))
+                    z = float(np.sum(v[idx] * w) - np.sum(v[faixa] * wf))
                     m["z"][int(rng[-1])] = z / 9.80665 if sn == "z" else z
             finally:
                 eccodes.codes_release(gid)
@@ -105,7 +111,7 @@ def _dias(z, chuva, rodada, clim):
     for k, d in _datas(rodada).items():
         if 24 * k in z and chuva.get(d) is not None:
             c = limiar(d, clim)
-            out.append({"data": d, "z500": round(z[24 * k]), "desvio": round(z[24 * k] - c["media"]),
+            out.append({"data": d, "crista": round(z[24 * k]), "desvio": round(z[24 * k] - c["media"]),
                         "chuva": round(chuva[d], 1),
                         "alta": bool(z[24 * k] > c["p80"] and chuva[d] < SECO_MM)})
     return out
@@ -151,7 +157,7 @@ def _gfs(tmp, masc, hoje, clim):
             for p in P_Z:
                 f = os.path.join(tmp, f"alta_gfs_{d}_{p}.grib2")
                 if not _baixar(f"{NOMADS}/filter_gfs_0p25.pl?dir=%2Fgfs.{d}%2F00%2Fatmos&file=gfs.t00z.pgrb2.0p25."
-                               f"f{p:03d}&var_HGT=on&lev_500_mb=on{SUB}", f):
+                               f"f{p:03d}&var_HGT=on&lev_500_mb=on", f):
                     break
                 z.update(_ler(f, masc)[0]["z"])
                 time.sleep(0.4)
@@ -211,6 +217,25 @@ def _ens(tmp, masc, hoje, clim):
     raise RuntimeError(f"ECMWF ENS: {erro}")
 
 
+class _Tempo(BaseException):
+    pass
+
+
+def _com_limite(f, segundos):
+    """O cliente do ECMWF insiste por horas quando o servidor recusa; não pode travar a coleta."""
+    def estourou(*_):
+        raise _Tempo()
+    ant = signal.signal(signal.SIGALRM, estourou)
+    signal.alarm(segundos)
+    try:
+        return f()
+    except _Tempo:
+        raise RuntimeError(f"tempo esgotado ({segundos // 60} min)") from None
+    finally:
+        signal.alarm(0)
+        signal.signal(signal.SIGALRM, ant)
+
+
 def coletar(tmp, masc, hoje):
     """Retorna (dados, status). Cada modelo falha de forma independente."""
     with open(CLIM, encoding="utf-8") as fh:
@@ -222,7 +247,7 @@ def coletar(tmp, masc, hoje):
     out, st = {}, {}
     for k, f in funcs.items():
         try:
-            out[k] = f()
+            out[k] = _com_limite(f, 1200 if k == "ens" else 240)
             st[f"alta_{k}"] = f"ok (rodada {out[k]['rodada']})"
         except Exception as e:  # noqa
             st[f"alta_{k}"] = f"erro: {str(e)[:300]}"
@@ -233,7 +258,7 @@ def coletar(tmp, masc, hoje):
         if ant:
             with open(os.path.join(PASTA, ant[-1] + ".json"), encoding="utf-8") as fh:
                 a = json.load(fh)["ens"]
-            out["ens_anterior"] = {"rodada": a["rodada"], "prob_evento": a["prob_evento"]}
+            out["ens_anterior"] = {"rodada": a["rodada"], "prob_evento": a["prob_evento"], "prob_3dias": a["prob_3dias"]}
         with open(os.path.join(PASTA, rod + ".json"), "w", encoding="utf-8") as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1)
     out["criterio"] = {"seco_mm": SECO_MM, "min_dias": MIN_DIAS}
@@ -241,9 +266,9 @@ def coletar(tmp, masc, hoje):
 
 
 def reanalise(ano, dataset="ncep.reanalysis2.dailyavgs"):
-    """Z500 médio diário na caixa no ano (PSL/NOAA, OPeNDAP): {data: gpm}."""
-    lats, lons = np.arange(-15, -25.1, -2.5), np.arange(305, 320.1, 2.5)
-    w = np.repeat(np.cos(np.deg2rad(lats)), lons.size)
+    """Crista diária em 500 hPa (caixa − cinturão) no ano (PSL/NOAA, OPeNDAP): {data: gpm}."""
+    w = np.cos(np.deg2rad(np.arange(-15, -25.1, -2.5)))
+    w = w / w.sum()
     base = f"https://psl.noaa.gov/thredds/dodsC/Datasets/{dataset}/pressure/hgt.{ano}.nc"
 
     def pegar(url):
@@ -255,17 +280,17 @@ def reanalise(ano, dataset="ncep.reanalysis2.dailyavgs"):
         r.raise_for_status()
 
     nd = int(re.search(r"time = (\d+)", pegar(base + ".dds")).group(1))
-    # nível 5 = 500 hPa; latitudes 42–46 = 15S–25S; longitudes 122–128 = 55W–40W
-    q = f"hgt[0:1:{nd - 1}][5:1:5][42:1:46][122:1:128]".replace("[", "%5B").replace("]", "%5D")
+    # nível 5 = 500 hPa; latitudes 42–46 = 15S–25S; longitudes 122–128 = 55W–40W, 0–143 = todas
+    q = f"hgt[0:1:{nd - 1}][5:1:5][42:1:46][0:1:143]".replace("[", "%5B").replace("]", "%5D")
     linhas = re.findall(r"^\[\d+\]\[\d+\]\[\d+\],\s*(.+)$", pegar(f"{base}.ascii?{q}"), re.M)
-    v = np.array([[float(x) for x in l.split(",")] for l in linhas]).reshape(nd, -1)
+    v = np.array([[float(x) for x in l.split(",")] for l in linhas]).reshape(nd, 5, 144)
     if v.max() > 6100 or v.min() < 5500:
         raise ValueError(f"{ano}: valores fora do esperado ({v.min()}–{v.max()})")
-    return {dt.date(ano, 1, 1) + dt.timedelta(days=i): float(z) for i, z in enumerate((v * w).sum(axis=1) / w.sum())}
+    return {dt.date(ano, 1, 1) + dt.timedelta(days=i): float(z) for i, z in enumerate((v[:, :, 122:129].mean(axis=2) - v.mean(axis=2)) @ w)}
 
 
 def climatologia(ini=1991, fim=2020):
-    """Média, percentil 80 e frequência de eventos do Z500 na caixa, por mês (NCEP/DOE R2)."""
+    """Média, percentil 80 e frequência de eventos da crista em 500 hPa, por mês (NCEP/DOE R2)."""
     serie = {}
     for ano in range(ini, fim + 1):
         serie.update(reanalise(ano))
@@ -273,7 +298,7 @@ def climatologia(ini=1991, fim=2020):
     for m in range(1, 13):
         v = [z for d, z in serie.items() if d.month == m]
         meses[m] = {"media": round(float(np.mean(v)), 1), "p80": round(float(np.percentile(v, 80)), 1)}
-    # frequência de janelas de 14 dias (início no mês) com MIN_DIAS+ dias seguidos acima do p80, só pelo geopotencial
+    # frequência de janelas de 14 dias (início no mês) com MIN_DIAS+ dias seguidos acima do p80, só pela crista (sem a chuva)
     for m in range(1, 13):
         ev = []
         for d in serie:

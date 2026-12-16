@@ -20,8 +20,6 @@ jobs:
           {
             python -m clima.alta_pressao --climatologia && cat data/climatologia_z500.json
             date -u
-            python teste_vies.py
-            date -u
             python -m clima.run --so modelos,alta
             date -u
             python -c "import json;print(json.dumps(json.load(open('data/latest.json'))['alta_pressao'],ensure_ascii=False))"
@@ -33,3 +31,4 @@ jobs:
           tr '\r' '\n' < teste_alta.log | grep -v "%|" | tail -c 20000 > t && mv t teste_alta.log
           git add -A data teste_alta.log && git commit -m "Teste alta pressão (dados)" && git push
 # v3
+# v4
