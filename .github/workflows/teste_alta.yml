@@ -1,0 +1,31 @@
+name: Teste alta pressão
+on:
+  push:
+    branches: [alta-pressao]
+    paths: [".github/workflows/teste_alta.yml"]
+permissions:
+  contents: write
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TQDM_DISABLE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: |
+          pip install -q -r requirements.txt
+          {
+            [ -f data/climatologia_z500.json ] || python -m clima.alta_pressao --climatologia
+            date -u
+            python -m clima.run --so modelos,alta
+            date -u
+          } > teste_alta.log 2>&1 || true
+          tail -c 3000 teste_alta.log
+      - run: |
+          git config user.name "squadra-clima-bot"
+          git config user.email "actions@users.noreply.github.com"
+          tr '\r' '\n' < teste_alta.log | grep -v "%|" | tail -c 20000 > t && mv t teste_alta.log
+          git add -A data teste_alta.log && git commit -m "Teste alta pressão (dados)" && git push
