@@ -1,0 +1,28 @@
+{
+ "fonte": "IMERG Late (NASA GPM)",
+ "produto": "late",
+ "metodo": "1day",
+ "arquivo": "3B-HHR-L.MS.MRG.3IMERG.20261215-S113000-E115959.0690.V07C.1day.tif",
+ "dia": "2026-12-15",
+ "bacias": {
+  "Jacuí": 10.5,
+  "Uruguai": 33.6,
+  "Iguaçu": 49.1,
+  "Baixo Paraná": 46.2,
+  "Alto Paraná": 20.2,
+  "Paranapanema": 16.9,
+  "Tietê": 13.3,
+  "Alto Grande": 6.2,
+  "Baixo Grande": 8.0,
+  "Alto Paranaíba": 10.4,
+  "Baixo Paranaíba": 9.4,
+  "Alto São Francisco": 6.7,
+  "Médio São Francisco": 2.2,
+  "Baixo São Francisco": 0.0,
+  "Alto Tocantins": 4.8,
+  "Araguaia": 8.6,
+  "Baixo Tocantins": 2.9,
+  "Xingu": 7.7,
+  "Madeira": 5.2
+ }
+}
