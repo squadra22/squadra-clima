@@ -1,18 +1,78 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 316, in <module>
-    climatologia()
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 296, in climatologia
-    serie.update(reanalise(ano))
-                 ^^^^^^^^^^^^^^
-  File "/home/runner/work/squadra-clima/squadra-clima/clima/alta_pressao.py", line 288, in reanalise
-    raise ValueError(f"{ano}: valores fora do esperado ({v.min()}–{v.max()})")
-ValueError: 1996: valores fora do esperado (5484.0–5934.0)
-Wed Dec 16 17:04:01 UTC 2026
+{
+ "fonte": "NCEP/DOE Reanalysis 2 (PSL/NOAA), médias diárias 1991–2020",
+ "caixa": {
+  "norte": -15.0,
+  "sul": -25.0,
+  "oeste": -55.0,
+  "leste": -40.0
+ },
+ "unidade": "gpm",
+ "meses": {
+  "1": {
+   "media": 6.4,
+   "p80": 21.9,
+   "freq_z": 17
+  },
+  "2": {
+   "media": 8.4,
+   "p80": 21.2,
+   "freq_z": 13
+  },
+  "3": {
+   "media": 4.3,
+   "p80": 17.4,
+   "freq_z": 9
+  },
+  "4": {
+   "media": 8.0,
+   "p80": 21.7,
+   "freq_z": 16
+  },
+  "5": {
+   "media": 5.5,
+   "p80": 22.7,
+   "freq_z": 13
+  },
+  "6": {
+   "media": 13.4,
+   "p80": 29.3,
+   "freq_z": 17
+  },
+  "7": {
+   "media": 15.8,
+   "p80": 34.1,
+   "freq_z": 21
+  },
+  "8": {
+   "media": 19.7,
+   "p80": 37.7,
+   "freq_z": 13
+  },
+  "9": {
+   "media": 14.7,
+   "p80": 31.1,
+   "freq_z": 17
+  },
+  "10": {
+   "media": 12.1,
+   "p80": 26.7,
+   "freq_z": 17
+  },
+  "11": {
+   "media": 0.5,
+   "p80": 16.9,
+   "freq_z": 11
+  },
+  "12": {
+   "media": 3.4,
+   "p80": 19.1,
+   "freq_z": 16
+  }
+ }
+}Wed Dec 16 17:21:23 UTC 2026
 To ensure the stability of our systems and to preserve resources for our operational activities (network, compute, etc.), access to the open-data portal is limited to 500 simultaneous connections. This limit helps us guarantee reliable service for our operational users, especially during periods of high demand. For added reliability, the open-data is replicated across AWS, Azure, and Google Cloud. If you experience difficulties accessing the portal directly, you can also retrieve the data from these cloud platforms.
 
-                                                               
+                                                                
 By downloading data from the ECMWF open data dataset, you agree to the terms: Attribution 4.0 International (CC BY 4.0). Please attribute ECMWF when downloading this data.
 
                                                                 
@@ -21,11 +81,11 @@ By downloading data from the ECMWF open data dataset, you agree to the terms: At
 
                                                               
 
-                                                             
+                                                              
 
                                                                
 
-                                                               
+                                                                
 {
  "gfs": "ok (rodada 2026121600)",
  "gefs": "ok (rodada 2026121600)",
@@ -51,5 +111,5 @@ By downloading data from the ECMWF open data dataset, you agree to the terms: At
  "alta_aifs": "ok (rodada 2026121600)",
  "alta_gfs": "ok (rodada 2026121600)"
 }
-Wed Dec 16 17:15:08 UTC 2026
-{"ens": {"modelo": "ECMWF ENS", "rodada": "2026121600", "membros": 50, "prob_dia": {"2026-12-17": 0, "2026-12-18": 0, "2026-12-19": 0, "2026-12-20": 0, "2026-12-21": 0, "2026-12-22": 0, "2026-12-23": 0, "2026-12-24": 0, "2026-12-25": 0, "2026-12-26": 0, "2026-12-27": 0, "2026-12-28": 0, "2026-12-29": 0, "2026-12-30": 0}, "desvio_medio": {"2026-12-17": -5852, "2026-12-18": -5861, "2026-12-19": -5864, "2026-12-20": -5847, "2026-12-21": -5832, "2026-12-22": -5830, "2026-12-23": -5835, "2026-12-24": -5837, "2026-12-25": -5837, "2026-12-26": -5838, "2026-12-27": -5845, "2026-12-28": -5850, "2026-12-29": -5846, "2026-12-30": -5839}, "prob_3dias": 0, "prob_evento": 0, "n_dias_medio": 0.0}, "ecmwf": {"modelo": "ECMWF IFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 10, "desvio": -5853, "chuva": 8.1, "alta": false}, {"data": "2026-12-18", "crista": 0, "desvio": -5863, "chuva": 10.8, "alta": false}, {"data": "2026-12-19", "crista": -4, "desvio": -5867, "chuva": 7.6, "alta": false}, {"data": "2026-12-20", "crista": 15, "desvio": -5847, "chuva": 4.2, "alta": false}, {"data": "2026-12-21", "crista": 28, "desvio": -5834, "chuva": 4.2, "alta": false}, {"data": "2026-12-22", "crista": 32, "desvio": -5830, "chuva": 1.7, "alta": false}, {"data": "2026-12-23", "crista": 26, "desvio": -5836, "chuva": 0.3, "alta": false}, {"data": "2026-12-24", "crista": 20, "desvio": -5842, "chuva": 3.2, "alta": false}, {"data": "2026-12-25", "crista": 17, "desvio": -5845, "chuva": 6.6, "alta": false}], "n_dias": 0, "seq": {"n": 0, "ini": null, "fim": null}}, "aifs": {"modelo": "AIFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 8, "desvio": -5854, "chuva": 8.0, "alta": false}, {"data": "2026-12-18", "crista": -2, "desvio": -5864, "chuva": 11.4, "alta": false}, {"data": "2026-12-19", "crista": -1, "desvio": -5864, "chuva": 4.1, "alta": false}, {"data": "2026-12-20", "crista": 9, "desvio": -5853, "chuva": 5.5, "alta": false}, {"data": "2026-12-21", "crista": 29, "desvio": -5833, "chuva": 2.6, "alta": false}, {"data": "2026-12-22", "crista": 36, "desvio": -5826, "chuva": 1.3, "alta": false}, {"data": "2026-12-23", "crista": 32, "desvio": -5831, "chuva": 0.0, "alta": false}, {"data": "2026-12-24", "crista": 29, "desvio": -5833, "chuva": 0.2, "alta": false}, {"data": "2026-12-25", "crista": 31, "desvio": -5832, "chuva": 0.5, "alta": false}, {"data": "2026-12-26", "crista": 32, "desvio": -5831, "chuva": 0.2, "alta": false}, {"data": "2026-12-27", "crista": 25, "desvio": -5837, "chuva": 0.2, "alta": false}, {"data": "2026-12-28", "crista": 35, "desvio": -5827, "chuva": 0.0, "alta": false}, {"data": "2026-12-29", "crista": 38, "desvio": -5825, "chuva": 0.0, "alta": false}, {"data": "2026-12-30", "crista": 38, "desvio": -5825, "chuva": 0.2, "alta": false}], "n_dias": 0, "seq": {"n": 0, "ini": null, "fim": null}}, "gfs": {"modelo": "GFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 9, "desvio": -5854, "chuva": 10.4, "alta": false}, {"data": "2026-12-18", "crista": -1, "desvio": -5863, "chuva": 8.2, "alta": false}, {"data": "2026-12-19", "crista": 3, "desvio": -5860, "chuva": 3.4, "alta": false}, {"data": "2026-12-20", "crista": 14, "desvio": -5848, "chuva": 5.8, "alta": false}, {"data": "2026-12-21", "crista": 33, "desvio": -5829, "chuva": 6.9, "alta": false}, {"data": "2026-12-22", "crista": 38, "desvio": -5824, "chuva": 2.9, "alta": false}, {"data": "2026-12-23", "crista": 42, "desvio": -5820, "chuva": 1.4, "alta": false}, {"data": "2026-12-24", "crista": 38, "desvio": -5825, "chuva": 0.3, "alta": false}, {"data": "2026-12-25", "crista": 30, "desvio": -5833, "chuva": 2.2, "alta": false}, {"data": "2026-12-26", "crista": 20, "desvio": -5843, "chuva": 4.2, "alta": false}, {"data": "2026-12-27", "crista": 8, "desvio": -5855, "chuva": 15.2, "alta": false}, {"data": "2026-12-28", "crista": -2, "desvio": -5865, "chuva": 13.1, "alta": false}, {"data": "2026-12-29", "crista": -17, "desvio": -5880, "chuva": 16.8, "alta": false}, {"data": "2026-12-30", "crista": -16, "desvio": -5878, "chuva": 7.0, "alta": false}], "n_dias": 0, "seq": {"n": 0, "ini": null, "fim": null}}, "criterio": {"seco_mm": 2.0, "min_dias": 5}}
+Wed Dec 16 17:29:03 UTC 2026
+{"ens": {"modelo": "ECMWF ENS", "rodada": "2026121600", "membros": 50, "prob_dia": {"2026-12-17": 0, "2026-12-18": 0, "2026-12-19": 0, "2026-12-20": 0, "2026-12-21": 14, "2026-12-22": 48, "2026-12-23": 74, "2026-12-24": 48, "2026-12-25": 30, "2026-12-26": 26, "2026-12-27": 16, "2026-12-28": 18, "2026-12-29": 40, "2026-12-30": 52}, "desvio_medio": {"2026-12-17": 7, "2026-12-18": -2, "2026-12-19": -5, "2026-12-20": 12, "2026-12-21": 27, "2026-12-22": 29, "2026-12-23": 24, "2026-12-24": 22, "2026-12-25": 22, "2026-12-26": 22, "2026-12-27": 14, "2026-12-28": 9, "2026-12-29": 13, "2026-12-30": 20}, "prob_3dias": 42, "prob_evento": 12, "n_dias_medio": 3.7}, "ecmwf": {"modelo": "ECMWF IFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 10, "desvio": 6, "chuva": 8.1, "alta": false}, {"data": "2026-12-18", "crista": 0, "desvio": -4, "chuva": 10.8, "alta": false}, {"data": "2026-12-19", "crista": -4, "desvio": -8, "chuva": 7.6, "alta": false}, {"data": "2026-12-20", "crista": 15, "desvio": 12, "chuva": 4.2, "alta": false}, {"data": "2026-12-21", "crista": 28, "desvio": 25, "chuva": 4.2, "alta": false}, {"data": "2026-12-22", "crista": 32, "desvio": 29, "chuva": 1.7, "alta": true}, {"data": "2026-12-23", "crista": 26, "desvio": 23, "chuva": 0.3, "alta": true}, {"data": "2026-12-24", "crista": 20, "desvio": 17, "chuva": 3.2, "alta": false}, {"data": "2026-12-25", "crista": 17, "desvio": 14, "chuva": 6.6, "alta": false}], "n_dias": 2, "seq": {"n": 2, "ini": "2026-12-22", "fim": "2026-12-23"}}, "aifs": {"modelo": "AIFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 8, "desvio": 5, "chuva": 8.0, "alta": false}, {"data": "2026-12-18", "crista": -2, "desvio": -5, "chuva": 11.4, "alta": false}, {"data": "2026-12-19", "crista": -1, "desvio": -5, "chuva": 4.1, "alta": false}, {"data": "2026-12-20", "crista": 9, "desvio": 6, "chuva": 5.5, "alta": false}, {"data": "2026-12-21", "crista": 29, "desvio": 26, "chuva": 2.6, "alta": false}, {"data": "2026-12-22", "crista": 36, "desvio": 33, "chuva": 1.3, "alta": true}, {"data": "2026-12-23", "crista": 32, "desvio": 28, "chuva": 0.0, "alta": true}, {"data": "2026-12-24", "crista": 29, "desvio": 26, "chuva": 0.2, "alta": true}, {"data": "2026-12-25", "crista": 31, "desvio": 27, "chuva": 0.5, "alta": true}, {"data": "2026-12-26", "crista": 32, "desvio": 28, "chuva": 0.2, "alta": true}, {"data": "2026-12-27", "crista": 25, "desvio": 22, "chuva": 0.2, "alta": true}, {"data": "2026-12-28", "crista": 35, "desvio": 32, "chuva": 0.0, "alta": true}, {"data": "2026-12-29", "crista": 38, "desvio": 34, "chuva": 0.0, "alta": true}, {"data": "2026-12-30", "crista": 38, "desvio": 34, "chuva": 0.2, "alta": true}], "n_dias": 9, "seq": {"n": 9, "ini": "2026-12-22", "fim": "2026-12-30"}}, "gfs": {"modelo": "GFS", "rodada": "2026121600", "dias": [{"data": "2026-12-17", "crista": 9, "desvio": 5, "chuva": 10.4, "alta": false}, {"data": "2026-12-18", "crista": -1, "desvio": -4, "chuva": 8.2, "alta": false}, {"data": "2026-12-19", "crista": 3, "desvio": -1, "chuva": 3.4, "alta": false}, {"data": "2026-12-20", "crista": 14, "desvio": 11, "chuva": 5.8, "alta": false}, {"data": "2026-12-21", "crista": 33, "desvio": 30, "chuva": 6.9, "alta": false}, {"data": "2026-12-22", "crista": 38, "desvio": 35, "chuva": 2.9, "alta": false}, {"data": "2026-12-23", "crista": 42, "desvio": 39, "chuva": 1.4, "alta": true}, {"data": "2026-12-24", "crista": 38, "desvio": 35, "chuva": 0.3, "alta": true}, {"data": "2026-12-25", "crista": 30, "desvio": 27, "chuva": 2.2, "alta": false}, {"data": "2026-12-26", "crista": 20, "desvio": 16, "chuva": 4.2, "alta": false}, {"data": "2026-12-27", "crista": 8, "desvio": 4, "chuva": 15.2, "alta": false}, {"data": "2026-12-28", "crista": -2, "desvio": -6, "chuva": 13.1, "alta": false}, {"data": "2026-12-29", "crista": -17, "desvio": -21, "chuva": 16.8, "alta": false}, {"data": "2026-12-30", "crista": -16, "desvio": -19, "chuva": 7.0, "alta": false}], "n_dias": 2, "seq": {"n": 2, "ini": "2026-12-23", "fim": "2026-12-24"}}, "criterio": {"seco_mm": 2.0, "min_dias": 5}}
