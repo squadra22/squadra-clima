@@ -2,7 +2,7 @@
 
 Um "dia de alta" atende a dois critérios no mesmo dia:
   1. geopotencial de 500 hPa médio na caixa 25S–15S, 55W–40W acima do percentil 80 do mês
-     (reanálise NCEP/NCAR 1991–2020, data/climatologia_z500.json);
+     (reanálise NCEP/DOE R2 1991–2020, data/climatologia_z500.json);
   2. chuva média nas cabeceiras do SE (Grande, Paranaíba, Alto SF) abaixo de SECO_MM em 24h.
 "Evento" = 5 ou mais dias de alta seguidos. A probabilidade é a fração dos membros do
 ECMWF ENS em que isso ocorre nos próximos 14 dias.
@@ -240,34 +240,50 @@ def coletar(tmp, masc, hoje):
     return out, st
 
 
-def climatologia(ini=1991, fim=2020):
-    """Média e percentil 80 mensais do Z500 médio na caixa (NCEP/NCAR R1, PSL/NOAA via OPeNDAP)."""
+def reanalise(ano, dataset="ncep.reanalysis2.dailyavgs"):
+    """Z500 médio diário na caixa no ano (PSL/NOAA, OPeNDAP): {data: gpm}."""
     lats, lons = np.arange(-15, -25.1, -2.5), np.arange(305, 320.1, 2.5)
-    ila, ilo = [int(round((90 - x) / 2.5)) for x in (lats[0], lats[-1])], [int(x / 2.5) for x in (lons[0], lons[-1])]
     w = np.repeat(np.cos(np.deg2rad(lats)), lons.size)
-    meses = {m: [] for m in range(1, 13)}
-    for ano in range(ini, fim + 1):
-        nd = 366 if ano % 4 == 0 else 365
-        url = (f"https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/Dailies/pressure/hgt.{ano}.nc.ascii"
-               f"?hgt[0:1:{nd - 1}][5:1:5][{ila[0]}:1:{ila[1]}][{ilo[0]}:1:{ilo[1]}]")
+    base = f"https://psl.noaa.gov/thredds/dodsC/Datasets/{dataset}/pressure/hgt.{ano}.nc"
+
+    def pegar(url):
         for i in range(4):
             r = requests.get(url, headers=UA, timeout=180)
             if r.status_code == 200:
-                break
+                return r.text
             time.sleep(10 * (i + 1))
         r.raise_for_status()
-        corpo = r.text.split("-----", 1)[1]
-        linhas = re.findall(r"^\[(\d+)\]\[\d+\]\[\d+\],\s*(.+)$", corpo, re.M)
-        v = np.array([[float(x) for x in l[1].split(",")] for l in linhas]).reshape(nd, -1)
-        if v.max() > 7000 or v.min() < 5000:
-            raise ValueError(f"{ano}: valores fora do esperado ({v.min()}–{v.max()})")
-        for i, z in enumerate((v * w).sum(axis=1) / w.sum()):
-            meses[(dt.date(ano, 1, 1) + dt.timedelta(days=i)).month].append(z)
-        print(ano, round(float(v.mean())), flush=True)
+
+    nd = int(re.search(r"time = (\d+)", pegar(base + ".dds")).group(1))
+    # nível 5 = 500 hPa; latitudes 42–46 = 15S–25S; longitudes 122–128 = 55W–40W
+    q = f"hgt[0:1:{nd - 1}][5:1:5][42:1:46][122:1:128]".replace("[", "%5B").replace("]", "%5D")
+    linhas = re.findall(r"^\[\d+\]\[\d+\]\[\d+\],\s*(.+)$", pegar(f"{base}.ascii?{q}"), re.M)
+    v = np.array([[float(x) for x in l.split(",")] for l in linhas]).reshape(nd, -1)
+    if v.max() > 6100 or v.min() < 5500:
+        raise ValueError(f"{ano}: valores fora do esperado ({v.min()}–{v.max()})")
+    return {dt.date(ano, 1, 1) + dt.timedelta(days=i): float(z) for i, z in enumerate((v * w).sum(axis=1) / w.sum())}
+
+
+def climatologia(ini=1991, fim=2020):
+    """Média, percentil 80 e frequência de eventos do Z500 na caixa, por mês (NCEP/DOE R2)."""
+    serie = {}
+    for ano in range(ini, fim + 1):
+        serie.update(reanalise(ano))
+    meses = {}
+    for m in range(1, 13):
+        v = [z for d, z in serie.items() if d.month == m]
+        meses[m] = {"media": round(float(np.mean(v)), 1), "p80": round(float(np.percentile(v, 80)), 1)}
+    # frequência de janelas de 14 dias (início no mês) com MIN_DIAS+ dias seguidos acima do p80, só pelo geopotencial
+    for m in range(1, 13):
+        ev = []
+        for d in serie:
+            j = [d + dt.timedelta(days=k) for k in DIAS]
+            if d.month == m and j[-1] in serie:
+                ev.append(_sequencia([(x, serie[x] > meses[x.month]["p80"]) for x in j])[0] >= MIN_DIAS)
+        meses[m]["freq_z"] = round(100 * float(np.mean(ev)))
     with open(CLIM, "w", encoding="utf-8") as fh:
-        json.dump({"fonte": f"NCEP/NCAR R1 (PSL/NOAA), médias diárias {ini}–{fim}", "caixa": CAIXA, "unidade": "gpm",
-                   "meses": {str(m): {"media": round(float(np.mean(v)), 1), "p80": round(float(np.percentile(v, 80)), 1)}
-                             for m, v in meses.items()}}, fh, ensure_ascii=False, indent=1)
+        json.dump({"fonte": f"NCEP/DOE Reanalysis 2 (PSL/NOAA), médias diárias {ini}–{fim}", "caixa": CAIXA,
+                   "unidade": "gpm", "meses": {str(m): v for m, v in meses.items()}}, fh, ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

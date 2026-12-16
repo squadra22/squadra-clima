@@ -148,7 +148,7 @@ def sec_alta(L):
                            f"{n(pico['desvio'], 0, True)} gpm em {br(pico['data'])}"])
         tabs.append({"titulo": "Modelos determinísticos", "colunas": ["Modelo", "Rodada", "Dias de alta", "Maior sequência (dias)",
                      "Maior desvio de Z500"], "larguras": [1, 1, 1, 1.6, 1.5], "linhas": linhas})
-    tabs[-1]["nota"] = ("Dia de alta: geopotencial de 500 hPa em 25S–15S, 55W–40W acima do percentil 80 do mês (NCEP/NCAR 1991–2020) "
+    tabs[-1]["nota"] = ("Dia de alta: geopotencial de 500 hPa em 25S–15S, 55W–40W acima do percentil 80 do mês (NCEP/DOE R2, 1991–2020) "
                         "e chuva abaixo de 2 mm/dia nas cabeceiras do SE. Evento: 5 dias seguidos ou mais.")
     b = []
     if ens:
