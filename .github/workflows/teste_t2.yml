@@ -1,0 +1,27 @@
+name: Teste velocidade
+on:
+  push:
+    branches: [alta-pressao-t2]
+    paths: [".github/workflows/teste_t2.yml"]
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: {TQDM_DISABLE: "1"}
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q ecmwf-opendata
+          python - <<'P' 2>&1 | tr '\r' '\n' | grep "^>>"
+          import time, os
+          from ecmwf.opendata import Client
+          for src in ("ecmwf","aws","google"):
+              for rot, kw in (("z",dict(levtype="pl",levelist=500,param="gh",step=[120])),("tp",dict(param="tp",step=[132]))):
+                  t=time.time()
+                  try:
+                      Client(source=src,model="ifs",resol="0p25").retrieve(date=20261216,time=0,type="pf",target="x",**kw)
+                      print("\n>>",src,rot,round(time.time()-t,1),"s",os.path.getsize("x")//1000000,"MB",flush=True)
+                  except Exception as e: print("\n>>",src,rot,repr(e)[:200],flush=True)
+          P
