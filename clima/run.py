@@ -22,6 +22,7 @@ from .observado import observado, dias_para_coletar
 from . import imerg as IM
 from . import setor
 from . import series
+from . import alta_pressao as AP
 from .vento import VENTO
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -123,7 +124,7 @@ def verificacao(dia_obs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", help="data de referência (AAAA-MM-DD, padrão: hoje UTC)")
-    ap.add_argument("--so", default="modelos,observado,setor")
+    ap.add_argument("--so", default="modelos,observado,setor,alta")
     a = ap.parse_args()
     hoje = dt.date.fromisoformat(a.data) if a.data else dt.datetime.utcnow().date()
     etapas = set(a.so.split(","))
@@ -238,6 +239,17 @@ def main():
             status["series"] = f"erro: {e}"
             traceback.print_exc()
 
+    # por último: uma falha aqui não afeta as demais etapas
+    if "alta" in etapas:
+        latest.pop("alta_pressao", None)
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                latest["alta_pressao"], st = AP.coletar(tmp, masc, hoje)
+            status.update(st)
+        except Exception as e:  # noqa
+            status["alta_ens"] = f"erro: {e}"
+            traceback.print_exc()
+
     latest["status"] = {**latest.get("status", {}), **status}
     _w(latest_p, latest)
     with open(os.path.join(DATA, "latest.md"), "w", encoding="utf-8") as fh:
@@ -274,6 +286,11 @@ def resumo_md(L):
         for reg in B.REGIOES:
             out.append(f"| {reg} | " + " | ".join(
                 f"{_f(p[c]['semana1'].get(reg))} / {_f(p[c]['semana2'].get(reg))}" for c in cols) + " |")
+    ap = (L.get("alta_pressao") or {}).get("ens")
+    if ap:
+        out += ["", f"## Alta pressão no SE/CO (ECMWF ENS, rodada {ap['rodada']})",
+                f"Probabilidade de 5+ dias seguidos em 14 dias: {ap['prob_evento']}% (3+ dias: {ap['prob_3dias']}%)",
+                "Por dia: " + " · ".join(f"{d[8:]}/{d[5:7]} {v}%" for d, v in ap["prob_dia"].items())]
     for k, t in (("ear", "EAR (%)"), ("ena", "ENA (% MLT)")):
         if isinstance(L.get(k), dict):
             out += ["", f"## {t}"] + [f"- {s}: {json.dumps(x, ensure_ascii=False)}" for s, x in L[k].items()]
