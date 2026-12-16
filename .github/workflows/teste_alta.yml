@@ -18,10 +18,10 @@ jobs:
       - run: |
           pip install -q -r requirements.txt
           {
-            [ -f data/climatologia_z500.json ] || python -m clima.alta_pressao --climatologia
-            date -u
-            python -m clima.run --so modelos,alta
-            date -u
+            Q='.ascii?hgt%5B0:1:2%5D%5B5:1:5%5D%5B42:1:46%5D%5B122:1:128%5D'
+            for b in thredds psd/thredds; do for p in ncep.reanalysis/Dailies/pressure ncep.reanalysis.dailyavgs/pressure ncep.reanalysis2/Dailies/pressure ncep.reanalysis2.dailyavgs/pressure; do
+              for u in "https://psl.noaa.gov/$b/dodsC/Datasets/$p/hgt.1991.nc$Q"; do echo "== $(curl -sL -m 60 -o o -w '%{http_code}' "$u") $u"; head -c 500 o; done; done; done
+            for u in https://psl.noaa.gov/thredds/catalog/Datasets/catalog.html https://psl.noaa.gov/thredds/catalog/Datasets/ncep.reanalysis/catalog.html https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis/Dailies/pressure/ https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.dailyavgs/pressure/; do echo "== $(curl -sL -m 60 -o o -w '%{http_code}' $u) $u"; grep -o 'href=[^>]*' o | grep -i 'reanal\|hgt.199\|dail' | head -15; done
           } > teste_alta.log 2>&1 || true
           tail -c 3000 teste_alta.log
       - run: |
