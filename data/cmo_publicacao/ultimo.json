@@ -1,42 +1,42 @@
 {
- "dia": "2026-12-20",
- "dia_cmo": "2026-12-20",
- "detectado_brt": "2026-12-19 19:03",
- "last_modified_brt": "2026-12-19 19:01",
+ "dia": "2026-12-21",
+ "dia_cmo": "2026-12-21",
+ "detectado_brt": "2026-12-20 19:01",
+ "last_modified_brt": "2026-12-20 19:01",
  "completo": "sim",
  "meias_horas": "{\"Norte\": 48, \"Nordeste\": 48, \"Sul\": 48, \"SE/CO\": 48}",
- "media_SE/CO": 12.2,
- "max_SE/CO": 47.95,
- "media_Sul": 12.19,
- "max_Sul": 47.94,
- "media_Nordeste": 12.2,
- "max_Nordeste": 47.95,
- "media_Norte": 43.73,
- "max_Norte": 123.7,
+ "media_SE/CO": 22.68,
+ "max_SE/CO": 104.69,
+ "media_Sul": 22.67,
+ "max_Sul": 104.69,
+ "media_Nordeste": 22.68,
+ "max_Nordeste": 104.69,
+ "media_Norte": 53.47,
+ "max_Norte": 164.93,
  "resumo": {
   "Norte": {
-   "media": 43.73,
-   "max": 123.7,
+   "media": 53.47,
+   "max": 164.93,
    "min": 0.01,
-   "hora_max": "22:30"
+   "hora_max": "22:00"
   },
   "Nordeste": {
-   "media": 12.2,
-   "max": 47.95,
+   "media": 22.68,
+   "max": 104.69,
    "min": 0.0,
-   "hora_max": "18:30"
+   "hora_max": "19:00"
   },
   "Sul": {
-   "media": 12.19,
-   "max": 47.94,
+   "media": 22.67,
+   "max": 104.69,
    "min": 0.0,
-   "hora_max": "18:30"
+   "hora_max": "19:00"
   },
   "SE/CO": {
-   "media": 12.2,
-   "max": 47.95,
+   "media": 22.68,
+   "max": 104.69,
    "min": 0.0,
-   "hora_max": "18:30"
+   "hora_max": "19:00"
   }
  }
 }
