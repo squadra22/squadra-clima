@@ -1,0 +1,342 @@
+{
+ "ens": {
+  "modelo": "ECMWF ENS",
+  "rodada": "2026122300",
+  "membros": 50,
+  "prob_dia": {
+   "2026-12-24": 100,
+   "2026-12-25": 100,
+   "2026-12-26": 82,
+   "2026-12-27": 58,
+   "2026-12-28": 2,
+   "2026-12-29": 34,
+   "2026-12-30": 68,
+   "2026-12-31": 84,
+   "2027-01-01": 74,
+   "2027-01-02": 62,
+   "2027-01-03": 34,
+   "2027-01-04": 22,
+   "2027-01-05": 16,
+   "2027-01-06": 8
+  },
+  "desvio_medio": {
+   "2026-12-24": 31,
+   "2026-12-25": 35,
+   "2026-12-26": 18,
+   "2026-12-27": 16,
+   "2026-12-28": 8,
+   "2026-12-29": 13,
+   "2026-12-30": 24,
+   "2026-12-31": 35,
+   "2027-01-01": 34,
+   "2027-01-02": 25,
+   "2027-01-03": 13,
+   "2027-01-04": 12,
+   "2027-01-05": 12,
+   "2027-01-06": 8
+  },
+  "prob_3dias": 94,
+  "prob_evento": 40,
+  "n_dias_medio": 7.4
+ },
+ "ecmwf": {
+  "modelo": "ECMWF IFS",
+  "rodada": "2026122300",
+  "dias": [
+   {
+    "data": "2026-12-24",
+    "crista": 33,
+    "desvio": 30,
+    "chuva": 0.5,
+    "alta": true
+   },
+   {
+    "data": "2026-12-25",
+    "crista": 39,
+    "desvio": 35,
+    "chuva": 0.3,
+    "alta": true
+   },
+   {
+    "data": "2026-12-26",
+    "crista": 19,
+    "desvio": 16,
+    "chuva": 0.6,
+    "alta": true
+   },
+   {
+    "data": "2026-12-27",
+    "crista": 18,
+    "desvio": 15,
+    "chuva": 0.3,
+    "alta": false
+   },
+   {
+    "data": "2026-12-28",
+    "crista": 9,
+    "desvio": 6,
+    "chuva": 0.9,
+    "alta": false
+   },
+   {
+    "data": "2026-12-29",
+    "crista": 13,
+    "desvio": 10,
+    "chuva": 1.3,
+    "alta": false
+   },
+   {
+    "data": "2026-12-30",
+    "crista": 26,
+    "desvio": 23,
+    "chuva": 0.2,
+    "alta": true
+   },
+   {
+    "data": "2026-12-31",
+    "crista": 49,
+    "desvio": 45,
+    "chuva": 0.5,
+    "alta": true
+   },
+   {
+    "data": "2027-01-01",
+    "crista": 42,
+    "desvio": 35,
+    "chuva": 0.4,
+    "alta": true
+   }
+  ],
+  "n_dias": 6,
+  "seq": {
+   "n": 3,
+   "ini": "2026-12-24",
+   "fim": "2026-12-26"
+  }
+ },
+ "aifs": {
+  "modelo": "AIFS",
+  "rodada": "2026122300",
+  "dias": [
+   {
+    "data": "2026-12-24",
+    "crista": 33,
+    "desvio": 30,
+    "chuva": 0.3,
+    "alta": true
+   },
+   {
+    "data": "2026-12-25",
+    "crista": 36,
+    "desvio": 33,
+    "chuva": 0.3,
+    "alta": true
+   },
+   {
+    "data": "2026-12-26",
+    "crista": 19,
+    "desvio": 15,
+    "chuva": 0.5,
+    "alta": false
+   },
+   {
+    "data": "2026-12-27",
+    "crista": 15,
+    "desvio": 12,
+    "chuva": 0.6,
+    "alta": false
+   },
+   {
+    "data": "2026-12-28",
+    "crista": 11,
+    "desvio": 8,
+    "chuva": 0.9,
+    "alta": false
+   },
+   {
+    "data": "2026-12-29",
+    "crista": 13,
+    "desvio": 10,
+    "chuva": 0.4,
+    "alta": false
+   },
+   {
+    "data": "2026-12-30",
+    "crista": 28,
+    "desvio": 24,
+    "chuva": 0.1,
+    "alta": true
+   },
+   {
+    "data": "2026-12-31",
+    "crista": 42,
+    "desvio": 39,
+    "chuva": 0.0,
+    "alta": true
+   },
+   {
+    "data": "2027-01-01",
+    "crista": 46,
+    "desvio": 40,
+    "chuva": 0.0,
+    "alta": true
+   },
+   {
+    "data": "2027-01-02",
+    "crista": 43,
+    "desvio": 37,
+    "chuva": 0.0,
+    "alta": true
+   },
+   {
+    "data": "2027-01-03",
+    "crista": 26,
+    "desvio": 19,
+    "chuva": 0.0,
+    "alta": true
+   },
+   {
+    "data": "2027-01-04",
+    "crista": 15,
+    "desvio": 8,
+    "chuva": 0.1,
+    "alta": false
+   },
+   {
+    "data": "2027-01-05",
+    "crista": 11,
+    "desvio": 5,
+    "chuva": 3.1,
+    "alta": false
+   },
+   {
+    "data": "2027-01-06",
+    "crista": 6,
+    "desvio": 0,
+    "chuva": 4.2,
+    "alta": false
+   }
+  ],
+  "n_dias": 7,
+  "seq": {
+   "n": 5,
+   "ini": "2026-12-30",
+   "fim": "2027-01-03"
+  }
+ },
+ "gfs": {
+  "modelo": "GFS",
+  "rodada": "2026122300",
+  "dias": [
+   {
+    "data": "2026-12-24",
+    "crista": 32,
+    "desvio": 28,
+    "chuva": 0.9,
+    "alta": true
+   },
+   {
+    "data": "2026-12-25",
+    "crista": 39,
+    "desvio": 36,
+    "chuva": 0.6,
+    "alta": true
+   },
+   {
+    "data": "2026-12-26",
+    "crista": 25,
+    "desvio": 21,
+    "chuva": 1.3,
+    "alta": true
+   },
+   {
+    "data": "2026-12-27",
+    "crista": 14,
+    "desvio": 11,
+    "chuva": 1.6,
+    "alta": false
+   },
+   {
+    "data": "2026-12-28",
+    "crista": 14,
+    "desvio": 10,
+    "chuva": 1.7,
+    "alta": false
+   },
+   {
+    "data": "2026-12-29",
+    "crista": 20,
+    "desvio": 17,
+    "chuva": 3.4,
+    "alta": false
+   },
+   {
+    "data": "2026-12-30",
+    "crista": 28,
+    "desvio": 24,
+    "chuva": 1.4,
+    "alta": true
+   },
+   {
+    "data": "2026-12-31",
+    "crista": 34,
+    "desvio": 30,
+    "chuva": 0.1,
+    "alta": true
+   },
+   {
+    "data": "2027-01-01",
+    "crista": 41,
+    "desvio": 34,
+    "chuva": 0.5,
+    "alta": true
+   },
+   {
+    "data": "2027-01-02",
+    "crista": 28,
+    "desvio": 22,
+    "chuva": 3.0,
+    "alta": false
+   },
+   {
+    "data": "2027-01-03",
+    "crista": 18,
+    "desvio": 11,
+    "chuva": 6.7,
+    "alta": false
+   },
+   {
+    "data": "2027-01-04",
+    "crista": 15,
+    "desvio": 9,
+    "chuva": 10.9,
+    "alta": false
+   },
+   {
+    "data": "2027-01-05",
+    "crista": 7,
+    "desvio": 0,
+    "chuva": 7.0,
+    "alta": false
+   },
+   {
+    "data": "2027-01-06",
+    "crista": 7,
+    "desvio": 1,
+    "chuva": 10.6,
+    "alta": false
+   }
+  ],
+  "n_dias": 6,
+  "seq": {
+   "n": 3,
+   "ini": "2026-12-24",
+   "fim": "2026-12-26"
+  }
+ },
+ "ens_anterior": {
+  "rodada": "2026122200",
+  "prob_evento": 44,
+  "prob_3dias": 100
+ }
+}
