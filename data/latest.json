@@ -1,145 +1,145 @@
 {
- "gerado_em_utc": "2026-12-23T16:51",
- "data_ref": "2026-12-23",
+ "gerado_em_utc": "2026-12-24T10:52",
+ "data_ref": "2026-12-24",
  "previsoes": {
   "gfs": {
    "modelo": "GFS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "semana1": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 56.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 30.2,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 11.0,
-    "Alto Tocantins": 14.6,
-    "Madeira": 39.8,
-    "Norte (Tocantins/Xingu)": 17.5,
-    "Nordeste (São Francisco)": 2.5
+    "Sul (Iguaçu/Uruguai/Jacuí)": 79.8,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 22.5,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 6.4,
+    "Alto Tocantins": 13.7,
+    "Madeira": 44.8,
+    "Norte (Tocantins/Xingu)": 15.3,
+    "Nordeste (São Francisco)": 0.9
    },
    "semana2": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 79.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 52.1,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 38.9,
-    "Alto Tocantins": 31.8,
-    "Madeira": 49.6,
-    "Norte (Tocantins/Xingu)": 22.7,
-    "Nordeste (São Francisco)": 12.4
+    "Sul (Iguaçu/Uruguai/Jacuí)": 55.5,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 52.3,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 49.7,
+    "Alto Tocantins": 44.2,
+    "Madeira": 45.9,
+    "Norte (Tocantins/Xingu)": 36.1,
+    "Nordeste (São Francisco)": 10.8
    },
    "semana1_bacias": {
-    "Jacuí": 31.0,
-    "Uruguai": 78.3,
-    "Iguaçu": 60.1,
-    "Baixo Paraná": 29.8,
-    "Alto Paraná": 26.1,
-    "Paranapanema": 34.0,
-    "Tietê": 31.0,
-    "Alto Grande": 18.4,
-    "Baixo Grande": 18.0,
-    "Alto Paranaíba": 4.2,
-    "Baixo Paranaíba": 13.0,
-    "Alto São Francisco": 1.3,
-    "Médio São Francisco": 1.8,
-    "Baixo São Francisco": 3.3,
-    "Alto Tocantins": 14.6,
-    "Araguaia": 15.9,
-    "Baixo Tocantins": 16.0,
-    "Xingu": 20.5,
-    "Madeira": 39.8
+    "Jacuí": 97.4,
+    "Uruguai": 87.7,
+    "Iguaçu": 54.2,
+    "Baixo Paraná": 29.7,
+    "Alto Paraná": 17.0,
+    "Paranapanema": 23.1,
+    "Tietê": 20.3,
+    "Alto Grande": 9.0,
+    "Baixo Grande": 10.7,
+    "Alto Paranaíba": 2.3,
+    "Baixo Paranaíba": 8.9,
+    "Alto São Francisco": 1.2,
+    "Médio São Francisco": 0.9,
+    "Baixo São Francisco": 0.9,
+    "Alto Tocantins": 13.7,
+    "Araguaia": 13.4,
+    "Baixo Tocantins": 12.4,
+    "Xingu": 20.2,
+    "Madeira": 44.8
    },
    "semana2_bacias": {
-    "Jacuí": 94.3,
-    "Uruguai": 69.8,
-    "Iguaçu": 74.3,
-    "Baixo Paraná": 74.8,
-    "Alto Paraná": 49.0,
-    "Paranapanema": 46.8,
-    "Tietê": 38.0,
-    "Alto Grande": 64.4,
-    "Baixo Grande": 37.8,
-    "Alto Paranaíba": 29.2,
-    "Baixo Paranaíba": 29.2,
-    "Alto São Francisco": 33.9,
-    "Médio São Francisco": 12.1,
-    "Baixo São Francisco": 12.7,
-    "Alto Tocantins": 31.8,
-    "Araguaia": 21.2,
-    "Baixo Tocantins": 18.9,
-    "Xingu": 28.1,
-    "Madeira": 49.6
+    "Jacuí": 35.3,
+    "Uruguai": 50.6,
+    "Iguaçu": 80.6,
+    "Baixo Paraná": 37.3,
+    "Alto Paraná": 54.1,
+    "Paranapanema": 58.4,
+    "Tietê": 59.3,
+    "Alto Grande": 72.7,
+    "Baixo Grande": 62.3,
+    "Alto Paranaíba": 50.2,
+    "Baixo Paranaíba": 37.2,
+    "Alto São Francisco": 26.2,
+    "Médio São Francisco": 15.5,
+    "Baixo São Francisco": 6.2,
+    "Alto Tocantins": 44.2,
+    "Araguaia": 34.3,
+    "Baixo Tocantins": 34.9,
+    "Xingu": 39.2,
+    "Madeira": 45.9
    }
   },
   "gefs": {
    "modelo": "GEFS (média)",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "semana1": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 55.9,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 22.6,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 8.7,
-    "Alto Tocantins": 8.1,
-    "Madeira": 32.7,
-    "Norte (Tocantins/Xingu)": 16.7,
-    "Nordeste (São Francisco)": 2.6
+    "Sul (Iguaçu/Uruguai/Jacuí)": 66.4,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 24.5,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 8.8,
+    "Alto Tocantins": 11.3,
+    "Madeira": 37.5,
+    "Norte (Tocantins/Xingu)": 19.0,
+    "Nordeste (São Francisco)": 2.9
    },
    "semana2": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 76.4,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 32.4,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 21.6,
-    "Alto Tocantins": 20.4,
-    "Madeira": 23.5,
-    "Norte (Tocantins/Xingu)": 28.1,
+    "Sul (Iguaçu/Uruguai/Jacuí)": 71.5,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 27.1,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 17.8,
+    "Alto Tocantins": 19.4,
+    "Madeira": 25.0,
+    "Norte (Tocantins/Xingu)": 28.0,
     "Nordeste (São Francisco)": 10.1
    },
    "semana1_bacias": {
-    "Jacuí": 55.1,
-    "Uruguai": 60.2,
-    "Iguaçu": 52.3,
-    "Baixo Paraná": 29.6,
-    "Alto Paraná": 15.5,
-    "Paranapanema": 25.2,
-    "Tietê": 20.0,
-    "Alto Grande": 19.4,
-    "Baixo Grande": 10.8,
-    "Alto Paranaíba": 3.6,
-    "Baixo Paranaíba": 7.7,
-    "Alto São Francisco": 2.1,
-    "Médio São Francisco": 1.8,
-    "Baixo São Francisco": 3.5,
-    "Alto Tocantins": 8.1,
-    "Araguaia": 12.5,
-    "Baixo Tocantins": 20.9,
-    "Xingu": 16.8,
-    "Madeira": 32.7
+    "Jacuí": 76.4,
+    "Uruguai": 71.7,
+    "Iguaçu": 51.0,
+    "Baixo Paraná": 34.0,
+    "Alto Paraná": 15.0,
+    "Paranapanema": 26.5,
+    "Tietê": 22.5,
+    "Alto Grande": 14.7,
+    "Baixo Grande": 11.3,
+    "Alto Paranaíba": 5.3,
+    "Baixo Paranaíba": 10.3,
+    "Alto São Francisco": 2.4,
+    "Médio São Francisco": 2.2,
+    "Baixo São Francisco": 3.6,
+    "Alto Tocantins": 11.3,
+    "Araguaia": 14.6,
+    "Baixo Tocantins": 23.3,
+    "Xingu": 19.2,
+    "Madeira": 37.5
    },
    "semana2_bacias": {
-    "Jacuí": 79.5,
-    "Uruguai": 85.2,
-    "Iguaçu": 64.6,
-    "Baixo Paraná": 45.3,
-    "Alto Paraná": 25.3,
-    "Paranapanema": 31.4,
-    "Tietê": 27.7,
-    "Alto Grande": 29.4,
-    "Baixo Grande": 22.3,
-    "Alto Paranaíba": 18.2,
-    "Baixo Paranaíba": 20.6,
-    "Alto São Francisco": 17.5,
-    "Médio São Francisco": 9.4,
-    "Baixo São Francisco": 10.7,
-    "Alto Tocantins": 20.4,
-    "Araguaia": 20.9,
-    "Baixo Tocantins": 40.0,
-    "Xingu": 23.4,
-    "Madeira": 23.5
+    "Jacuí": 73.5,
+    "Uruguai": 81.6,
+    "Iguaçu": 59.3,
+    "Baixo Paraná": 36.6,
+    "Alto Paraná": 21.8,
+    "Paranapanema": 26.3,
+    "Tietê": 23.9,
+    "Alto Grande": 25.4,
+    "Baixo Grande": 19.1,
+    "Alto Paranaíba": 13.5,
+    "Baixo Paranaíba": 17.7,
+    "Alto São Francisco": 13.1,
+    "Médio São Francisco": 10.6,
+    "Baixo São Francisco": 9.5,
+    "Alto Tocantins": 19.4,
+    "Araguaia": 19.9,
+    "Baixo Tocantins": 38.1,
+    "Xingu": 26.1,
+    "Madeira": 25.0
    }
   },
   "ecmwf": {
    "modelo": "ECMWF IFS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "semana1": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 59.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 25.9,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 4.2,
-    "Alto Tocantins": 12.3,
-    "Madeira": 40.0,
-    "Norte (Tocantins/Xingu)": 22.1,
+    "Sul (Iguaçu/Uruguai/Jacuí)": 46.8,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 23.4,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 4.1,
+    "Alto Tocantins": 12.1,
+    "Madeira": 51.2,
+    "Norte (Tocantins/Xingu)": 25.0,
     "Nordeste (São Francisco)": 2.5
    },
    "semana2": {
@@ -152,191 +152,191 @@
     "Nordeste (São Francisco)": null
    },
    "semana1_bacias": {
-    "Jacuí": 75.4,
-    "Uruguai": 64.3,
-    "Iguaçu": 38.9,
-    "Baixo Paraná": 50.5,
-    "Alto Paraná": 19.5,
-    "Paranapanema": 21.3,
-    "Tietê": 12.3,
-    "Alto Grande": 3.1,
-    "Baixo Grande": 6.4,
-    "Alto Paranaíba": 0.5,
-    "Baixo Paranaíba": 10.5,
+    "Jacuí": 55.6,
+    "Uruguai": 48.3,
+    "Iguaçu": 36.6,
+    "Baixo Paraná": 46.2,
+    "Alto Paraná": 18.9,
+    "Paranapanema": 16.5,
+    "Tietê": 12.2,
+    "Alto Grande": 2.0,
+    "Baixo Grande": 6.7,
+    "Alto Paranaíba": 0.9,
+    "Baixo Paranaíba": 10.3,
     "Alto São Francisco": 0.4,
-    "Médio São Francisco": 1.2,
-    "Baixo São Francisco": 3.9,
-    "Alto Tocantins": 12.3,
-    "Araguaia": 18.5,
-    "Baixo Tocantins": 31.8,
-    "Xingu": 15.9,
-    "Madeira": 40.0
+    "Médio São Francisco": 1.6,
+    "Baixo São Francisco": 3.5,
+    "Alto Tocantins": 12.1,
+    "Araguaia": 21.8,
+    "Baixo Tocantins": 29.2,
+    "Xingu": 24.0,
+    "Madeira": 51.2
    },
    "semana2_bacias": {}
   },
   "ecmwf_ens": {
    "modelo": "ECMWF ENS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "semana1": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 58.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 25.7,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 5.7,
-    "Alto Tocantins": 12.2,
-    "Madeira": 39.4,
-    "Norte (Tocantins/Xingu)": 20.3,
+    "Sul (Iguaçu/Uruguai/Jacuí)": 68.5,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 25.5,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 3.7,
+    "Alto Tocantins": 11.9,
+    "Madeira": 50.2,
+    "Norte (Tocantins/Xingu)": 23.1,
     "Nordeste (São Francisco)": 3.5
    },
    "semana2": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 76.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 45.0,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 29.7,
-    "Alto Tocantins": 29.2,
-    "Madeira": 46.0,
-    "Norte (Tocantins/Xingu)": 31.2,
-    "Nordeste (São Francisco)": 11.7
+    "Sul (Iguaçu/Uruguai/Jacuí)": 75.5,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 47.6,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 32.0,
+    "Alto Tocantins": 31.7,
+    "Madeira": 52.0,
+    "Norte (Tocantins/Xingu)": 36.7,
+    "Nordeste (São Francisco)": 12.2
    },
    "semana1_p10": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 36.6,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 12.8,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 1.8,
-    "Alto Tocantins": 6.9,
-    "Madeira": 30.0,
-    "Norte (Tocantins/Xingu)": 14.0,
-    "Nordeste (São Francisco)": 1.7
+    "Sul (Iguaçu/Uruguai/Jacuí)": 46.4,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 14.7,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 1.2,
+    "Alto Tocantins": 7.8,
+    "Madeira": 38.9,
+    "Norte (Tocantins/Xingu)": 13.9,
+    "Nordeste (São Francisco)": 1.6
    },
    "semana1_p90": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 85.5,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 41.1,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 10.2,
-    "Alto Tocantins": 16.1,
-    "Madeira": 48.8,
-    "Norte (Tocantins/Xingu)": 27.4,
-    "Nordeste (São Francisco)": 5.5
+    "Sul (Iguaçu/Uruguai/Jacuí)": 93.1,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 38.6,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 6.6,
+    "Alto Tocantins": 16.8,
+    "Madeira": 61.2,
+    "Norte (Tocantins/Xingu)": 32.7,
+    "Nordeste (São Francisco)": 5.6
    },
    "semana2_p10": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 40.2,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 16.3,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 5.2,
-    "Alto Tocantins": 12.6,
-    "Madeira": 30.1,
-    "Norte (Tocantins/Xingu)": 18.5,
-    "Nordeste (São Francisco)": 2.4
+    "Sul (Iguaçu/Uruguai/Jacuí)": 44.2,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 25.6,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 11.8,
+    "Alto Tocantins": 19.4,
+    "Madeira": 34.5,
+    "Norte (Tocantins/Xingu)": 25.0,
+    "Nordeste (São Francisco)": 3.8
    },
    "semana2_p90": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 111.2,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 78.2,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 59.6,
-    "Alto Tocantins": 45.3,
-    "Madeira": 65.2,
-    "Norte (Tocantins/Xingu)": 44.8,
-    "Nordeste (São Francisco)": 23.1
+    "Sul (Iguaçu/Uruguai/Jacuí)": 117.8,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 73.1,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 55.0,
+    "Alto Tocantins": 46.2,
+    "Madeira": 71.9,
+    "Norte (Tocantins/Xingu)": 48.8,
+    "Nordeste (São Francisco)": 20.2
    },
    "membros": 50,
    "semana1_bacias": {
-    "Jacuí": 70.6,
-    "Uruguai": 62.9,
-    "Iguaçu": 42.0,
-    "Baixo Paraná": 45.9,
-    "Alto Paraná": 20.9,
-    "Paranapanema": 20.8,
-    "Tietê": 15.3,
-    "Alto Grande": 5.8,
-    "Baixo Grande": 7.7,
-    "Alto Paranaíba": 2.5,
-    "Baixo Paranaíba": 11.2,
-    "Alto São Francisco": 1.3,
-    "Médio São Francisco": 2.0,
-    "Baixo São Francisco": 4.9,
-    "Alto Tocantins": 12.2,
-    "Araguaia": 16.7,
-    "Baixo Tocantins": 24.7,
-    "Xingu": 19.5,
-    "Madeira": 39.4
+    "Jacuí": 88.3,
+    "Uruguai": 73.5,
+    "Iguaçu": 43.7,
+    "Baixo Paraná": 50.8,
+    "Alto Paraná": 18.7,
+    "Paranapanema": 20.2,
+    "Tietê": 12.4,
+    "Alto Grande": 2.7,
+    "Baixo Grande": 5.4,
+    "Alto Paranaíba": 1.6,
+    "Baixo Paranaíba": 8.3,
+    "Alto São Francisco": 0.6,
+    "Médio São Francisco": 2.3,
+    "Baixo São Francisco": 4.8,
+    "Alto Tocantins": 11.9,
+    "Araguaia": 18.5,
+    "Baixo Tocantins": 29.7,
+    "Xingu": 21.1,
+    "Madeira": 50.2
    },
    "semana2_bacias": {
-    "Jacuí": 87.6,
-    "Uruguai": 83.0,
-    "Iguaçu": 59.0,
-    "Baixo Paraná": 75.7,
-    "Alto Paraná": 38.6,
-    "Paranapanema": 34.5,
-    "Tietê": 31.1,
-    "Alto Grande": 28.9,
-    "Baixo Grande": 30.0,
-    "Alto Paranaíba": 28.0,
-    "Baixo Paranaíba": 35.9,
-    "Alto São Francisco": 25.8,
-    "Médio São Francisco": 15.4,
-    "Baixo São Francisco": 7.9,
-    "Alto Tocantins": 29.2,
-    "Araguaia": 31.5,
-    "Baixo Tocantins": 32.8,
-    "Xingu": 29.4,
-    "Madeira": 46.0
+    "Jacuí": 76.2,
+    "Uruguai": 85.0,
+    "Iguaçu": 65.4,
+    "Baixo Paraná": 78.2,
+    "Alto Paraná": 42.8,
+    "Paranapanema": 35.9,
+    "Tietê": 33.4,
+    "Alto Grande": 32.2,
+    "Baixo Grande": 33.0,
+    "Alto Paranaíba": 31.0,
+    "Baixo Paranaíba": 38.0,
+    "Alto São Francisco": 26.0,
+    "Médio São Francisco": 15.8,
+    "Baixo São Francisco": 8.5,
+    "Alto Tocantins": 31.7,
+    "Araguaia": 34.2,
+    "Baixo Tocantins": 42.4,
+    "Xingu": 33.5,
+    "Madeira": 52.0
    }
   },
   "aifs": {
    "modelo": "ECMWF AIFS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "semana1": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 53.6,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 20.4,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 3.1,
-    "Alto Tocantins": 10.9,
-    "Madeira": 48.5,
-    "Norte (Tocantins/Xingu)": 20.9,
-    "Nordeste (São Francisco)": 0.8
+    "Sul (Iguaçu/Uruguai/Jacuí)": 60.0,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 16.5,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 2.3,
+    "Alto Tocantins": 8.8,
+    "Madeira": 53.0,
+    "Norte (Tocantins/Xingu)": 18.8,
+    "Nordeste (São Francisco)": 0.9
    },
    "semana2": {
-    "Sul (Iguaçu/Uruguai/Jacuí)": 99.7,
-    "SE fio d'água (Paraná/Paranapanema/Tietê)": 38.6,
-    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 7.3,
-    "Alto Tocantins": 9.2,
-    "Madeira": 51.4,
-    "Norte (Tocantins/Xingu)": 17.9,
-    "Nordeste (São Francisco)": 6.0
+    "Sul (Iguaçu/Uruguai/Jacuí)": 63.0,
+    "SE fio d'água (Paraná/Paranapanema/Tietê)": 42.5,
+    "SE cabeceiras (Grande/Paranaíba/Alto SF)": 23.3,
+    "Alto Tocantins": 22.3,
+    "Madeira": 70.1,
+    "Norte (Tocantins/Xingu)": 29.2,
+    "Nordeste (São Francisco)": 6.3
    },
    "semana1_bacias": {
-    "Jacuí": 64.7,
-    "Uruguai": 55.3,
-    "Iguaçu": 40.8,
-    "Baixo Paraná": 27.9,
-    "Alto Paraná": 17.5,
-    "Paranapanema": 22.1,
-    "Tietê": 14.3,
-    "Alto Grande": 3.4,
-    "Baixo Grande": 4.9,
-    "Alto Paranaíba": 0.3,
-    "Baixo Paranaíba": 6.7,
+    "Jacuí": 94.2,
+    "Uruguai": 52.1,
+    "Iguaçu": 33.8,
+    "Baixo Paraná": 21.1,
+    "Alto Paraná": 13.5,
+    "Paranapanema": 19.3,
+    "Tietê": 12.2,
+    "Alto Grande": 2.1,
+    "Baixo Grande": 4.2,
+    "Alto Paranaíba": 0.4,
+    "Baixo Paranaíba": 4.8,
     "Alto São Francisco": 0.0,
     "Médio São Francisco": 0.5,
-    "Baixo São Francisco": 1.1,
-    "Alto Tocantins": 10.9,
-    "Araguaia": 17.5,
-    "Baixo Tocantins": 26.2,
-    "Xingu": 19.0,
-    "Madeira": 48.5
+    "Baixo São Francisco": 1.3,
+    "Alto Tocantins": 8.8,
+    "Araguaia": 15.0,
+    "Baixo Tocantins": 25.2,
+    "Xingu": 16.1,
+    "Madeira": 53.0
    },
    "semana2_bacias": {
-    "Jacuí": 119.6,
-    "Uruguai": 105.8,
-    "Iguaçu": 73.6,
-    "Baixo Paraná": 77.7,
-    "Alto Paraná": 31.6,
-    "Paranapanema": 28.4,
-    "Tietê": 16.6,
-    "Alto Grande": 5.1,
-    "Baixo Grande": 8.4,
-    "Alto Paranaíba": 7.0,
-    "Baixo Paranaíba": 11.4,
-    "Alto São Francisco": 4.8,
-    "Médio São Francisco": 2.7,
-    "Baixo São Francisco": 9.3,
-    "Alto Tocantins": 9.2,
-    "Araguaia": 14.9,
-    "Baixo Tocantins": 22.1,
-    "Xingu": 16.7,
-    "Madeira": 51.4
+    "Jacuí": 63.6,
+    "Uruguai": 64.0,
+    "Iguaçu": 61.4,
+    "Baixo Paraná": 56.5,
+    "Alto Paraná": 40.6,
+    "Paranapanema": 39.3,
+    "Tietê": 33.8,
+    "Alto Grande": 26.9,
+    "Baixo Grande": 24.4,
+    "Alto Paranaíba": 20.5,
+    "Baixo Paranaíba": 21.8,
+    "Alto São Francisco": 23.0,
+    "Médio São Francisco": 11.1,
+    "Baixo São Francisco": 1.5,
+    "Alto Tocantins": 22.3,
+    "Araguaia": 29.8,
+    "Baixo Tocantins": 26.4,
+    "Xingu": 31.4,
+    "Madeira": 70.1
    }
   }
  },
@@ -470,8 +470,11 @@
   "dia": "2026-12-23",
   "fonte_obs": "MERGE/CPTEC",
   "rodada_prevista": "2026122200",
-  "fonte_obs2": null,
-  "imerg_x_merge": null,
+  "fonte_obs2": "IMERG Late (NASA GPM)",
+  "imerg_x_merge": {
+   "vies_medio": 0.2,
+   "dif_abs_media": 0.6
+  },
   "bacias": {
    "Jacuí": {
     "obs": 5.6,
@@ -480,7 +483,8 @@
     "ecmwf": 1.8,
     "aifs": 10.2,
     "media_modelos": 4.8,
-    "desvio": 0.8
+    "desvio": 0.8,
+    "obs_imerg": 6.3
    },
    "Uruguai": {
     "obs": 4.7,
@@ -489,7 +493,8 @@
     "ecmwf": 0.7,
     "aifs": 3.8,
     "media_modelos": 1.8,
-    "desvio": 2.9
+    "desvio": 2.9,
+    "obs_imerg": 7.2
    },
    "Iguaçu": {
     "obs": 3.7,
@@ -498,7 +503,8 @@
     "ecmwf": 0.8,
     "aifs": 1.2,
     "media_modelos": 1.1,
-    "desvio": 2.6
+    "desvio": 2.6,
+    "obs_imerg": 3.4
    },
    "Baixo Paraná": {
     "obs": 0.8,
@@ -507,7 +513,8 @@
     "ecmwf": 0.0,
     "aifs": 0.1,
     "media_modelos": 0.2,
-    "desvio": 0.6
+    "desvio": 0.6,
+    "obs_imerg": 0.6
    },
    "Alto Paraná": {
     "obs": 1.5,
@@ -516,7 +523,8 @@
     "ecmwf": 1.2,
     "aifs": 0.7,
     "media_modelos": 0.6,
-    "desvio": 0.9
+    "desvio": 0.9,
+    "obs_imerg": 1.2
    },
    "Paranapanema": {
     "obs": 1.6,
@@ -525,7 +533,8 @@
     "ecmwf": 2.1,
     "aifs": 1.3,
     "media_modelos": 2.0,
-    "desvio": -0.4
+    "desvio": -0.4,
+    "obs_imerg": 1.6
    },
    "Tietê": {
     "obs": 3.8,
@@ -534,7 +543,8 @@
     "ecmwf": 3.4,
     "aifs": 2.2,
     "media_modelos": 3.0,
-    "desvio": 0.8
+    "desvio": 0.8,
+    "obs_imerg": 5.5
    },
    "Baixo Grande": {
     "obs": 0.2,
@@ -543,7 +553,8 @@
     "ecmwf": 1.3,
     "aifs": 0.4,
     "media_modelos": 1.0,
-    "desvio": -0.8
+    "desvio": -0.8,
+    "obs_imerg": 1.2
    },
    "Alto Grande": {
     "obs": 2.7,
@@ -552,7 +563,8 @@
     "ecmwf": 1.6,
     "aifs": 1.2,
     "media_modelos": 5.1,
-    "desvio": -2.4
+    "desvio": -2.4,
+    "obs_imerg": 1.9
    },
    "Baixo Paranaíba": {
     "obs": 0.0,
@@ -561,7 +573,8 @@
     "ecmwf": 0.1,
     "aifs": 0.1,
     "media_modelos": 0.1,
-    "desvio": -0.1
+    "desvio": -0.1,
+    "obs_imerg": 0.3
    },
    "Alto Paranaíba": {
     "obs": 0.0,
@@ -570,7 +583,8 @@
     "ecmwf": 0.0,
     "aifs": 0.0,
     "media_modelos": 0.0,
-    "desvio": 0.0
+    "desvio": 0.0,
+    "obs_imerg": 0.0
    },
    "Alto São Francisco": {
     "obs": 0.0,
@@ -579,7 +593,8 @@
     "ecmwf": 0.1,
     "aifs": 0.0,
     "media_modelos": 0.1,
-    "desvio": -0.1
+    "desvio": -0.1,
+    "obs_imerg": 0.0
    },
    "Alto Tocantins": {
     "obs": 1.9,
@@ -588,7 +603,8 @@
     "ecmwf": 1.6,
     "aifs": 1.8,
     "media_modelos": 0.9,
-    "desvio": 1.0
+    "desvio": 1.0,
+    "obs_imerg": 1.9
    },
    "Madeira": {
     "obs": 1.6,
@@ -597,7 +613,8 @@
     "ecmwf": 1.8,
     "aifs": 2.6,
     "media_modelos": 2.4,
-    "desvio": -0.8
+    "desvio": -0.8,
+    "obs_imerg": 2.3
    },
    "Médio São Francisco": {
     "obs": 0.2,
@@ -606,7 +623,8 @@
     "ecmwf": 0.8,
     "aifs": 0.1,
     "media_modelos": 0.2,
-    "desvio": 0.0
+    "desvio": 0.0,
+    "obs_imerg": 0.3
    },
    "Baixo São Francisco": {
     "obs": 0.0,
@@ -615,7 +633,8 @@
     "ecmwf": 0.1,
     "aifs": 0.1,
     "media_modelos": 0.1,
-    "desvio": -0.1
+    "desvio": -0.1,
+    "obs_imerg": 0.0
    },
    "Baixo Tocantins": {
     "obs": 3.6,
@@ -624,7 +643,8 @@
     "ecmwf": 2.9,
     "aifs": 1.4,
     "media_modelos": 2.0,
-    "desvio": 1.6
+    "desvio": 1.6,
+    "obs_imerg": 1.5
    },
    "Araguaia": {
     "obs": 0.3,
@@ -633,7 +653,8 @@
     "ecmwf": 1.3,
     "aifs": 1.7,
     "media_modelos": 1.2,
-    "desvio": -0.9
+    "desvio": -0.9,
+    "obs_imerg": 0.6
    },
    "Xingu": {
     "obs": 0.4,
@@ -642,7 +663,8 @@
     "ecmwf": 2.4,
     "aifs": 1.6,
     "media_modelos": 1.8,
-    "desvio": -1.4
+    "desvio": -1.4,
+    "obs_imerg": 0.7
    }
   },
   "erro_por_modelo": {
@@ -682,52 +704,52 @@
   },
   "Sul": {
    "data": "2026-12-22",
-   "pct": 86.6,
-   "var_7d": 0.7
+   "pct": 86.5,
+   "var_7d": 0.6
   }
  },
  "ena": {
   "Norte": {
    "data": "2026-12-22",
-   "mwmed": 4058.0,
-   "pct_mlt": 47.9,
-   "pct_mlt_mes": 43.3
+   "mwmed": 4139.0,
+   "pct_mlt": 48.9,
+   "pct_mlt_mes": 43.2
   },
   "Nordeste": {
    "data": "2026-12-22",
-   "mwmed": 3801.0,
-   "pct_mlt": 41.5,
+   "mwmed": 3824.0,
+   "pct_mlt": 41.0,
    "pct_mlt_mes": 48.9
   },
   "Sul": {
    "data": "2026-12-22",
-   "mwmed": 16535.0,
-   "pct_mlt": 215.9,
-   "pct_mlt_mes": 219.4
+   "mwmed": 16784.0,
+   "pct_mlt": 219.2,
+   "pct_mlt_mes": 218.6
   },
   "SE/CO": {
    "data": "2026-12-22",
-   "mwmed": 67981.0,
-   "pct_mlt": 143.0,
-   "pct_mlt_mes": 138.6
+   "mwmed": 73827.0,
+   "pct_mlt": 155.3,
+   "pct_mlt_mes": 139.0
   }
  },
  "carga": {
   "Norte": {
-   "data": "2026-12-21",
-   "mwmed": 9780.0
+   "data": "2026-12-22",
+   "mwmed": 9671.0
   },
   "Nordeste": {
-   "data": "2026-12-21",
-   "mwmed": 16601.0
+   "data": "2026-12-22",
+   "mwmed": 16801.0
   },
   "Sul": {
-   "data": "2026-12-21",
-   "mwmed": 16828.0
+   "data": "2026-12-22",
+   "mwmed": 17625.0
   },
   "SE/CO": {
-   "data": "2026-12-21",
-   "mwmed": 51931.0
+   "data": "2026-12-22",
+   "mwmed": 54554.0
   }
  },
  "enso": {
@@ -739,12 +761,12 @@
   "var_nino34": 0.0
  },
  "status": {
-  "gfs": "ok (rodada 2026122300)",
-  "gefs": "ok (rodada 2026122300)",
-  "ecmwf": "ok (rodada 2026122300)",
-  "ecmwf_ens": "ok (rodada 2026122300)",
-  "aifs": "ok (rodada 2026122300)",
-  "observado": "ok (1 dia(s) novo(s))",
+  "gfs": "ok (rodada 2026122400)",
+  "gefs": "ok (rodada 2026122400)",
+  "ecmwf": "ok (rodada 2026122400)",
+  "ecmwf_ens": "ok (rodada 2026122400)",
+  "aifs": "ok (rodada 2026122400)",
+  "observado": "ok (0 dia(s) novo(s))",
   "ear": "ok",
   "ena": "ok",
   "carga": "ok",
@@ -758,29 +780,29 @@
   "eolica_prev_ons": "ok",
   "imerg": "ok (1 dia(s) novo(s))",
   "series": "ok",
-  "alta_ens": "ok (rodada 2026122300)",
-  "alta_ecmwf": "ok (rodada 2026122300)",
-  "alta_aifs": "ok (rodada 2026122300)",
-  "alta_gfs": "ok (rodada 2026122300)"
+  "alta_ens": "ok (rodada 2026122400)",
+  "alta_ecmwf": "ok (rodada 2026122400)",
+  "alta_aifs": "ok (rodada 2026122400)",
+  "alta_gfs": "ok (rodada 2026122400)"
  },
  "cmo": {
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "submercados": {
    "Norte": {
-    "media": 53.19,
-    "max": 173.51
+    "media": 30.04,
+    "max": 110.04
    },
    "Nordeste": {
-    "media": 28.87,
-    "max": 112.2
+    "media": 10.4,
+    "max": 85.79
    },
    "Sul": {
-    "media": 28.87,
-    "max": 112.21
+    "media": 10.39,
+    "max": 85.78
    },
    "SE/CO": {
-    "media": 28.88,
-    "max": 112.21
+    "media": 10.4,
+    "max": 85.79
    }
   }
  },
@@ -2004,128 +2026,8 @@
   }
  },
  "eolica": {
-  "ate": "2026-12-21T23:00",
+  "ate": "2026-12-22T23:00",
   "serie_horaria": [
-   {
-    "t": "2026-12-07T00:00",
-    "Nordeste": 21866.0,
-    "Sul": 258.0
-   },
-   {
-    "t": "2026-12-07T01:00",
-    "Nordeste": 20859.0,
-    "Sul": 206.0
-   },
-   {
-    "t": "2026-12-07T02:00",
-    "Nordeste": 19941.0,
-    "Sul": 194.0
-   },
-   {
-    "t": "2026-12-07T03:00",
-    "Nordeste": 19361.0,
-    "Sul": 263.0
-   },
-   {
-    "t": "2026-12-07T04:00",
-    "Nordeste": 19209.0,
-    "Sul": 307.0
-   },
-   {
-    "t": "2026-12-07T05:00",
-    "Nordeste": 18817.0,
-    "Sul": 327.0
-   },
-   {
-    "t": "2026-12-07T06:00",
-    "Nordeste": 17176.0,
-    "Sul": 360.0
-   },
-   {
-    "t": "2026-12-07T07:00",
-    "Nordeste": 15630.0,
-    "Sul": 344.0
-   },
-   {
-    "t": "2026-12-07T08:00",
-    "Nordeste": 14870.0,
-    "Sul": 316.0
-   },
-   {
-    "t": "2026-12-07T09:00",
-    "Nordeste": 14040.0,
-    "Sul": 364.0
-   },
-   {
-    "t": "2026-12-07T10:00",
-    "Nordeste": 11780.0,
-    "Sul": 438.0
-   },
-   {
-    "t": "2026-12-07T11:00",
-    "Nordeste": 9779.0,
-    "Sul": 483.0
-   },
-   {
-    "t": "2026-12-07T12:00",
-    "Nordeste": 7722.0,
-    "Sul": 523.0
-   },
-   {
-    "t": "2026-12-07T13:00",
-    "Nordeste": 8583.0,
-    "Sul": 607.0
-   },
-   {
-    "t": "2026-12-07T14:00",
-    "Nordeste": 8956.0,
-    "Sul": 639.0
-   },
-   {
-    "t": "2026-12-07T15:00",
-    "Nordeste": 9859.0,
-    "Sul": 674.0
-   },
-   {
-    "t": "2026-12-07T16:00",
-    "Nordeste": 11081.0,
-    "Sul": 611.0
-   },
-   {
-    "t": "2026-12-07T17:00",
-    "Nordeste": 13314.0,
-    "Sul": 547.0
-   },
-   {
-    "t": "2026-12-07T18:00",
-    "Nordeste": 14961.0,
-    "Sul": 493.0
-   },
-   {
-    "t": "2026-12-07T19:00",
-    "Nordeste": 16146.0,
-    "Sul": 665.0
-   },
-   {
-    "t": "2026-12-07T20:00",
-    "Nordeste": 17168.0,
-    "Sul": 533.0
-   },
-   {
-    "t": "2026-12-07T21:00",
-    "Nordeste": 18746.0,
-    "Sul": 397.0
-   },
-   {
-    "t": "2026-12-07T22:00",
-    "Nordeste": 19536.0,
-    "Sul": 304.0
-   },
-   {
-    "t": "2026-12-07T23:00",
-    "Nordeste": 19666.0,
-    "Sul": 420.0
-   },
    {
     "t": "2026-12-08T00:00",
     "Nordeste": 19271.0,
@@ -3805,13 +3707,129 @@
     "t": "2026-12-21T23:00",
     "Nordeste": 20801.0,
     "Sul": 804.0
+   },
+   {
+    "t": "2026-12-22T00:00",
+    "Nordeste": 20300.0,
+    "Sul": 926.0
+   },
+   {
+    "t": "2026-12-22T01:00",
+    "Nordeste": 20412.0,
+    "Sul": 679.0
+   },
+   {
+    "t": "2026-12-22T02:00",
+    "Nordeste": 20462.0,
+    "Sul": 785.0
+   },
+   {
+    "t": "2026-12-22T03:00",
+    "Nordeste": 20399.0,
+    "Sul": 915.0
+   },
+   {
+    "t": "2026-12-22T04:00",
+    "Nordeste": 20357.0,
+    "Sul": 867.0
+   },
+   {
+    "t": "2026-12-22T05:00",
+    "Nordeste": 20208.0,
+    "Sul": 703.0
+   },
+   {
+    "t": "2026-12-22T06:00",
+    "Nordeste": 18747.0,
+    "Sul": 694.0
+   },
+   {
+    "t": "2026-12-22T07:00",
+    "Nordeste": 16903.0,
+    "Sul": 566.0
+   },
+   {
+    "t": "2026-12-22T08:00",
+    "Nordeste": 14222.0,
+    "Sul": 520.0
+   },
+   {
+    "t": "2026-12-22T09:00",
+    "Nordeste": 11444.0,
+    "Sul": 563.0
+   },
+   {
+    "t": "2026-12-22T10:00",
+    "Nordeste": 8510.0,
+    "Sul": 595.0
+   },
+   {
+    "t": "2026-12-22T11:00",
+    "Nordeste": 6815.0,
+    "Sul": 623.0
+   },
+   {
+    "t": "2026-12-22T12:00",
+    "Nordeste": 6177.0,
+    "Sul": 563.0
+   },
+   {
+    "t": "2026-12-22T13:00",
+    "Nordeste": 6348.0,
+    "Sul": 545.0
+   },
+   {
+    "t": "2026-12-22T14:00",
+    "Nordeste": 7960.0,
+    "Sul": 633.0
+   },
+   {
+    "t": "2026-12-22T15:00",
+    "Nordeste": 9155.0,
+    "Sul": 399.0
+   },
+   {
+    "t": "2026-12-22T16:00",
+    "Nordeste": 9897.0,
+    "Sul": 301.0
+   },
+   {
+    "t": "2026-12-22T17:00",
+    "Nordeste": 11934.0,
+    "Sul": 340.0
+   },
+   {
+    "t": "2026-12-22T18:00",
+    "Nordeste": 14125.0,
+    "Sul": 272.0
+   },
+   {
+    "t": "2026-12-22T19:00",
+    "Nordeste": 16832.0,
+    "Sul": 272.0
+   },
+   {
+    "t": "2026-12-22T20:00",
+    "Nordeste": 17739.0,
+    "Sul": 260.0
+   },
+   {
+    "t": "2026-12-22T21:00",
+    "Nordeste": 17739.0,
+    "Sul": 262.0
+   },
+   {
+    "t": "2026-12-22T22:00",
+    "Nordeste": 18302.0,
+    "Sul": 303.0
+   },
+   {
+    "t": "2026-12-22T23:00",
+    "Nordeste": 19581.0,
+    "Sul": 206.0
    }
   ],
   "diario": {
-   "2026-12-07": {
-    "Nordeste": 15378.0,
-    "Sul": 428.0
-   },
    "2026-12-08": {
     "Nordeste": 14732.0,
     "Sul": 563.0
@@ -3867,181 +3885,185 @@
    "2026-12-21": {
     "Nordeste": 14897.0,
     "Sul": 301.0
+   },
+   "2026-12-22": {
+    "Nordeste": 14774.0,
+    "Sul": 533.0
    }
   },
   "media_30d": {
-   "Nordeste": 13007.0,
-   "Sul": 480.0
+   "Nordeste": 13230.0,
+   "Sul": 490.0
   }
  },
  "eolica_prev_ons": {
   "previsao": {
-   "dia": "2026-12-23",
+   "dia": "2026-12-24",
    "subsistemas": {
     "Norte": {
      "curva_mw": [
-      382.0,
-      379.0,
-      376.0,
-      372.0,
-      369.0,
+      375.0,
+      370.0,
       366.0,
-      365.0,
-      364.0,
-      361.0,
-      358.0,
-      354.0,
-      351.0,
-      346.0,
-      339.0,
-      328.0,
-      316.0,
-      307.0,
-      304.0,
-      304.0,
-      298.0,
-      285.0,
-      264.0,
-      238.0,
-      214.0,
-      201.0,
-      219.0,
-      243.0,
-      263.0,
-      282.0,
-      297.0,
-      307.0,
-      314.0,
-      315.0,
-      314.0,
-      313.0,
-      317.0,
-      326.0,
-      336.0,
-      347.0,
-      354.0,
-      360.0,
-      363.0,
-      365.0,
-      364.0,
       362.0,
       358.0,
-      353.0,
-      346.0
+      356.0,
+      357.0,
+      358.0,
+      354.0,
+      347.0,
+      337.0,
+      327.0,
+      313.0,
+      295.0,
+      276.0,
+      233.0,
+      202.0,
+      182.0,
+      173.0,
+      162.0,
+      157.0,
+      148.0,
+      134.0,
+      128.0,
+      127.0,
+      134.0,
+      151.0,
+      179.0,
+      219.0,
+      263.0,
+      307.0,
+      326.0,
+      328.0,
+      324.0,
+      318.0,
+      315.0,
+      319.0,
+      328.0,
+      339.0,
+      350.0,
+      359.0,
+      367.0,
+      372.0,
+      376.0,
+      377.0,
+      378.0,
+      378.0,
+      376.0
      ],
      "passo_h": 0.5,
-     "gwh": 7.8,
-     "mwmed": 324.0
+     "gwh": 7.0,
+     "mwmed": 291.0
     },
     "Nordeste": {
      "curva_mw": [
-      18992.0,
-      19241.0,
-      19358.0,
-      19356.0,
-      19210.0,
-      18970.0,
-      18691.0,
-      18450.0,
-      18218.0,
-      17958.0,
-      17632.0,
-      17246.0,
-      16800.0,
-      16374.0,
-      15896.0,
-      15252.0,
-      14324.0,
-      13115.0,
-      11756.0,
-      10276.0,
-      9136.0,
-      8243.0,
-      7630.0,
-      7156.0,
-      6765.0,
-      7211.0,
-      7717.0,
-      8173.0,
-      8694.0,
-      9238.0,
-      9883.0,
-      10599.0,
-      11441.0,
-      12394.0,
-      13304.0,
-      14155.0,
-      14988.0,
-      15893.0,
-      16768.0,
-      17498.0,
-      17976.0,
-      18279.0,
-      18477.0,
-      18662.0,
-      18836.0,
-      18992.0,
-      19126.0,
-      19235.0
+      18975.0,
+      18990.0,
+      18929.0,
+      18828.0,
+      18671.0,
+      18457.0,
+      18228.0,
+      18026.0,
+      17867.0,
+      17682.0,
+      17418.0,
+      17018.0,
+      16506.0,
+      15986.0,
+      15487.0,
+      13266.0,
+      11191.0,
+      9261.0,
+      7851.0,
+      6380.0,
+      5562.0,
+      4908.0,
+      4361.0,
+      4141.0,
+      3944.0,
+      4113.0,
+      4578.0,
+      5400.0,
+      6579.0,
+      8026.0,
+      9696.0,
+      10808.0,
+      11646.0,
+      12521.0,
+      13358.0,
+      14148.0,
+      14935.0,
+      15790.0,
+      16582.0,
+      17167.0,
+      17488.0,
+      17620.0,
+      17701.0,
+      17782.0,
+      17870.0,
+      17930.0,
+      17955.0,
+      17960.0
      ],
      "passo_h": 0.5,
-     "gwh": 351.8,
-     "mwmed": 14658.0
+     "gwh": 322.8,
+     "mwmed": 13450.0
     },
     "Sul": {
      "curva_mw": [
-      507.0,
-      582.0,
-      643.0,
-      682.0,
-      700.0,
-      683.0,
-      660.0,
-      642.0,
-      639.0,
-      654.0,
-      679.0,
-      696.0,
-      665.0,
-      583.0,
-      481.0,
-      403.0,
-      363.0,
-      344.0,
-      333.0,
-      334.0,
-      345.0,
-      358.0,
-      385.0,
-      409.0,
-      411.0,
-      434.0,
-      433.0,
-      439.0,
-      466.0,
-      492.0,
-      485.0,
-      451.0,
-      410.0,
-      382.0,
-      366.0,
-      351.0,
-      338.0,
-      341.0,
-      359.0,
-      393.0,
-      424.0,
+      774.0,
+      658.0,
+      576.0,
+      526.0,
+      509.0,
+      515.0,
+      535.0,
+      561.0,
+      585.0,
+      603.0,
+      611.0,
+      605.0,
+      578.0,
+      532.0,
+      477.0,
+      377.0,
+      299.0,
+      226.0,
+      179.0,
+      140.0,
+      124.0,
+      123.0,
+      137.0,
+      155.0,
+      159.0,
+      171.0,
+      189.0,
+      214.0,
+      243.0,
+      278.0,
+      332.0,
+      383.0,
+      430.0,
+      453.0,
       442.0,
-      438.0,
-      423.0,
-      421.0,
-      436.0,
-      462.0,
-      505.0
+      408.0,
+      365.0,
+      333.0,
+      321.0,
+      322.0,
+      326.0,
+      324.0,
+      319.0,
+      316.0,
+      318.0,
+      325.0,
+      344.0,
+      368.0
      ],
      "passo_h": 0.5,
-     "gwh": 11.4,
-     "mwmed": 476.0
+     "gwh": 9.0,
+     "mwmed": 377.0
     },
     "SE/CO": {
      "curva_mw": [
@@ -4051,8 +4073,8 @@
       5.0,
       5.0,
       5.0,
-      4.0,
-      4.0,
+      5.0,
+      5.0,
       4.0,
       4.0,
       4.0,
@@ -4101,27 +4123,27 @@
    }
   },
   "verificacao": {
-   "dia": "2026-12-21",
+   "dia": "2026-12-22",
    "subsistemas": {
     "Norte": {
-     "previsto_gwh": 7.5,
-     "verificado_gwh": 7.7,
-     "erro_pct": -2.8
+     "previsto_gwh": 8.0,
+     "verificado_gwh": 7.4,
+     "erro_pct": 7.9
     },
     "Nordeste": {
-     "previsto_gwh": 331.7,
-     "verificado_gwh": 357.5,
-     "erro_pct": -7.2
+     "previsto_gwh": 339.3,
+     "verificado_gwh": 354.6,
+     "erro_pct": -4.3
     },
     "Sul": {
-     "previsto_gwh": 10.7,
-     "verificado_gwh": 7.2,
-     "erro_pct": 47.9
+     "previsto_gwh": 10.8,
+     "verificado_gwh": 12.8,
+     "erro_pct": -15.6
     },
     "SE/CO": {
      "previsto_gwh": 0.1,
      "verificado_gwh": 3.8,
-     "erro_pct": -97.3
+     "erro_pct": -97.4
     }
    }
   }
@@ -4129,343 +4151,343 @@
  "alta_pressao": {
   "ens": {
    "modelo": "ECMWF ENS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "membros": 50,
    "prob_dia": {
-    "2026-12-24": 100,
     "2026-12-25": 100,
-    "2026-12-26": 82,
-    "2026-12-27": 58,
-    "2026-12-28": 2,
+    "2026-12-26": 94,
+    "2026-12-27": 16,
+    "2026-12-28": 0,
     "2026-12-29": 34,
-    "2026-12-30": 68,
-    "2026-12-31": 84,
-    "2027-01-01": 74,
-    "2027-01-02": 62,
-    "2027-01-03": 34,
-    "2027-01-04": 22,
-    "2027-01-05": 16,
-    "2027-01-06": 8
+    "2026-12-30": 98,
+    "2026-12-31": 100,
+    "2027-01-01": 92,
+    "2027-01-02": 74,
+    "2027-01-03": 30,
+    "2027-01-04": 24,
+    "2027-01-05": 18,
+    "2027-01-06": 8,
+    "2027-01-07": 4
    },
    "desvio_medio": {
-    "2026-12-24": 31,
-    "2026-12-25": 35,
-    "2026-12-26": 18,
-    "2026-12-27": 16,
-    "2026-12-28": 8,
+    "2026-12-25": 36,
+    "2026-12-26": 19,
+    "2026-12-27": 13,
+    "2026-12-28": 7,
     "2026-12-29": 13,
-    "2026-12-30": 24,
-    "2026-12-31": 35,
+    "2026-12-30": 25,
+    "2026-12-31": 33,
     "2027-01-01": 34,
-    "2027-01-02": 25,
-    "2027-01-03": 13,
-    "2027-01-04": 12,
-    "2027-01-05": 12,
-    "2027-01-06": 8
+    "2027-01-02": 24,
+    "2027-01-03": 12,
+    "2027-01-04": 17,
+    "2027-01-05": 20,
+    "2027-01-06": 17,
+    "2027-01-07": 8
    },
-   "prob_3dias": 94,
-   "prob_evento": 40,
-   "n_dias_medio": 7.4
+   "prob_3dias": 90,
+   "prob_evento": 46,
+   "n_dias_medio": 6.9
   },
   "ecmwf": {
    "modelo": "ECMWF IFS",
-   "rodada": "2026122300",
+   "rodada": "2026122400",
    "dias": [
-    {
-     "data": "2026-12-24",
-     "crista": 33,
-     "desvio": 30,
-     "chuva": 0.5,
-     "alta": true
-    },
     {
      "data": "2026-12-25",
      "crista": 39,
      "desvio": 35,
-     "chuva": 0.3,
+     "chuva": 0.5,
      "alta": true
     },
     {
      "data": "2026-12-26",
-     "crista": 19,
-     "desvio": 16,
-     "chuva": 0.6,
+     "crista": 21,
+     "desvio": 18,
+     "chuva": 0.4,
      "alta": true
     },
     {
      "data": "2026-12-27",
-     "crista": 18,
-     "desvio": 15,
-     "chuva": 0.3,
-     "alta": false
-    },
-    {
-     "data": "2026-12-28",
-     "crista": 9,
-     "desvio": 6,
-     "chuva": 0.9,
-     "alta": false
-    },
-    {
-     "data": "2026-12-29",
-     "crista": 13,
-     "desvio": 10,
-     "chuva": 1.3,
-     "alta": false
-    },
-    {
-     "data": "2026-12-30",
-     "crista": 26,
-     "desvio": 23,
+     "crista": 16,
+     "desvio": 13,
      "chuva": 0.2,
-     "alta": true
-    },
-    {
-     "data": "2026-12-31",
-     "crista": 49,
-     "desvio": 45,
-     "chuva": 0.5,
-     "alta": true
-    },
-    {
-     "data": "2027-01-01",
-     "crista": 42,
-     "desvio": 35,
-     "chuva": 0.4,
-     "alta": true
-    }
-   ],
-   "n_dias": 6,
-   "seq": {
-    "n": 3,
-    "ini": "2026-12-24",
-    "fim": "2026-12-26"
-   }
-  },
-  "aifs": {
-   "modelo": "AIFS",
-   "rodada": "2026122300",
-   "dias": [
-    {
-     "data": "2026-12-24",
-     "crista": 33,
-     "desvio": 30,
-     "chuva": 0.3,
-     "alta": true
-    },
-    {
-     "data": "2026-12-25",
-     "crista": 36,
-     "desvio": 33,
-     "chuva": 0.3,
-     "alta": true
-    },
-    {
-     "data": "2026-12-26",
-     "crista": 19,
-     "desvio": 15,
-     "chuva": 0.5,
-     "alta": false
-    },
-    {
-     "data": "2026-12-27",
-     "crista": 15,
-     "desvio": 12,
-     "chuva": 0.6,
      "alta": false
     },
     {
      "data": "2026-12-28",
-     "crista": 11,
-     "desvio": 8,
-     "chuva": 0.9,
+     "crista": 10,
+     "desvio": 7,
+     "chuva": 1.4,
      "alta": false
     },
     {
      "data": "2026-12-29",
-     "crista": 13,
-     "desvio": 10,
-     "chuva": 0.4,
-     "alta": false
-    },
-    {
-     "data": "2026-12-30",
-     "crista": 28,
-     "desvio": 24,
-     "chuva": 0.1,
-     "alta": true
-    },
-    {
-     "data": "2026-12-31",
-     "crista": 42,
-     "desvio": 39,
-     "chuva": 0.0,
-     "alta": true
-    },
-    {
-     "data": "2027-01-01",
-     "crista": 46,
-     "desvio": 40,
-     "chuva": 0.0,
-     "alta": true
-    },
-    {
-     "data": "2027-01-02",
-     "crista": 43,
-     "desvio": 37,
-     "chuva": 0.0,
-     "alta": true
-    },
-    {
-     "data": "2027-01-03",
-     "crista": 26,
-     "desvio": 19,
-     "chuva": 0.0,
-     "alta": true
-    },
-    {
-     "data": "2027-01-04",
-     "crista": 15,
-     "desvio": 8,
-     "chuva": 0.1,
-     "alta": false
-    },
-    {
-     "data": "2027-01-05",
-     "crista": 11,
-     "desvio": 5,
-     "chuva": 3.1,
-     "alta": false
-    },
-    {
-     "data": "2027-01-06",
-     "crista": 6,
-     "desvio": 0,
-     "chuva": 4.2,
-     "alta": false
-    }
-   ],
-   "n_dias": 7,
-   "seq": {
-    "n": 5,
-    "ini": "2026-12-30",
-    "fim": "2027-01-03"
-   }
-  },
-  "gfs": {
-   "modelo": "GFS",
-   "rodada": "2026122300",
-   "dias": [
-    {
-     "data": "2026-12-24",
-     "crista": 32,
-     "desvio": 28,
-     "chuva": 0.9,
-     "alta": true
-    },
-    {
-     "data": "2026-12-25",
-     "crista": 39,
-     "desvio": 36,
-     "chuva": 0.6,
-     "alta": true
-    },
-    {
-     "data": "2026-12-26",
-     "crista": 25,
-     "desvio": 21,
-     "chuva": 1.3,
-     "alta": true
-    },
-    {
-     "data": "2026-12-27",
      "crista": 14,
      "desvio": 11,
-     "chuva": 1.6,
-     "alta": false
-    },
-    {
-     "data": "2026-12-28",
-     "crista": 14,
-     "desvio": 10,
-     "chuva": 1.7,
-     "alta": false
-    },
-    {
-     "data": "2026-12-29",
-     "crista": 20,
-     "desvio": 17,
-     "chuva": 3.4,
+     "chuva": 1.1,
      "alta": false
     },
     {
      "data": "2026-12-30",
-     "crista": 28,
-     "desvio": 24,
-     "chuva": 1.4,
+     "crista": 27,
+     "desvio": 23,
+     "chuva": 0.3,
      "alta": true
     },
     {
      "data": "2026-12-31",
      "crista": 34,
      "desvio": 30,
-     "chuva": 0.1,
+     "chuva": 0.0,
      "alta": true
     },
     {
      "data": "2027-01-01",
-     "crista": 41,
-     "desvio": 34,
-     "chuva": 0.5,
+     "crista": 42,
+     "desvio": 35,
+     "chuva": 0.7,
      "alta": true
     },
     {
      "data": "2027-01-02",
      "crista": 28,
      "desvio": 22,
-     "chuva": 3.0,
+     "chuva": 1.1,
+     "alta": true
+    }
+   ],
+   "n_dias": 6,
+   "seq": {
+    "n": 4,
+    "ini": "2026-12-30",
+    "fim": "2027-01-02"
+   }
+  },
+  "aifs": {
+   "modelo": "AIFS",
+   "rodada": "2026122400",
+   "dias": [
+    {
+     "data": "2026-12-25",
+     "crista": 38,
+     "desvio": 34,
+     "chuva": 0.2,
+     "alta": true
+    },
+    {
+     "data": "2026-12-26",
+     "crista": 20,
+     "desvio": 16,
+     "chuva": 0.3,
+     "alta": true
+    },
+    {
+     "data": "2026-12-27",
+     "crista": 18,
+     "desvio": 14,
+     "chuva": 0.3,
      "alta": false
     },
     {
+     "data": "2026-12-28",
+     "crista": 10,
+     "desvio": 6,
+     "chuva": 1.1,
+     "alta": false
+    },
+    {
+     "data": "2026-12-29",
+     "crista": 17,
+     "desvio": 14,
+     "chuva": 0.3,
+     "alta": false
+    },
+    {
+     "data": "2026-12-30",
+     "crista": 28,
+     "desvio": 24,
+     "chuva": 0.1,
+     "alta": true
+    },
+    {
+     "data": "2026-12-31",
+     "crista": 40,
+     "desvio": 37,
+     "chuva": 0.0,
+     "alta": true
+    },
+    {
+     "data": "2027-01-01",
+     "crista": 41,
+     "desvio": 34,
+     "chuva": 0.2,
+     "alta": true
+    },
+    {
+     "data": "2027-01-02",
+     "crista": 28,
+     "desvio": 22,
+     "chuva": 0.0,
+     "alta": true
+    },
+    {
      "data": "2027-01-03",
-     "crista": 18,
-     "desvio": 11,
-     "chuva": 6.7,
+     "crista": 7,
+     "desvio": 0,
+     "chuva": 0.2,
      "alta": false
     },
     {
      "data": "2027-01-04",
-     "crista": 15,
-     "desvio": 9,
-     "chuva": 10.9,
+     "crista": 9,
+     "desvio": 3,
+     "chuva": 2.2,
      "alta": false
     },
     {
      "data": "2027-01-05",
-     "crista": 7,
-     "desvio": 0,
-     "chuva": 7.0,
+     "crista": 18,
+     "desvio": 12,
+     "chuva": 5.8,
      "alta": false
     },
     {
      "data": "2027-01-06",
-     "crista": 7,
-     "desvio": 1,
-     "chuva": 10.6,
+     "crista": 9,
+     "desvio": 2,
+     "chuva": 7.9,
+     "alta": false
+    },
+    {
+     "data": "2027-01-07",
+     "crista": -9,
+     "desvio": -16,
+     "chuva": 6.9,
      "alta": false
     }
    ],
    "n_dias": 6,
    "seq": {
-    "n": 3,
-    "ini": "2026-12-24",
-    "fim": "2026-12-26"
+    "n": 4,
+    "ini": "2026-12-30",
+    "fim": "2027-01-02"
+   }
+  },
+  "gfs": {
+   "modelo": "GFS",
+   "rodada": "2026122400",
+   "dias": [
+    {
+     "data": "2026-12-25",
+     "crista": 36,
+     "desvio": 33,
+     "chuva": 0.6,
+     "alta": true
+    },
+    {
+     "data": "2026-12-26",
+     "crista": 24,
+     "desvio": 20,
+     "chuva": 0.6,
+     "alta": true
+    },
+    {
+     "data": "2026-12-27",
+     "crista": 16,
+     "desvio": 13,
+     "chuva": 1.5,
+     "alta": false
+    },
+    {
+     "data": "2026-12-28",
+     "crista": 8,
+     "desvio": 5,
+     "chuva": 2.2,
+     "alta": false
+    },
+    {
+     "data": "2026-12-29",
+     "crista": 24,
+     "desvio": 20,
+     "chuva": 0.9,
+     "alta": true
+    },
+    {
+     "data": "2026-12-30",
+     "crista": 38,
+     "desvio": 34,
+     "chuva": 0.4,
+     "alta": true
+    },
+    {
+     "data": "2026-12-31",
+     "crista": 44,
+     "desvio": 41,
+     "chuva": 0.2,
+     "alta": true
+    },
+    {
+     "data": "2027-01-01",
+     "crista": 43,
+     "desvio": 36,
+     "chuva": 1.2,
+     "alta": true
+    },
+    {
+     "data": "2027-01-02",
+     "crista": 25,
+     "desvio": 19,
+     "chuva": 3.5,
+     "alta": false
+    },
+    {
+     "data": "2027-01-03",
+     "crista": 6,
+     "desvio": 0,
+     "chuva": 6.5,
+     "alta": false
+    },
+    {
+     "data": "2027-01-04",
+     "crista": 3,
+     "desvio": -4,
+     "chuva": 5.3,
+     "alta": false
+    },
+    {
+     "data": "2027-01-05",
+     "crista": 17,
+     "desvio": 11,
+     "chuva": 12.5,
+     "alta": false
+    },
+    {
+     "data": "2027-01-06",
+     "crista": 20,
+     "desvio": 14,
+     "chuva": 8.4,
+     "alta": false
+    },
+    {
+     "data": "2027-01-07",
+     "crista": 14,
+     "desvio": 8,
+     "chuva": 12.2,
+     "alta": false
+    }
+   ],
+   "n_dias": 6,
+   "seq": {
+    "n": 4,
+    "ini": "2026-12-29",
+    "fim": "2027-01-01"
    }
   },
   "ens_anterior": {
-   "rodada": "2026122200",
-   "prob_evento": 44,
-   "prob_3dias": 100
+   "rodada": "2026122300",
+   "prob_evento": 40,
+   "prob_3dias": 94
   },
   "criterio": {
    "seco_mm": 2.0,
