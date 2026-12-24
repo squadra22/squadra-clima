@@ -1,5 +1,5 @@
 {
- "gerado_em_utc": "2026-12-24T10:52",
+ "gerado_em_utc": "2026-12-24T16:49",
  "data_ref": "2026-12-24",
  "previsoes": {
   "gfs": {
@@ -342,45 +342,45 @@
  },
  "observado_ultimo_dia": {
   "fonte": "MERGE/CPTEC",
-  "dia": "2026-12-23",
+  "dia": "2026-12-24",
   "bacias": {
-   "Jacuí": 5.6,
-   "Uruguai": 4.7,
-   "Iguaçu": 3.7,
-   "Baixo Paraná": 0.8,
-   "Alto Paraná": 1.5,
-   "Paranapanema": 1.6,
-   "Tietê": 3.8,
-   "Alto Grande": 2.7,
-   "Baixo Grande": 0.2,
+   "Jacuí": 7.6,
+   "Uruguai": 0.4,
+   "Iguaçu": 3.8,
+   "Baixo Paraná": 0.0,
+   "Alto Paraná": 0.1,
+   "Paranapanema": 0.0,
+   "Tietê": 0.4,
+   "Alto Grande": 4.9,
+   "Baixo Grande": 1.0,
    "Alto Paranaíba": 0.0,
    "Baixo Paranaíba": 0.0,
    "Alto São Francisco": 0.0,
-   "Médio São Francisco": 0.2,
+   "Médio São Francisco": 0.1,
    "Baixo São Francisco": 0.0,
-   "Alto Tocantins": 1.9,
-   "Araguaia": 0.3,
-   "Baixo Tocantins": 3.6,
-   "Xingu": 0.4,
-   "Madeira": 1.6
+   "Alto Tocantins": 2.3,
+   "Araguaia": 4.4,
+   "Baixo Tocantins": 0.9,
+   "Xingu": 3.6,
+   "Madeira": 2.3
   }
  },
  "acumulado_mes": {
-  "dias": 23,
-  "ate": "2026-12-23",
+  "dias": 24,
+  "ate": "2026-12-24",
   "bacias": {
    "Jacuí": {
-    "mm": 161.4,
+    "mm": 169.0,
     "clima_mes": null,
     "pct_clima": null
    },
    "Uruguai": {
-    "mm": 142.7,
+    "mm": 143.1,
     "clima_mes": null,
     "pct_clima": null
    },
    "Iguaçu": {
-    "mm": 146.3,
+    "mm": 150.1,
     "clima_mes": null,
     "pct_clima": null
    },
@@ -390,7 +390,7 @@
     "pct_clima": null
    },
    "Alto Paraná": {
-    "mm": 282.2,
+    "mm": 282.3,
     "clima_mes": null,
     "pct_clima": null
    },
@@ -400,17 +400,17 @@
     "pct_clima": null
    },
    "Tietê": {
-    "mm": 218.5,
+    "mm": 218.9,
     "clima_mes": null,
     "pct_clima": null
    },
    "Alto Grande": {
-    "mm": 172.9,
+    "mm": 177.8,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Grande": {
-    "mm": 168.2,
+    "mm": 169.2,
     "clima_mes": null,
     "pct_clima": null
    },
@@ -430,7 +430,7 @@
     "pct_clima": null
    },
    "Médio São Francisco": {
-    "mm": 17.5,
+    "mm": 17.6,
     "clima_mes": null,
     "pct_clima": null
    },
@@ -440,298 +440,276 @@
     "pct_clima": null
    },
    "Alto Tocantins": {
-    "mm": 83.2,
+    "mm": 85.5,
     "clima_mes": null,
     "pct_clima": null
    },
    "Araguaia": {
-    "mm": 106.2,
+    "mm": 110.6,
     "clima_mes": null,
     "pct_clima": null
    },
    "Baixo Tocantins": {
-    "mm": 69.9,
+    "mm": 70.8,
     "clima_mes": null,
     "pct_clima": null
    },
    "Xingu": {
-    "mm": 122.7,
+    "mm": 126.3,
     "clima_mes": null,
     "pct_clima": null
    },
    "Madeira": {
-    "mm": 124.1,
+    "mm": 126.4,
     "clima_mes": null,
     "pct_clima": null
    }
   }
  },
  "verificacao_d1": {
-  "dia": "2026-12-23",
+  "dia": "2026-12-24",
   "fonte_obs": "MERGE/CPTEC",
-  "rodada_prevista": "2026122200",
-  "fonte_obs2": "IMERG Late (NASA GPM)",
-  "imerg_x_merge": {
-   "vies_medio": 0.2,
-   "dif_abs_media": 0.6
-  },
+  "rodada_prevista": "2026122300",
+  "fonte_obs2": null,
+  "imerg_x_merge": null,
   "bacias": {
    "Jacuí": {
-    "obs": 5.6,
-    "gfs": 3.3,
-    "gefs": 4.0,
-    "ecmwf": 1.8,
-    "aifs": 10.2,
-    "media_modelos": 4.8,
-    "desvio": 0.8,
-    "obs_imerg": 6.3
+    "obs": 7.6,
+    "gfs": 1.1,
+    "gefs": 1.6,
+    "ecmwf": 5.6,
+    "aifs": 7.6,
+    "media_modelos": 4.0,
+    "desvio": 3.6
    },
    "Uruguai": {
-    "obs": 4.7,
-    "gfs": 1.0,
-    "gefs": 1.9,
-    "ecmwf": 0.7,
-    "aifs": 3.8,
-    "media_modelos": 1.8,
-    "desvio": 2.9,
-    "obs_imerg": 7.2
+    "obs": 0.4,
+    "gfs": 0.3,
+    "gefs": 0.8,
+    "ecmwf": 1.8,
+    "aifs": 2.3,
+    "media_modelos": 1.3,
+    "desvio": -0.9
    },
    "Iguaçu": {
-    "obs": 3.7,
-    "gfs": 0.9,
-    "gefs": 1.6,
-    "ecmwf": 0.8,
-    "aifs": 1.2,
-    "media_modelos": 1.1,
-    "desvio": 2.6,
-    "obs_imerg": 3.4
+    "obs": 3.8,
+    "gfs": 0.8,
+    "gefs": 1.3,
+    "ecmwf": 1.1,
+    "aifs": 1.6,
+    "media_modelos": 1.2,
+    "desvio": 2.6
    },
    "Baixo Paraná": {
-    "obs": 0.8,
-    "gfs": 0.1,
-    "gefs": 0.5,
-    "ecmwf": 0.0,
-    "aifs": 0.1,
-    "media_modelos": 0.2,
-    "desvio": 0.6,
-    "obs_imerg": 0.6
-   },
-   "Alto Paraná": {
-    "obs": 1.5,
-    "gfs": 0.1,
-    "gefs": 0.2,
-    "ecmwf": 1.2,
-    "aifs": 0.7,
-    "media_modelos": 0.6,
-    "desvio": 0.9,
-    "obs_imerg": 1.2
-   },
-   "Paranapanema": {
-    "obs": 1.6,
-    "gfs": 2.0,
-    "gefs": 2.7,
-    "ecmwf": 2.1,
-    "aifs": 1.3,
-    "media_modelos": 2.0,
-    "desvio": -0.4,
-    "obs_imerg": 1.6
-   },
-   "Tietê": {
-    "obs": 3.8,
-    "gfs": 4.4,
-    "gefs": 2.2,
-    "ecmwf": 3.4,
-    "aifs": 2.2,
-    "media_modelos": 3.0,
-    "desvio": 0.8,
-    "obs_imerg": 5.5
-   },
-   "Baixo Grande": {
-    "obs": 0.2,
-    "gfs": 1.0,
-    "gefs": 1.4,
-    "ecmwf": 1.3,
-    "aifs": 0.4,
-    "media_modelos": 1.0,
-    "desvio": -0.8,
-    "obs_imerg": 1.2
-   },
-   "Alto Grande": {
-    "obs": 2.7,
-    "gfs": 8.7,
-    "gefs": 8.9,
-    "ecmwf": 1.6,
-    "aifs": 1.2,
-    "media_modelos": 5.1,
-    "desvio": -2.4,
-    "obs_imerg": 1.9
-   },
-   "Baixo Paranaíba": {
-    "obs": 0.0,
-    "gfs": 0.1,
-    "gefs": 0.0,
-    "ecmwf": 0.1,
-    "aifs": 0.1,
-    "media_modelos": 0.1,
-    "desvio": -0.1,
-    "obs_imerg": 0.3
-   },
-   "Alto Paranaíba": {
-    "obs": 0.0,
-    "gfs": 0.0,
-    "gefs": 0.0,
-    "ecmwf": 0.0,
-    "aifs": 0.0,
-    "media_modelos": 0.0,
-    "desvio": 0.0,
-    "obs_imerg": 0.0
-   },
-   "Alto São Francisco": {
     "obs": 0.0,
     "gfs": 0.0,
     "gefs": 0.1,
     "ecmwf": 0.1,
     "aifs": 0.0,
     "media_modelos": 0.1,
-    "desvio": -0.1,
-    "obs_imerg": 0.0
+    "desvio": -0.1
    },
-   "Alto Tocantins": {
-    "obs": 1.9,
-    "gfs": 0.1,
+   "Alto Paraná": {
+    "obs": 0.1,
+    "gfs": 0.0,
     "gefs": 0.0,
-    "ecmwf": 1.6,
-    "aifs": 1.8,
-    "media_modelos": 0.9,
-    "desvio": 1.0,
-    "obs_imerg": 1.9
+    "ecmwf": 0.1,
+    "aifs": 0.0,
+    "media_modelos": 0.0,
+    "desvio": 0.1
    },
-   "Madeira": {
-    "obs": 1.6,
-    "gfs": 2.3,
-    "gefs": 2.8,
-    "ecmwf": 1.8,
-    "aifs": 2.6,
-    "media_modelos": 2.4,
-    "desvio": -0.8,
-    "obs_imerg": 2.3
+   "Paranapanema": {
+    "obs": 0.0,
+    "gfs": 1.0,
+    "gefs": 1.2,
+    "ecmwf": 0.3,
+    "aifs": 0.4,
+    "media_modelos": 0.7,
+    "desvio": -0.7
    },
-   "Médio São Francisco": {
-    "obs": 0.2,
+   "Tietê": {
+    "obs": 0.4,
     "gfs": 0.1,
-    "gefs": 0.0,
-    "ecmwf": 0.8,
-    "aifs": 0.1,
+    "gefs": 0.3,
+    "ecmwf": 0.1,
+    "aifs": 0.2,
     "media_modelos": 0.2,
-    "desvio": 0.0,
-    "obs_imerg": 0.3
+    "desvio": 0.2
    },
-   "Baixo São Francisco": {
+   "Baixo Grande": {
+    "obs": 1.0,
+    "gfs": 0.0,
+    "gefs": 0.1,
+    "ecmwf": 0.2,
+    "aifs": 0.1,
+    "media_modelos": 0.1,
+    "desvio": 0.9
+   },
+   "Alto Grande": {
+    "obs": 4.9,
+    "gfs": 4.3,
+    "gefs": 4.7,
+    "ecmwf": 1.8,
+    "aifs": 1.2,
+    "media_modelos": 3.0,
+    "desvio": 1.9
+   },
+   "Baixo Paranaíba": {
     "obs": 0.0,
     "gfs": 0.0,
     "gefs": 0.0,
     "ecmwf": 0.1,
-    "aifs": 0.1,
+    "aifs": 0.0,
+    "media_modelos": 0.0,
+    "desvio": 0.0
+   },
+   "Alto Paranaíba": {
+    "obs": 0.0,
+    "gfs": 0.0,
+    "gefs": 0.0,
+    "ecmwf": 0.1,
+    "aifs": 0.0,
+    "media_modelos": 0.0,
+    "desvio": 0.0
+   },
+   "Alto São Francisco": {
+    "obs": 0.0,
+    "gfs": 0.0,
+    "gefs": 0.2,
+    "ecmwf": 0.1,
+    "aifs": 0.0,
     "media_modelos": 0.1,
-    "desvio": -0.1,
-    "obs_imerg": 0.0
+    "desvio": -0.1
+   },
+   "Alto Tocantins": {
+    "obs": 2.3,
+    "gfs": 0.3,
+    "gefs": 0.2,
+    "ecmwf": 1.3,
+    "aifs": 1.0,
+    "media_modelos": 0.7,
+    "desvio": 1.6
+   },
+   "Madeira": {
+    "obs": 2.3,
+    "gfs": 2.9,
+    "gefs": 2.5,
+    "ecmwf": 1.9,
+    "aifs": 2.9,
+    "media_modelos": 2.6,
+    "desvio": -0.3
+   },
+   "Médio São Francisco": {
+    "obs": 0.1,
+    "gfs": 0.0,
+    "gefs": 0.0,
+    "ecmwf": 0.0,
+    "aifs": 0.0,
+    "media_modelos": 0.0,
+    "desvio": 0.1
+   },
+   "Baixo São Francisco": {
+    "obs": 0.0,
+    "gfs": 0.1,
+    "gefs": 0.2,
+    "ecmwf": 0.6,
+    "aifs": 0.1,
+    "media_modelos": 0.2,
+    "desvio": -0.2
    },
    "Baixo Tocantins": {
-    "obs": 3.6,
-    "gfs": 1.4,
-    "gefs": 2.4,
-    "ecmwf": 2.9,
-    "aifs": 1.4,
-    "media_modelos": 2.0,
-    "desvio": 1.6,
-    "obs_imerg": 1.5
+    "obs": 0.9,
+    "gfs": 0.8,
+    "gefs": 1.4,
+    "ecmwf": 0.9,
+    "aifs": 1.1,
+    "media_modelos": 1.1,
+    "desvio": -0.2
    },
    "Araguaia": {
-    "obs": 0.3,
-    "gfs": 0.8,
-    "gefs": 1.1,
-    "ecmwf": 1.3,
-    "aifs": 1.7,
+    "obs": 4.4,
+    "gfs": 0.6,
+    "gefs": 0.7,
+    "ecmwf": 1.5,
+    "aifs": 1.9,
     "media_modelos": 1.2,
-    "desvio": -0.9,
-    "obs_imerg": 0.6
+    "desvio": 3.2
    },
    "Xingu": {
-    "obs": 0.4,
-    "gfs": 1.2,
-    "gefs": 1.9,
-    "ecmwf": 2.4,
-    "aifs": 1.6,
-    "media_modelos": 1.8,
-    "desvio": -1.4,
-    "obs_imerg": 0.7
+    "obs": 3.6,
+    "gfs": 0.9,
+    "gefs": 1.5,
+    "ecmwf": 1.9,
+    "aifs": 2.5,
+    "media_modelos": 1.7,
+    "desvio": 1.9
    }
   },
   "erro_por_modelo": {
    "gfs": {
-    "vies_medio": -0.3,
-    "erro_abs_medio": 1.3
+    "vies_medio": -1.0,
+    "erro_abs_medio": 1.2
    },
    "gefs": {
-    "vies_medio": -0.0,
-    "erro_abs_medio": 1.3
-   },
-   "ecmwf": {
-    "vies_medio": -0.5,
+    "vies_medio": -0.8,
     "erro_abs_medio": 1.1
    },
+   "ecmwf": {
+    "vies_medio": -0.6,
+    "erro_abs_medio": 0.9
+   },
    "aifs": {
-    "vies_medio": -0.1,
-    "erro_abs_medio": 1.0
+    "vies_medio": -0.5,
+    "erro_abs_medio": 0.8
    }
   }
  },
  "ear": {
   "Nordeste": {
-   "data": "2026-12-22",
-   "pct": 58.7,
-   "var_7d": -0.9
-  },
-  "Norte": {
-   "data": "2026-12-22",
-   "pct": 42.7,
+   "data": "2026-12-23",
+   "pct": 57.7,
    "var_7d": -1.8
   },
+  "Norte": {
+   "data": "2026-12-23",
+   "pct": 42.4,
+   "var_7d": -1.6
+  },
   "SE/CO": {
-   "data": "2026-12-22",
-   "pct": 61.6,
-   "var_7d": 0.2
+   "data": "2026-12-23",
+   "pct": 61.4,
+   "var_7d": -0.0
   },
   "Sul": {
-   "data": "2026-12-22",
-   "pct": 86.5,
-   "var_7d": 0.6
+   "data": "2026-12-23",
+   "pct": 86.6,
+   "var_7d": 0.4
   }
  },
  "ena": {
   "Norte": {
-   "data": "2026-12-22",
-   "mwmed": 4139.0,
-   "pct_mlt": 48.9,
-   "pct_mlt_mes": 43.2
+   "data": "2026-12-23",
+   "mwmed": 3768.0,
+   "pct_mlt": 44.5,
+   "pct_mlt_mes": 43.1
   },
   "Nordeste": {
-   "data": "2026-12-22",
-   "mwmed": 3824.0,
-   "pct_mlt": 41.0,
+   "data": "2026-12-23",
+   "mwmed": 4579.0,
+   "pct_mlt": 50.0,
    "pct_mlt_mes": 48.9
   },
   "Sul": {
-   "data": "2026-12-22",
-   "mwmed": 16784.0,
-   "pct_mlt": 219.2,
-   "pct_mlt_mes": 218.6
+   "data": "2026-12-23",
+   "mwmed": 15066.0,
+   "pct_mlt": 196.8,
+   "pct_mlt_mes": 217.4
   },
   "SE/CO": {
-   "data": "2026-12-22",
-   "mwmed": 73827.0,
-   "pct_mlt": 155.3,
-   "pct_mlt_mes": 139.0
+   "data": "2026-12-23",
+   "mwmed": 65367.0,
+   "pct_mlt": 137.5,
+   "pct_mlt_mes": 137.9
   }
  },
  "carga": {
@@ -749,7 +727,7 @@
   },
   "SE/CO": {
    "data": "2026-12-22",
-   "mwmed": 54554.0
+   "mwmed": 54556.0
   }
  },
  "enso": {
@@ -766,7 +744,7 @@
   "ecmwf": "ok (rodada 2026122400)",
   "ecmwf_ens": "ok (rodada 2026122400)",
   "aifs": "ok (rodada 2026122400)",
-  "observado": "ok (0 dia(s) novo(s))",
+  "observado": "ok (1 dia(s) novo(s))",
   "ear": "ok",
   "ena": "ok",
   "carga": "ok",
@@ -778,7 +756,7 @@
   "vento_aifs": "ok (rodada 2026101400)",
   "eolica": "ok",
   "eolica_prev_ons": "ok",
-  "imerg": "ok (1 dia(s) novo(s))",
+  "imerg": "erro",
   "series": "ok",
   "alta_ens": "ok (rodada 2026122400)",
   "alta_ecmwf": "ok (rodada 2026122400)",
@@ -2270,242 +2248,242 @@
    },
    {
     "t": "2026-12-10T00:00",
-    "Nordeste": 19681.0,
+    "Nordeste": 19645.0,
     "Sul": 1198.0
    },
    {
     "t": "2026-12-10T01:00",
-    "Nordeste": 18349.0,
+    "Nordeste": 18314.0,
     "Sul": 1221.0
    },
    {
     "t": "2026-12-10T02:00",
-    "Nordeste": 16612.0,
+    "Nordeste": 16577.0,
     "Sul": 1211.0
    },
    {
     "t": "2026-12-10T03:00",
-    "Nordeste": 16206.0,
+    "Nordeste": 16171.0,
     "Sul": 1182.0
    },
    {
     "t": "2026-12-10T04:00",
-    "Nordeste": 16333.0,
+    "Nordeste": 16298.0,
     "Sul": 1173.0
    },
    {
     "t": "2026-12-10T05:00",
-    "Nordeste": 15981.0,
+    "Nordeste": 15946.0,
     "Sul": 1098.0
    },
    {
     "t": "2026-12-10T06:00",
-    "Nordeste": 14293.0,
+    "Nordeste": 14258.0,
     "Sul": 1025.0
    },
    {
     "t": "2026-12-10T07:00",
-    "Nordeste": 12713.0,
+    "Nordeste": 12678.0,
     "Sul": 919.0
    },
    {
     "t": "2026-12-10T08:00",
-    "Nordeste": 10838.0,
+    "Nordeste": 10803.0,
     "Sul": 802.0
    },
    {
     "t": "2026-12-10T09:00",
-    "Nordeste": 9479.0,
+    "Nordeste": 9449.0,
     "Sul": 753.0
    },
    {
     "t": "2026-12-10T10:00",
-    "Nordeste": 8866.0,
+    "Nordeste": 8844.0,
     "Sul": 783.0
    },
    {
     "t": "2026-12-10T11:00",
-    "Nordeste": 7711.0,
+    "Nordeste": 7699.0,
     "Sul": 822.0
    },
    {
     "t": "2026-12-10T12:00",
-    "Nordeste": 5964.0,
+    "Nordeste": 5959.0,
     "Sul": 868.0
    },
    {
     "t": "2026-12-10T13:00",
-    "Nordeste": 7131.0,
+    "Nordeste": 7127.0,
     "Sul": 914.0
    },
    {
     "t": "2026-12-10T14:00",
-    "Nordeste": 8175.0,
+    "Nordeste": 8169.0,
     "Sul": 854.0
    },
    {
     "t": "2026-12-10T15:00",
-    "Nordeste": 9114.0,
+    "Nordeste": 9109.0,
     "Sul": 855.0
    },
    {
     "t": "2026-12-10T16:00",
-    "Nordeste": 11152.0,
+    "Nordeste": 11145.0,
     "Sul": 824.0
    },
    {
     "t": "2026-12-10T17:00",
-    "Nordeste": 13307.0,
+    "Nordeste": 13298.0,
     "Sul": 811.0
    },
    {
     "t": "2026-12-10T18:00",
-    "Nordeste": 15039.0,
+    "Nordeste": 15018.0,
     "Sul": 807.0
    },
    {
     "t": "2026-12-10T19:00",
-    "Nordeste": 17074.0,
+    "Nordeste": 17042.0,
     "Sul": 834.0
    },
    {
     "t": "2026-12-10T20:00",
-    "Nordeste": 17802.0,
+    "Nordeste": 17767.0,
     "Sul": 833.0
    },
    {
     "t": "2026-12-10T21:00",
-    "Nordeste": 17622.0,
+    "Nordeste": 17587.0,
     "Sul": 763.0
    },
    {
     "t": "2026-12-10T22:00",
-    "Nordeste": 17554.0,
+    "Nordeste": 17519.0,
     "Sul": 728.0
    },
    {
     "t": "2026-12-10T23:00",
-    "Nordeste": 16861.0,
+    "Nordeste": 16825.0,
     "Sul": 729.0
    },
    {
     "t": "2026-12-11T00:00",
-    "Nordeste": 16398.0,
+    "Nordeste": 16362.0,
     "Sul": 685.0
    },
    {
     "t": "2026-12-11T01:00",
-    "Nordeste": 16674.0,
+    "Nordeste": 16639.0,
     "Sul": 624.0
    },
    {
     "t": "2026-12-11T02:00",
-    "Nordeste": 16226.0,
+    "Nordeste": 16191.0,
     "Sul": 530.0
    },
    {
     "t": "2026-12-11T03:00",
-    "Nordeste": 15094.0,
+    "Nordeste": 15059.0,
     "Sul": 571.0
    },
    {
     "t": "2026-12-11T04:00",
-    "Nordeste": 14298.0,
+    "Nordeste": 14263.0,
     "Sul": 553.0
    },
    {
     "t": "2026-12-11T05:00",
-    "Nordeste": 13799.0,
+    "Nordeste": 13764.0,
     "Sul": 564.0
    },
    {
     "t": "2026-12-11T06:00",
-    "Nordeste": 11955.0,
+    "Nordeste": 11920.0,
     "Sul": 539.0
    },
    {
     "t": "2026-12-11T07:00",
-    "Nordeste": 11212.0,
+    "Nordeste": 11178.0,
     "Sul": 437.0
    },
    {
     "t": "2026-12-11T08:00",
-    "Nordeste": 10383.0,
+    "Nordeste": 10352.0,
     "Sul": 360.0
    },
    {
     "t": "2026-12-11T09:00",
-    "Nordeste": 8882.0,
+    "Nordeste": 8859.0,
     "Sul": 336.0
    },
    {
     "t": "2026-12-11T10:00",
-    "Nordeste": 7375.0,
+    "Nordeste": 7361.0,
     "Sul": 289.0
    },
    {
     "t": "2026-12-11T11:00",
-    "Nordeste": 6558.0,
+    "Nordeste": 6549.0,
     "Sul": 287.0
    },
    {
     "t": "2026-12-11T12:00",
-    "Nordeste": 6713.0,
+    "Nordeste": 6708.0,
     "Sul": 293.0
    },
    {
     "t": "2026-12-11T13:00",
-    "Nordeste": 7174.0,
+    "Nordeste": 7170.0,
     "Sul": 276.0
    },
    {
     "t": "2026-12-11T14:00",
-    "Nordeste": 7541.0,
+    "Nordeste": 7538.0,
     "Sul": 232.0
    },
    {
     "t": "2026-12-11T15:00",
-    "Nordeste": 8094.0,
+    "Nordeste": 8091.0,
     "Sul": 232.0
    },
    {
     "t": "2026-12-11T16:00",
-    "Nordeste": 9254.0,
+    "Nordeste": 9252.0,
     "Sul": 234.0
    },
    {
     "t": "2026-12-11T17:00",
-    "Nordeste": 11098.0,
+    "Nordeste": 11096.0,
     "Sul": 223.0
    },
    {
     "t": "2026-12-11T18:00",
-    "Nordeste": 12324.0,
+    "Nordeste": 12321.0,
     "Sul": 330.0
    },
    {
     "t": "2026-12-11T19:00",
-    "Nordeste": 13620.0,
+    "Nordeste": 13616.0,
     "Sul": 451.0
    },
    {
     "t": "2026-12-11T20:00",
-    "Nordeste": 13646.0,
+    "Nordeste": 13633.0,
     "Sul": 493.0
    },
    {
     "t": "2026-12-11T21:00",
-    "Nordeste": 13416.0,
+    "Nordeste": 13394.0,
     "Sul": 496.0
    },
    {
     "t": "2026-12-11T22:00",
-    "Nordeste": 12150.0,
+    "Nordeste": 12134.0,
     "Sul": 561.0
    },
    {
     "t": "2026-12-11T23:00",
-    "Nordeste": 11386.0,
+    "Nordeste": 11368.0,
     "Sul": 561.0
    },
    {
@@ -2750,122 +2728,122 @@
    },
    {
     "t": "2026-12-14T00:00",
-    "Nordeste": 18240.0,
+    "Nordeste": 18205.0,
     "Sul": 828.0
    },
    {
     "t": "2026-12-14T01:00",
-    "Nordeste": 18085.0,
+    "Nordeste": 18050.0,
     "Sul": 599.0
    },
    {
     "t": "2026-12-14T02:00",
-    "Nordeste": 17276.0,
+    "Nordeste": 17241.0,
     "Sul": 649.0
    },
    {
     "t": "2026-12-14T03:00",
-    "Nordeste": 16980.0,
+    "Nordeste": 16945.0,
     "Sul": 575.0
    },
    {
     "t": "2026-12-14T04:00",
-    "Nordeste": 15152.0,
+    "Nordeste": 15117.0,
     "Sul": 499.0
    },
    {
     "t": "2026-12-14T05:00",
-    "Nordeste": 13489.0,
+    "Nordeste": 13454.0,
     "Sul": 387.0
    },
    {
     "t": "2026-12-14T06:00",
-    "Nordeste": 12039.0,
+    "Nordeste": 12005.0,
     "Sul": 366.0
    },
    {
     "t": "2026-12-14T07:00",
-    "Nordeste": 11688.0,
+    "Nordeste": 11656.0,
     "Sul": 258.0
    },
    {
     "t": "2026-12-14T08:00",
-    "Nordeste": 9095.0,
+    "Nordeste": 9079.0,
     "Sul": 206.0
    },
    {
     "t": "2026-12-14T09:00",
-    "Nordeste": 8246.0,
+    "Nordeste": 8231.0,
     "Sul": 263.0
    },
    {
     "t": "2026-12-14T10:00",
-    "Nordeste": 6920.0,
+    "Nordeste": 6911.0,
     "Sul": 331.0
    },
    {
     "t": "2026-12-14T11:00",
-    "Nordeste": 6217.0,
+    "Nordeste": 6214.0,
     "Sul": 402.0
    },
    {
     "t": "2026-12-14T12:00",
-    "Nordeste": 6324.0,
+    "Nordeste": 6319.0,
     "Sul": 320.0
    },
    {
     "t": "2026-12-14T13:00",
-    "Nordeste": 6544.0,
+    "Nordeste": 6540.0,
     "Sul": 273.0
    },
    {
     "t": "2026-12-14T14:00",
-    "Nordeste": 7017.0,
+    "Nordeste": 7015.0,
     "Sul": 166.0
    },
    {
     "t": "2026-12-14T15:00",
-    "Nordeste": 7982.0,
+    "Nordeste": 7979.0,
     "Sul": 181.0
    },
    {
     "t": "2026-12-14T16:00",
-    "Nordeste": 10350.0,
+    "Nordeste": 10344.0,
     "Sul": 141.0
    },
    {
     "t": "2026-12-14T17:00",
-    "Nordeste": 13212.0,
+    "Nordeste": 13204.0,
     "Sul": 129.0
    },
    {
     "t": "2026-12-14T18:00",
-    "Nordeste": 15667.0,
+    "Nordeste": 15655.0,
     "Sul": 136.0
    },
    {
     "t": "2026-12-14T19:00",
-    "Nordeste": 17843.0,
+    "Nordeste": 17827.0,
     "Sul": 202.0
    },
    {
     "t": "2026-12-14T20:00",
-    "Nordeste": 18273.0,
+    "Nordeste": 18261.0,
     "Sul": 288.0
    },
    {
     "t": "2026-12-14T21:00",
-    "Nordeste": 17742.0,
+    "Nordeste": 17735.0,
     "Sul": 364.0
    },
    {
     "t": "2026-12-14T22:00",
-    "Nordeste": 17415.0,
+    "Nordeste": 17392.0,
     "Sul": 568.0
    },
    {
     "t": "2026-12-14T23:00",
-    "Nordeste": 17105.0,
+    "Nordeste": 17074.0,
     "Sul": 547.0
    },
    {
@@ -3110,603 +3088,603 @@
    },
    {
     "t": "2026-12-17T00:00",
-    "Nordeste": 11959.0,
+    "Nordeste": 11946.0,
     "Sul": 274.0
    },
    {
     "t": "2026-12-17T01:00",
-    "Nordeste": 10687.0,
+    "Nordeste": 10675.0,
     "Sul": 294.0
    },
    {
     "t": "2026-12-17T02:00",
-    "Nordeste": 9910.0,
+    "Nordeste": 9901.0,
     "Sul": 345.0
    },
    {
     "t": "2026-12-17T03:00",
-    "Nordeste": 9418.0,
+    "Nordeste": 9408.0,
     "Sul": 342.0
    },
    {
     "t": "2026-12-17T04:00",
-    "Nordeste": 8818.0,
+    "Nordeste": 8811.0,
     "Sul": 322.0
    },
    {
     "t": "2026-12-17T05:00",
-    "Nordeste": 7947.0,
+    "Nordeste": 7941.0,
     "Sul": 352.0
    },
    {
     "t": "2026-12-17T06:00",
-    "Nordeste": 7196.0,
+    "Nordeste": 7193.0,
     "Sul": 325.0
    },
    {
     "t": "2026-12-17T07:00",
-    "Nordeste": 6800.0,
+    "Nordeste": 6802.0,
     "Sul": 272.0
    },
    {
     "t": "2026-12-17T08:00",
-    "Nordeste": 6091.0,
+    "Nordeste": 6092.0,
     "Sul": 356.0
    },
    {
     "t": "2026-12-17T09:00",
-    "Nordeste": 5271.0,
+    "Nordeste": 5265.0,
     "Sul": 304.0
    },
    {
     "t": "2026-12-17T10:00",
-    "Nordeste": 4617.0,
+    "Nordeste": 4606.0,
     "Sul": 235.0
    },
    {
     "t": "2026-12-17T11:00",
-    "Nordeste": 4343.0,
+    "Nordeste": 4331.0,
     "Sul": 182.0
    },
    {
     "t": "2026-12-17T12:00",
-    "Nordeste": 4504.0,
+    "Nordeste": 4493.0,
     "Sul": 149.0
    },
    {
     "t": "2026-12-17T13:00",
-    "Nordeste": 5856.0,
+    "Nordeste": 5847.0,
     "Sul": 184.0
    },
    {
     "t": "2026-12-17T14:00",
-    "Nordeste": 8186.0,
+    "Nordeste": 8181.0,
     "Sul": 202.0
    },
    {
     "t": "2026-12-17T15:00",
-    "Nordeste": 10261.0,
+    "Nordeste": 10251.0,
     "Sul": 240.0
    },
    {
     "t": "2026-12-17T16:00",
-    "Nordeste": 11487.0,
+    "Nordeste": 11472.0,
     "Sul": 329.0
    },
    {
     "t": "2026-12-17T17:00",
-    "Nordeste": 12906.0,
+    "Nordeste": 12890.0,
     "Sul": 464.0
    },
    {
     "t": "2026-12-17T18:00",
-    "Nordeste": 13786.0,
+    "Nordeste": 13771.0,
     "Sul": 603.0
    },
    {
     "t": "2026-12-17T19:00",
-    "Nordeste": 15136.0,
+    "Nordeste": 15121.0,
     "Sul": 761.0
    },
    {
     "t": "2026-12-17T20:00",
-    "Nordeste": 16244.0,
+    "Nordeste": 16229.0,
     "Sul": 818.0
    },
    {
     "t": "2026-12-17T21:00",
-    "Nordeste": 16192.0,
+    "Nordeste": 16176.0,
     "Sul": 897.0
    },
    {
     "t": "2026-12-17T22:00",
-    "Nordeste": 16223.0,
-    "Sul": 896.0
+    "Nordeste": 16207.0,
+    "Sul": 897.0
    },
    {
     "t": "2026-12-17T23:00",
-    "Nordeste": 15530.0,
+    "Nordeste": 15512.0,
     "Sul": 863.0
    },
    {
     "t": "2026-12-18T00:00",
-    "Nordeste": 15149.0,
+    "Nordeste": 15135.0,
     "Sul": 768.0
    },
    {
     "t": "2026-12-18T01:00",
-    "Nordeste": 14268.0,
+    "Nordeste": 14259.0,
     "Sul": 591.0
    },
    {
     "t": "2026-12-18T02:00",
-    "Nordeste": 13287.0,
+    "Nordeste": 13274.0,
     "Sul": 496.0
    },
    {
     "t": "2026-12-18T03:00",
-    "Nordeste": 12444.0,
-    "Sul": 529.0
+    "Nordeste": 12428.0,
+    "Sul": 531.0
    },
    {
     "t": "2026-12-18T04:00",
-    "Nordeste": 12292.0,
-    "Sul": 436.0
+    "Nordeste": 12281.0,
+    "Sul": 438.0
    },
    {
     "t": "2026-12-18T05:00",
-    "Nordeste": 11731.0,
-    "Sul": 312.0
+    "Nordeste": 11722.0,
+    "Sul": 315.0
    },
    {
     "t": "2026-12-18T06:00",
-    "Nordeste": 10804.0,
-    "Sul": 254.0
+    "Nordeste": 10798.0,
+    "Sul": 256.0
    },
    {
     "t": "2026-12-18T07:00",
-    "Nordeste": 10605.0,
-    "Sul": 206.0
+    "Nordeste": 10594.0,
+    "Sul": 208.0
    },
    {
     "t": "2026-12-18T08:00",
-    "Nordeste": 10075.0,
-    "Sul": 168.0
+    "Nordeste": 10065.0,
+    "Sul": 170.0
    },
    {
     "t": "2026-12-18T09:00",
-    "Nordeste": 9618.0,
+    "Nordeste": 9601.0,
     "Sul": 137.0
    },
    {
     "t": "2026-12-18T10:00",
-    "Nordeste": 8542.0,
-    "Sul": 133.0
+    "Nordeste": 8510.0,
+    "Sul": 134.0
    },
    {
     "t": "2026-12-18T11:00",
-    "Nordeste": 6595.0,
-    "Sul": 169.0
+    "Nordeste": 6572.0,
+    "Sul": 170.0
    },
    {
     "t": "2026-12-18T12:00",
-    "Nordeste": 6382.0,
+    "Nordeste": 6367.0,
     "Sul": 136.0
    },
    {
     "t": "2026-12-18T13:00",
-    "Nordeste": 7240.0,
+    "Nordeste": 7227.0,
     "Sul": 117.0
    },
    {
     "t": "2026-12-18T14:00",
-    "Nordeste": 9718.0,
+    "Nordeste": 9705.0,
     "Sul": 152.0
    },
    {
     "t": "2026-12-18T15:00",
-    "Nordeste": 12005.0,
+    "Nordeste": 11988.0,
     "Sul": 133.0
    },
    {
     "t": "2026-12-18T16:00",
-    "Nordeste": 14994.0,
+    "Nordeste": 14977.0,
     "Sul": 154.0
    },
    {
     "t": "2026-12-18T17:00",
-    "Nordeste": 17461.0,
+    "Nordeste": 17446.0,
     "Sul": 194.0
    },
    {
     "t": "2026-12-18T18:00",
-    "Nordeste": 17749.0,
-    "Sul": 378.0
+    "Nordeste": 17731.0,
+    "Sul": 379.0
    },
    {
     "t": "2026-12-18T19:00",
-    "Nordeste": 18310.0,
+    "Nordeste": 18293.0,
     "Sul": 474.0
    },
    {
     "t": "2026-12-18T20:00",
-    "Nordeste": 18169.0,
+    "Nordeste": 18152.0,
     "Sul": 446.0
    },
    {
     "t": "2026-12-18T21:00",
-    "Nordeste": 18126.0,
+    "Nordeste": 18093.0,
     "Sul": 485.0
    },
    {
     "t": "2026-12-18T22:00",
-    "Nordeste": 17455.0,
-    "Sul": 612.0
+    "Nordeste": 17428.0,
+    "Sul": 614.0
    },
    {
     "t": "2026-12-18T23:00",
-    "Nordeste": 16759.0,
-    "Sul": 710.0
+    "Nordeste": 16740.0,
+    "Sul": 694.0
    },
    {
     "t": "2026-12-19T00:00",
-    "Nordeste": 16483.0,
-    "Sul": 657.0
+    "Nordeste": 16477.0,
+    "Sul": 658.0
    },
    {
     "t": "2026-12-19T01:00",
-    "Nordeste": 15711.0,
-    "Sul": 566.0
+    "Nordeste": 15704.0,
+    "Sul": 567.0
    },
    {
     "t": "2026-12-19T02:00",
-    "Nordeste": 14539.0,
-    "Sul": 595.0
+    "Nordeste": 14531.0,
+    "Sul": 597.0
    },
    {
     "t": "2026-12-19T03:00",
-    "Nordeste": 13319.0,
+    "Nordeste": 13314.0,
     "Sul": 573.0
    },
    {
     "t": "2026-12-19T04:00",
-    "Nordeste": 13713.0,
+    "Nordeste": 13709.0,
     "Sul": 618.0
    },
    {
     "t": "2026-12-19T05:00",
-    "Nordeste": 14432.0,
+    "Nordeste": 14425.0,
     "Sul": 667.0
    },
    {
     "t": "2026-12-19T06:00",
-    "Nordeste": 14087.0,
+    "Nordeste": 14068.0,
     "Sul": 740.0
    },
    {
     "t": "2026-12-19T07:00",
-    "Nordeste": 13088.0,
-    "Sul": 563.0
+    "Nordeste": 12958.0,
+    "Sul": 562.0
    },
    {
     "t": "2026-12-19T08:00",
-    "Nordeste": 9633.0,
-    "Sul": 340.0
+    "Nordeste": 9625.0,
+    "Sul": 339.0
    },
    {
     "t": "2026-12-19T09:00",
-    "Nordeste": 6860.0,
+    "Nordeste": 6855.0,
     "Sul": 286.0
    },
    {
     "t": "2026-12-19T10:00",
-    "Nordeste": 5230.0,
+    "Nordeste": 5220.0,
     "Sul": 169.0
    },
    {
     "t": "2026-12-19T11:00",
-    "Nordeste": 4482.0,
+    "Nordeste": 4480.0,
     "Sul": 167.0
    },
    {
     "t": "2026-12-19T12:00",
-    "Nordeste": 4123.0,
+    "Nordeste": 4122.0,
     "Sul": 197.0
    },
    {
     "t": "2026-12-19T13:00",
-    "Nordeste": 4125.0,
-    "Sul": 241.0
+    "Nordeste": 4127.0,
+    "Sul": 240.0
    },
    {
     "t": "2026-12-19T14:00",
-    "Nordeste": 6514.0,
-    "Sul": 241.0
+    "Nordeste": 6513.0,
+    "Sul": 240.0
    },
    {
     "t": "2026-12-19T15:00",
-    "Nordeste": 9676.0,
+    "Nordeste": 9674.0,
     "Sul": 478.0
    },
    {
     "t": "2026-12-19T16:00",
-    "Nordeste": 12827.0,
+    "Nordeste": 12825.0,
     "Sul": 687.0
    },
    {
     "t": "2026-12-19T17:00",
-    "Nordeste": 15855.0,
+    "Nordeste": 15852.0,
     "Sul": 710.0
    },
    {
     "t": "2026-12-19T18:00",
-    "Nordeste": 16477.0,
+    "Nordeste": 16473.0,
     "Sul": 685.0
    },
    {
     "t": "2026-12-19T19:00",
-    "Nordeste": 18455.0,
-    "Sul": 685.0
+    "Nordeste": 18452.0,
+    "Sul": 686.0
    },
    {
     "t": "2026-12-19T20:00",
-    "Nordeste": 19077.0,
-    "Sul": 752.0
+    "Nordeste": 19073.0,
+    "Sul": 753.0
    },
    {
     "t": "2026-12-19T21:00",
-    "Nordeste": 18822.0,
-    "Sul": 817.0
+    "Nordeste": 18818.0,
+    "Sul": 818.0
    },
    {
     "t": "2026-12-19T22:00",
-    "Nordeste": 18991.0,
-    "Sul": 892.0
+    "Nordeste": 18985.0,
+    "Sul": 893.0
    },
    {
     "t": "2026-12-19T23:00",
-    "Nordeste": 18509.0,
+    "Nordeste": 18503.0,
     "Sul": 972.0
    },
    {
     "t": "2026-12-20T00:00",
-    "Nordeste": 17880.0,
-    "Sul": 958.0
+    "Nordeste": 17857.0,
+    "Sul": 959.0
    },
    {
     "t": "2026-12-20T01:00",
-    "Nordeste": 17966.0,
-    "Sul": 928.0
+    "Nordeste": 17942.0,
+    "Sul": 930.0
    },
    {
     "t": "2026-12-20T02:00",
-    "Nordeste": 17104.0,
-    "Sul": 792.0
+    "Nordeste": 17070.0,
+    "Sul": 794.0
    },
    {
     "t": "2026-12-20T03:00",
-    "Nordeste": 16643.0,
+    "Nordeste": 16610.0,
     "Sul": 694.0
    },
    {
     "t": "2026-12-20T04:00",
-    "Nordeste": 16482.0,
+    "Nordeste": 16456.0,
     "Sul": 604.0
    },
    {
     "t": "2026-12-20T05:00",
-    "Nordeste": 16877.0,
+    "Nordeste": 16852.0,
     "Sul": 589.0
    },
    {
     "t": "2026-12-20T06:00",
-    "Nordeste": 14905.0,
-    "Sul": 448.0
+    "Nordeste": 14885.0,
+    "Sul": 450.0
    },
    {
     "t": "2026-12-20T07:00",
-    "Nordeste": 11049.0,
-    "Sul": 321.0
+    "Nordeste": 11029.0,
+    "Sul": 322.0
    },
    {
     "t": "2026-12-20T08:00",
-    "Nordeste": 6478.0,
+    "Nordeste": 6433.0,
     "Sul": 177.0
    },
    {
     "t": "2026-12-20T09:00",
-    "Nordeste": 4158.0,
+    "Nordeste": 4105.0,
     "Sul": 115.0
    },
    {
     "t": "2026-12-20T10:00",
-    "Nordeste": 2833.0,
+    "Nordeste": 2777.0,
     "Sul": 99.0
    },
    {
     "t": "2026-12-20T11:00",
-    "Nordeste": 2798.0,
+    "Nordeste": 2742.0,
     "Sul": 100.0
    },
    {
     "t": "2026-12-20T12:00",
-    "Nordeste": 3372.0,
+    "Nordeste": 3320.0,
     "Sul": 109.0
    },
    {
     "t": "2026-12-20T13:00",
-    "Nordeste": 4624.0,
-    "Sul": 162.0
+    "Nordeste": 4580.0,
+    "Sul": 161.0
    },
    {
     "t": "2026-12-20T14:00",
-    "Nordeste": 6605.0,
-    "Sul": 244.0
+    "Nordeste": 6574.0,
+    "Sul": 243.0
    },
    {
     "t": "2026-12-20T15:00",
-    "Nordeste": 7648.0,
+    "Nordeste": 7622.0,
     "Sul": 445.0
    },
    {
     "t": "2026-12-20T16:00",
-    "Nordeste": 11490.0,
+    "Nordeste": 11482.0,
     "Sul": 593.0
    },
    {
     "t": "2026-12-20T17:00",
-    "Nordeste": 15309.0,
+    "Nordeste": 15302.0,
     "Sul": 620.0
    },
    {
     "t": "2026-12-20T18:00",
-    "Nordeste": 17634.0,
-    "Sul": 664.0
+    "Nordeste": 17644.0,
+    "Sul": 665.0
    },
    {
     "t": "2026-12-20T19:00",
-    "Nordeste": 19494.0,
-    "Sul": 607.0
+    "Nordeste": 19506.0,
+    "Sul": 608.0
    },
    {
     "t": "2026-12-20T20:00",
-    "Nordeste": 20528.0,
+    "Nordeste": 20533.0,
     "Sul": 599.0
    },
    {
     "t": "2026-12-20T21:00",
-    "Nordeste": 20734.0,
+    "Nordeste": 20729.0,
     "Sul": 567.0
    },
    {
     "t": "2026-12-20T22:00",
-    "Nordeste": 20778.0,
-    "Sul": 511.0
+    "Nordeste": 20770.0,
+    "Sul": 512.0
    },
    {
     "t": "2026-12-20T23:00",
-    "Nordeste": 20970.0,
-    "Sul": 410.0
+    "Nordeste": 20968.0,
+    "Sul": 412.0
    },
    {
     "t": "2026-12-21T00:00",
-    "Nordeste": 21071.0,
-    "Sul": 294.0
+    "Nordeste": 21021.0,
+    "Sul": 298.0
    },
    {
     "t": "2026-12-21T01:00",
-    "Nordeste": 21030.0,
-    "Sul": 221.0
+    "Nordeste": 20981.0,
+    "Sul": 224.0
    },
    {
     "t": "2026-12-21T02:00",
-    "Nordeste": 20396.0,
-    "Sul": 185.0
+    "Nordeste": 20347.0,
+    "Sul": 188.0
    },
    {
     "t": "2026-12-21T03:00",
-    "Nordeste": 20240.0,
-    "Sul": 164.0
+    "Nordeste": 20192.0,
+    "Sul": 166.0
    },
    {
     "t": "2026-12-21T04:00",
-    "Nordeste": 19954.0,
-    "Sul": 151.0
+    "Nordeste": 19906.0,
+    "Sul": 152.0
    },
    {
     "t": "2026-12-21T05:00",
-    "Nordeste": 19755.0,
+    "Nordeste": 19706.0,
     "Sul": 136.0
    },
    {
     "t": "2026-12-21T06:00",
-    "Nordeste": 18030.0,
+    "Nordeste": 17963.0,
     "Sul": 143.0
    },
    {
     "t": "2026-12-21T07:00",
-    "Nordeste": 15751.0,
+    "Nordeste": 15670.0,
     "Sul": 59.0
    },
    {
     "t": "2026-12-21T08:00",
-    "Nordeste": 11650.0,
+    "Nordeste": 11580.0,
     "Sul": 35.0
    },
    {
     "t": "2026-12-21T09:00",
-    "Nordeste": 8088.0,
+    "Nordeste": 8020.0,
     "Sul": 29.0
    },
    {
     "t": "2026-12-21T10:00",
-    "Nordeste": 6458.0,
+    "Nordeste": 6429.0,
     "Sul": 47.0
    },
    {
     "t": "2026-12-21T11:00",
-    "Nordeste": 5997.0,
+    "Nordeste": 5983.0,
     "Sul": 64.0
    },
    {
     "t": "2026-12-21T12:00",
-    "Nordeste": 5667.0,
+    "Nordeste": 5661.0,
     "Sul": 86.0
    },
    {
     "t": "2026-12-21T13:00",
-    "Nordeste": 6694.0,
+    "Nordeste": 6684.0,
     "Sul": 133.0
    },
    {
     "t": "2026-12-21T14:00",
-    "Nordeste": 9145.0,
+    "Nordeste": 9132.0,
     "Sul": 214.0
    },
    {
     "t": "2026-12-21T15:00",
-    "Nordeste": 10951.0,
+    "Nordeste": 10934.0,
     "Sul": 277.0
    },
    {
     "t": "2026-12-21T16:00",
-    "Nordeste": 12270.0,
+    "Nordeste": 12256.0,
     "Sul": 354.0
    },
    {
     "t": "2026-12-21T17:00",
-    "Nordeste": 14262.0,
+    "Nordeste": 14238.0,
     "Sul": 489.0
    },
    {
     "t": "2026-12-21T18:00",
-    "Nordeste": 15319.0,
+    "Nordeste": 15293.0,
     "Sul": 578.0
    },
    {
     "t": "2026-12-21T19:00",
-    "Nordeste": 16824.0,
+    "Nordeste": 16791.0,
     "Sul": 625.0
    },
    {
     "t": "2026-12-21T20:00",
-    "Nordeste": 18274.0,
+    "Nordeste": 18228.0,
     "Sul": 696.0
    },
    {
     "t": "2026-12-21T21:00",
-    "Nordeste": 18970.0,
+    "Nordeste": 18924.0,
     "Sul": 760.0
    },
    {
     "t": "2026-12-21T22:00",
-    "Nordeste": 19938.0,
-    "Sul": 691.0
+    "Nordeste": 19890.0,
+    "Sul": 692.0
    },
    {
     "t": "2026-12-21T23:00",
-    "Nordeste": 20801.0,
-    "Sul": 804.0
+    "Nordeste": 20752.0,
+    "Sul": 808.0
    },
    {
     "t": "2026-12-22T00:00",
@@ -3839,11 +3817,11 @@
     "Sul": 1032.0
    },
    "2026-12-10": {
-    "Nordeste": 13494.0,
+    "Nordeste": 13469.0,
     "Sul": 917.0
    },
    "2026-12-11": {
-    "Nordeste": 11470.0,
+    "Nordeste": 11451.0,
     "Sul": 423.0
    },
    "2026-12-12": {
@@ -3855,7 +3833,7 @@
     "Sul": 714.0
    },
    "2026-12-14": {
-    "Nordeste": 12871.0,
+    "Nordeste": 12852.0,
     "Sul": 362.0
    },
    "2026-12-15": {
@@ -3867,24 +3845,24 @@
     "Sul": 142.0
    },
    "2026-12-17": {
-    "Nordeste": 9974.0,
+    "Nordeste": 9963.0,
     "Sul": 417.0
    },
    "2026-12-18": {
-    "Nordeste": 12907.0,
+    "Nordeste": 12891.0,
     "Sul": 341.0
    },
    "2026-12-19": {
-    "Nordeste": 12710.0,
+    "Nordeste": 12699.0,
     "Sul": 554.0
    },
    "2026-12-20": {
-    "Nordeste": 13098.0,
-    "Sul": 473.0
+    "Nordeste": 13075.0,
+    "Sul": 474.0
    },
    "2026-12-21": {
-    "Nordeste": 14897.0,
-    "Sul": 301.0
+    "Nordeste": 14858.0,
+    "Sul": 302.0
    },
    "2026-12-22": {
     "Nordeste": 14774.0,
@@ -3892,7 +3870,7 @@
    }
   },
   "media_30d": {
-   "Nordeste": 13230.0,
+   "Nordeste": 13225.0,
    "Sul": 490.0
   }
  },
