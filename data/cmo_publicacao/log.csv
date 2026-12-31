@@ -113,3 +113,4 @@ consulta_brt;last_modified_brt;etag;ultimo_dia_no_arquivo;meias_horas_d1
 2026-12-31 18:58:26;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
 2026-12-31 19:08:28;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
 2026-12-31 19:50:05;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
+2026-12-31 20:00:07;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
