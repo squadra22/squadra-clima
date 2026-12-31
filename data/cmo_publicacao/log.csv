@@ -111,3 +111,4 @@ consulta_brt;last_modified_brt;etag;ultimo_dia_no_arquivo;meias_horas_d1
 2026-12-29 19:16:32;2026-12-29 19:01:13;155c0199385998dd7c781d6a59c51d2f;2026-12-30;"{""Norte"": 48, ""Nordeste"": 48, ""Sul"": 48, ""SE/CO"": 48}"
 2026-12-30 19:14:24;2026-12-30 19:01:15;2ba6dfa9292224305d85e46a9b733acb;2026-12-31;"{""Norte"": 48, ""Nordeste"": 48, ""Sul"": 48, ""SE/CO"": 48}"
 2026-12-31 18:58:26;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
+2026-12-31 19:08:28;;;ERRO;HTTPError('404 Client Error: Not Found for url: https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2027.csv')
